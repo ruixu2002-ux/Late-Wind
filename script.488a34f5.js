@@ -1,0 +1,182 @@
+// Loaded as an ES module: top-level names stay module-scoped.
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+
+function setPressed(group, active) {
+  group.forEach(item => {
+    const selected = item === active;
+    item.classList.toggle('is-active', selected);
+    item.setAttribute('aria-pressed', String(selected));
+  });
+}
+
+function initProjectTypeLinks() {
+  const select = document.querySelector('.inquiry-form select[name="project_type"]');
+  if (!select) return;
+  $$('[data-project-type]').forEach(link => link.addEventListener('click', () => {
+    select.value = link.dataset.projectType;
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+  }));
+}
+
+// The header hides while reading down and returns on scroll up, focus or when the pointer reaches the top edge.
+function initHeader() {
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+  const sensor = document.createElement('div');
+  sensor.className = 'nav-sensor';
+  sensor.setAttribute('aria-hidden', 'true');
+  document.body.prepend(sensor);
+  let previousY = window.scrollY;
+  let pointerAtTop = false;
+  const show = () => header.classList.remove('nav-hidden');
+  const menuOpen = () => document.querySelector('.menu-toggle')?.getAttribute('aria-expanded') === 'true';
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    const keepVisible = y < 120 || y < previousY - 3 || pointerAtTop || menuOpen() || header.contains(document.activeElement);
+    if (keepVisible) show();
+    else if (y > previousY + 3 && y > 180) header.classList.add('nav-hidden');
+    previousY = y;
+  }, { passive: true });
+  const enterTop = () => { pointerAtTop = true; show(); };
+  sensor.addEventListener('pointerenter', enterTop);
+  sensor.addEventListener('pointerleave', event => { pointerAtTop = event.clientY <= 24 || header.contains(event.relatedTarget); });
+  header.addEventListener('pointerenter', enterTop);
+  header.addEventListener('pointerleave', () => { pointerAtTop = false; });
+  header.addEventListener('focusin', show);
+}
+
+function initMenu() {
+  const menu = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  if (!menu || !nav) return;
+  const setOpen = open => {
+    nav.classList.toggle('is-open', open);
+    menu.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  };
+  menu.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || menu.getAttribute('aria-expanded') !== 'true') return;
+    setOpen(false);
+    menu.focus();
+  });
+  nav.addEventListener('click', event => { if (event.target.closest('a')) setOpen(false); });
+}
+
+
+function initReveal() {
+  if (reduced.matches || !('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.animate([{ opacity: 0.45, transform: 'translateY(32px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 850, easing: 'cubic-bezier(.16,1,.3,1)' });
+    observer.unobserve(entry.target);
+  }), { threshold: 0.12 });
+  $$('.manifesto-v2 > div, .selected-grid article, .process-list article').forEach(el => observer.observe(el));
+}
+
+function initPortfolioFilter() {
+  const controls = $$('[data-filter]');
+  if (!controls.length) return;
+  const empty = document.querySelector('.filter-empty');
+  const status = document.querySelector('.filter-status');
+  controls.forEach(control => control.addEventListener('click', () => {
+    const filter = control.dataset.filter;
+    setPressed(controls, control);
+    let visible = 0;
+    $$('[data-category]').forEach(item => {
+      const show = filter === 'all' || item.dataset.category.split(' ').includes(filter);
+      const wasHidden = item.hidden;
+      item.hidden = !show;
+      if (!show) return;
+      visible++;
+      if (wasHidden && !reduced.matches) item.animate([{ opacity: 0, transform: 'translateY(25px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 500, easing: 'ease-out' });
+    });
+    if (empty) empty.hidden = visible !== 0;
+    if (status) status.textContent = `${visible} ${visible === 1 ? 'projeto encontrado' : 'projetos encontrados'}`;
+  }));
+}
+
+// Clipboard access can be refused (permissions, insecure context); the fallback shows the text to copy by hand.
+async function copyText(text, statusEl, doneMessage) {
+  try {
+    await navigator.clipboard.writeText(text);
+    statusEl.textContent = doneMessage;
+  } catch {
+    statusEl.textContent = text;
+  }
+}
+
+function initContactForm() {
+  const form = document.querySelector('.inquiry-form');
+  if (!form) return;
+  const email = form.getAttribute('action').replace(/^mailto:/i, '').split('?')[0];
+  const feedback = document.querySelector('.copy-feedback');
+  document.querySelector('.copy-email')?.addEventListener('click', () => { if (feedback) copyText(email, feedback, 'Email copiado.'); });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const lines = [
+      `Nome: ${data.get('name')}`,
+      `Email: ${data.get('email')}`,
+      `Empresa: ${data.get('company') || '—'}`,
+      `Tipo de projeto: ${data.get('project_type') || 'Não indicado'}`,
+      '',
+      data.get('message'),
+    ];
+    const subject = encodeURIComponent(`Novo projeto — ${data.get('name')}`);
+    window.location.href = `mailto:${email}?subject=${subject}&body=${encodeURIComponent(lines.join('\n'))}`;
+  });
+}
+
+function initShare() {
+  const url = new URL(location.href);
+  url.hash = '';
+  url.search = '';
+  if (url.protocol === 'https:') {
+    $$('.study-linkedin').forEach(link => {
+      link.href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url.href)}`;
+      link.hidden = false;
+    });
+  }
+  $$('.study-copy').forEach(control => {
+    control.hidden = false;
+    const status = control.parentElement.querySelector('.study-copy-status');
+    control.addEventListener('click', () => copyText(url.href, status, 'Ligação copiada.'));
+  });
+}
+
+function initInvestorDemo() {
+  $$('[data-ir-demo]').forEach(demo => {
+    const buttons = $$('[data-ir-lang]', demo);
+    buttons.forEach(button => button.addEventListener('click', () => {
+      const lang = button.dataset.irLang;
+      setPressed(buttons, button);
+      demo.lang = lang === 'en' ? 'en' : 'pt-PT';
+      $$('[data-pt]', demo).forEach(el => { el.textContent = el.dataset[lang]; });
+    }));
+  });
+}
+
+function initLisbonClock() {
+  const clocks = $$('[data-lisbon-clock]');
+  if (!clocks.length) return;
+  const format = new Intl.DateTimeFormat('pt-PT', { timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit' });
+  const tick = () => { const text = `Lisboa ${format.format(new Date())}`; clocks.forEach(el => { el.textContent = text; }); };
+  tick();
+  setInterval(tick, 30000);
+}
+
+const year = document.querySelector('#year');
+if (year) year.textContent = String(new Date().getFullYear());
+
+initProjectTypeLinks();
+initHeader();
+initMenu();
+initReveal();
+initPortfolioFilter();
+initContactForm();
+initShare();
+initInvestorDemo();
+initLisbonClock();
