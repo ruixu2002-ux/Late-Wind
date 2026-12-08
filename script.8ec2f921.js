@@ -1,5 +1,6 @@
 // Loaded as an ES module: top-level names stay module-scoped.
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+if (navigator.connection?.saveData) document.documentElement.classList.add('save-data');
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 // Interface strings follow the page language (<html lang>): Portuguese by default, English on /en pages.
 const EN = document.documentElement.lang.startsWith('en');
@@ -183,3 +184,66 @@ initContactForm();
 initShare();
 initInvestorDemo();
 initLisbonClock();
+
+// v20: keep the original first frame and load the project images only after window load.
+// Two layers take turns: the incoming image wipes in over the one already on screen.
+function initHeroFilm() {
+  const hero = document.querySelector('.opening-film');
+  const slides = hero ? [...hero.querySelectorAll('.v20-slide')] : [];
+  const controls = hero?.querySelector('.v20-controls');
+  const shade = hero?.querySelector('.opening-film-shade');
+  const quiet = () => reduced.matches || navigator.connection?.saveData;
+  if (slides.length < 2 || !controls || quiet()) return;
+  const projects = [
+    ['/assets/atlantico-conjunto-final-1536.webp', 'Nº 01 · Atlântico', EN ? '/en/atlantico' : '/atlantico'],
+    ['/assets/materia-conjunto-final-1536.webp', 'Nº 02 · Matéria', EN ? '/en/materia' : '/materia'],
+    ['/assets/margem-papel-1536.webp', 'Nº 03 · Margem', EN ? '/en/margem' : '/margem']
+  ];
+  const label = controls.querySelector('.v20-current');
+  const button = controls.querySelector('.v20-pause');
+  let paused = false, hovering = false, timer, index = -1, layer = 0;
+  const schedule = () => {
+    clearTimeout(timer);
+    if (!paused && !hovering && !document.hidden && !quiet()) timer = setTimeout(next, 6500);
+  };
+  function next() {
+    index = (index + 1) % projects.length;
+    const [src, name, url] = projects[index];
+    const incoming = slides[layer];
+    const image = new Image();
+    image.onload = () => {
+      if (paused || hovering || document.hidden || quiet()) { index--; schedule(); return; }
+      incoming.classList.remove('is-visible');
+      incoming.removeAttribute('srcset');
+      incoming.src = src;
+      hero.insertBefore(incoming, shade); // newest layer paints on top
+      void incoming.offsetWidth;
+      incoming.classList.add('is-visible');
+      label.textContent = name; label.href = url;
+      layer = 1 - layer;
+      schedule();
+    };
+    image.onerror = schedule;
+    image.src = src;
+  }
+  button.addEventListener('click', () => {
+    paused = !paused;
+    button.textContent = paused ? t('Reproduzir', 'Play') : t('Pausar', 'Pause');
+    button.setAttribute('aria-label', paused ? t('Reproduzir apresentação', 'Play slideshow') : t('Pausar apresentação', 'Pause slideshow'));
+    button.setAttribute('aria-pressed', String(paused));
+    schedule();
+  });
+  hero.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { hovering = true; schedule(); } });
+  hero.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+  hero.addEventListener('focusin', () => { hovering = true; schedule(); });
+  hero.addEventListener('focusout', () => { hovering = false; schedule(); });
+  document.addEventListener('visibilitychange', schedule);
+  reduced.addEventListener('change', () => { if (reduced.matches) { clearTimeout(timer); slides.forEach(s => s.classList.remove('is-visible')); controls.hidden = true; } });
+  controls.hidden = false;
+  schedule();
+}
+if (document.readyState === 'complete') initHeroFilm();
+else window.addEventListener('load', initHeroFilm, { once: true });
+
+// v20: process steps behave as tabs: the open step stays open until another is chosen.
+document.querySelectorAll('.v20-steps details').forEach(d => d.querySelector('summary')?.addEventListener('click', e => { if (d.open) e.preventDefault(); }));
