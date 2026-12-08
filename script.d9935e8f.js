@@ -1,6 +1,9 @@
 // Loaded as an ES module: top-level names stay module-scoped.
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+// Interface strings follow the page language (<html lang>): Portuguese by default, English on /en pages.
+const EN = document.documentElement.lang.startsWith('en');
+const t = (pt, en) => (EN ? en : pt);
 
 function setPressed(group, active) {
   group.forEach(item => {
@@ -53,7 +56,7 @@ function initMenu() {
   const setOpen = open => {
     nav.classList.toggle('is-open', open);
     menu.setAttribute('aria-expanded', String(open));
-    menu.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    menu.setAttribute('aria-label', open ? t('Fechar menu', 'Close menu') : t('Abrir menu', 'Open menu'));
   };
   menu.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
   document.addEventListener('keydown', event => {
@@ -93,7 +96,7 @@ function initPortfolioFilter() {
       if (wasHidden && !reduced.matches) item.animate([{ opacity: 0, transform: 'translateY(25px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 500, easing: 'ease-out' });
     });
     if (empty) empty.hidden = visible !== 0;
-    if (status) status.textContent = `${visible} ${visible === 1 ? 'projeto encontrado' : 'projetos encontrados'}`;
+    if (status) status.textContent = EN ? `${visible} ${visible === 1 ? 'project found' : 'projects found'}` : `${visible} ${visible === 1 ? 'projeto encontrado' : 'projetos encontrados'}`;
   }));
 }
 
@@ -112,20 +115,20 @@ function initContactForm() {
   if (!form) return;
   const email = form.getAttribute('action').replace(/^mailto:/i, '').split('?')[0];
   const feedback = document.querySelector('.copy-feedback');
-  document.querySelector('.copy-email')?.addEventListener('click', () => { if (feedback) copyText(email, feedback, 'Email copiado.'); });
+  document.querySelector('.copy-email')?.addEventListener('click', () => { if (feedback) copyText(email, feedback, t('Email copiado.', 'Email copied.')); });
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (!form.reportValidity()) return;
     const data = new FormData(form);
     const lines = [
-      `Nome: ${data.get('name')}`,
+      `${t('Nome', 'Name')}: ${data.get('name')}`,
       `Email: ${data.get('email')}`,
-      `Empresa: ${data.get('company') || '—'}`,
-      `Tipo de projeto: ${data.get('project_type') || 'Não indicado'}`,
+      `${t('Empresa', 'Company')}: ${data.get('company') || '—'}`,
+      `${t('Tipo de projeto', 'Project type')}: ${data.get('project_type') || t('Não indicado', 'Not specified')}`,
       '',
       data.get('message'),
     ];
-    const subject = encodeURIComponent(`Novo projeto — ${data.get('name')}`);
+    const subject = encodeURIComponent(`${t('Novo projeto', 'New project')} — ${data.get('name')}`);
     window.location.href = `mailto:${email}?subject=${subject}&body=${encodeURIComponent(lines.join('\n'))}`;
   });
 }
@@ -143,7 +146,7 @@ function initShare() {
   $$('.study-copy').forEach(control => {
     control.hidden = false;
     const status = control.parentElement.querySelector('.study-copy-status');
-    control.addEventListener('click', () => copyText(url.href, status, 'Ligação copiada.'));
+    control.addEventListener('click', () => copyText(url.href, status, t('Ligação copiada.', 'Link copied.')));
   });
 }
 
@@ -162,8 +165,8 @@ function initInvestorDemo() {
 function initLisbonClock() {
   const clocks = $$('[data-lisbon-clock]');
   if (!clocks.length) return;
-  const format = new Intl.DateTimeFormat('pt-PT', { timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit' });
-  const tick = () => { const text = `Lisboa ${format.format(new Date())}`; clocks.forEach(el => { el.textContent = text; }); };
+  const format = new Intl.DateTimeFormat(EN ? 'en-GB' : 'pt-PT', { timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit' });
+  const tick = () => { const text = `${t('Lisboa', 'Lisbon')} ${format.format(new Date())}`; clocks.forEach(el => { el.textContent = text; }); };
   tick();
   setInterval(tick, 30000);
 }

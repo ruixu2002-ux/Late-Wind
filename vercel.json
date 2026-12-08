@@ -1,6 +1,12 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/en",
+      "destination": "/en.html"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
