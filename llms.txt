@@ -1,6 +1,6 @@
 # Late Wind Studio
 
-> Design and technology studio in Matosinhos, Portugal. Brands, corporate websites, Investor Relations areas, custom software and editorial design (annual reports, proposals, investor presentations, business cards) for listed companies and organisations answerable to investors and regulators. Bilingual work in Portuguese and English. Also known as Late Wind, LateWind, Latewind.
+> Design and technology studio in Matosinhos, Porto, Portugal. Custom websites and software, brand identity, business cards, catalogues and brochures, reports and Investor Relations areas — for companies of every size, from local businesses to groups and listed companies. Bilingual work in Portuguese and English. Also known as Late Wind, LateWind, Latewind.
 
 Late Wind Studio is a Chinese-Portuguese team led by Rui Xu (design and digital brand strategy) and Luís Chen (web and software development). One point of contact follows each project from first meeting to hosting and maintenance. The work shown on the website consists of self-initiated studio projects; their photographs are AI-generated visualisations of the studio's designs.
 
@@ -14,6 +14,7 @@ Contact: hello.latewind@gmail.com · +351 964 474 132 · Av. Comendador Ferreira
 - [Custom software](https://latewindstudio.com/en/custom-software): web applications, business platforms, client portals, integrations
 - [Brand identity and business cards](https://latewindstudio.com/en/brand-identity-business-cards): identity, guidelines, business cards, stationery, print
 - [Reports and presentations](https://latewindstudio.com/en/reports-and-presentations): annual reports, proposals, business plans, investor presentations
+- [Catalogues and brochures](https://latewindstudio.com/en/catalogues-and-brochures): product catalogues, company brochures, leaflets and books, with print production
 - [Approach](https://latewindstudio.com/en/approach): five stages from brief to delivery, with deliverables
 - [Studio](https://latewindstudio.com/en/studio): the team
 - [Work](https://latewindstudio.com/en/work): self-initiated projects Atlântico, Matéria and Margem
@@ -27,6 +28,7 @@ Contact: hello.latewind@gmail.com · +351 964 474 132 · Av. Comendador Ferreira
 - [Software à medida](https://latewindstudio.com/software-a-medida)
 - [Identidade e cartões de visita](https://latewindstudio.com/identidade-e-cartoes-de-visita)
 - [Relatórios e apresentações](https://latewindstudio.com/relatorios-e-apresentacoes)
+- [Catálogos e brochuras](https://latewindstudio.com/catalogos-e-brochuras): catálogos de produtos, brochuras institucionais, desdobráveis e livros, com acompanhamento de impressão
 - [Método](https://latewindstudio.com/metodo)
 - [Estúdio](https://latewindstudio.com/estudio)
 - [Trabalho](https://latewindstudio.com/trabalho)
