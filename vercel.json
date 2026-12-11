@@ -5,6 +5,26 @@
     {
       "source": "/en",
       "destination": "/en.html"
+    },
+    {
+      "source": "/de",
+      "destination": "/de.html"
+    },
+    {
+      "source": "/fr",
+      "destination": "/fr.html"
+    },
+    {
+      "source": "/nl",
+      "destination": "/nl.html"
+    },
+    {
+      "source": "/es",
+      "destination": "/es.html"
+    },
+    {
+      "source": "/zh",
+      "destination": "/zh.html"
     }
   ],
   "headers": [
