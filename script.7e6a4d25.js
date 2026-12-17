@@ -339,3 +339,27 @@ document.querySelectorAll('.v20-steps details').forEach(d => d.querySelector('su
   ids.forEach(([, el]) => io.observe(el));
   if (cta) new IntersectionObserver(es => es.forEach(e => e.isIntersecting && links.forEach(a => a.classList.remove('on'))), { rootMargin: '-45% 0px -50% 0px' }).observe(cta);
 })();
+
+/* v44 — Liquid Glass, controls only (Apple HIG: never on content). Tier 0: frosted blur everywhere.
+   Tier 1: real refraction via SVG displacement, Chromium only, and never with reduced motion/transparency. */
+(() => {
+  const ok = !!(navigator.userAgentData && navigator.userAgentData.brands.some(b => /Chromium/.test(b.brand)))
+    && !matchMedia('(prefers-reduced-motion: reduce)').matches
+    && !matchMedia('(prefers-reduced-transparency: reduce)').matches;
+  document.querySelectorAll('.wa-float, .reel-arrows button, .lw-local-btn').forEach(el => el.classList.add('lw-glass'));
+  if (!ok || true) return; // v44: refraction tier off — backdrop SVG displacement costs too much on integrated GPUs
+  const s = 120, c = document.createElement('canvas'); c.width = c.height = s;
+  const g = c.getContext('2d'), img = g.createImageData(s, s);
+  for (let y = 0; y < s; y++) for (let x = 0; x < s; x++) {
+    const nx = (x / (s - 1)) * 2 - 1, ny = (y / (s - 1)) * 2 - 1, d = Math.min(1, Math.hypot(nx, ny));
+    const k = Math.pow(d, 3) * 0.9, i = (y * s + x) * 4;
+    img.data[i] = 128 - nx * k * 127; img.data[i + 1] = 128 - ny * k * 127; img.data[i + 2] = 128; img.data[i + 3] = 255;
+  }
+  g.putImageData(img, 0, 0);
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('width', '0'); svg.setAttribute('height', '0'); svg.style.position = 'absolute';
+  svg.innerHTML = `<filter id="lw-lg" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage href="${c.toDataURL()}" preserveAspectRatio="none" result="m"/><feDisplacementMap in="SourceGraphic" in2="m" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter>`;
+  document.body.appendChild(svg);
+  requestAnimationFrame(() => document.documentElement.setAttribute('data-lg', ''));
+})();
