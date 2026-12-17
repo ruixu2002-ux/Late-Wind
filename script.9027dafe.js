@@ -312,3 +312,35 @@ document.querySelectorAll('.v20-steps details').forEach(d => d.querySelector('su
     });
   }
 })();
+
+/* v42 — Apple-style local nav on service pages: sits under the main header, sticks to the top on scroll */
+(() => {
+  const intro = document.querySelector('.service-page-intro');
+  const detail = document.querySelector('.service-detail');
+  if (!intro || !detail) return;
+  const lang = (document.documentElement.lang || 'pt').slice(0, 2);
+  const T = { pt: ['Visão geral', 'Perguntas'], en: ['Overview', 'FAQ'], de: ['Überblick', 'Fragen'], fr: ['Aperçu', 'Questions'], nl: ['Overzicht', 'Vragen'], es: ['Resumen', 'Preguntas'], zh: ['概览', '常见问题'] }[lang] || ['Visão geral', 'Perguntas'];
+  const kick = el => (el?.querySelector('div > p')?.textContent || '').trim();
+  const arts = detail.querySelectorAll(':scope > article');
+  const faq = document.querySelector('.project-questions');
+  const cta = document.querySelector('.cta-block');
+  const header = document.querySelector('.site-header');
+  const label = (intro.querySelector(':scope > p')?.textContent || '').split('·').pop().trim() || document.title.split('—')[0].trim();
+  const ctaLink = [...document.querySelectorAll('.header-actions a')].filter(a => !a.hasAttribute('hreflang') && !a.closest('[class*="lang"]') && !a.classList.contains('lang-switch')).pop();
+  const ids = [['lw-overview', intro, T[0]], ['lw-includes', arts[0], kick(arts[0])], ['lw-how', arts[1], kick(arts[1])], ['lw-faq', faq, T[1]]].filter(x => x[1] && x[2]);
+  ids.forEach(([id, el]) => { if (!el.id) el.id = id; });
+  const nav = document.createElement('nav');
+  nav.className = 'lw-local';
+  nav.setAttribute('aria-label', label);
+  nav.innerHTML = `<div class="lw-local-in"><a class="lw-local-title" href="#${ids[0][1].id}">${label}</a><div class="lw-local-r"><div class="lw-local-links">${ids.map(([, el, t]) => `<a href="#${el.id}">${t}</a>`).join('')}</div>${ctaLink ? `<a class="lw-local-btn" href="${ctaLink.getAttribute('href')}">${ctaLink.textContent.trim()}</a>` : ''}</div></div>`;
+  header.after(nav);
+  const setTop = () => document.documentElement.style.setProperty('--lw-hh', header.getBoundingClientRect().height + 'px');
+  setTop(); addEventListener('resize', setTop, { passive: true });
+  let stuck = false;
+  const onScroll = () => { const s = scrollY > 240; if (s !== stuck) { stuck = s; document.body.classList.toggle('lw-local-stuck', s); } };
+  onScroll(); addEventListener('scroll', onScroll, { passive: true });
+  const links = [...nav.querySelectorAll('.lw-local-links a')];
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+  ids.forEach(([, el]) => io.observe(el));
+  if (cta) new IntersectionObserver(es => es.forEach(e => e.isIntersecting && links.forEach(a => a.classList.remove('on'))), { rootMargin: '-45% 0px -50% 0px' }).observe(cta);
+})();
