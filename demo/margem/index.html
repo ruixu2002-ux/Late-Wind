@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Margem — Produção editorial · Software de demonstração</title>
+<meta name="description" content="Painel de produção editorial de demonstração criado por Late Wind Studio para uma editora fictícia.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 140'%3E%3Cpath d='M0 140V60a60 60 0 0 1 120 0v80H84V62a24 24 0 0 0-48 0v78z' fill='%231e3328'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Plex;src:url(../fonts/plex-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url(../fonts/plex-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Plex;src:url(../fonts/plex-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:News;src:url(../fonts/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--green:#1e3328;--green2:#2c4a3a;--ochre:#d4a650;--bg:#f6f5f0;--card:#fff;--ink:#1b2a22;--mute:#55685e;--line:#e3e6df}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Plex,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;font-size:14px}
+button{font:inherit;cursor:pointer}
+.demo{background:var(--ochre);color:#1b2a22;font-size:13px;text-align:center;padding:8px 14px}
+.demo a{text-decoration:underline;color:inherit;font-weight:600}
+.app{display:grid;grid-template-columns:232px 1fr;min-height:calc(100vh - 34px)}
+aside{background:var(--green);color:#dfe8e1;padding:22px 14px;display:flex;flex-direction:column;gap:4px}
+.lg{font-family:News,serif;font-size:26px;color:#f1ede2;padding:0 10px 24px;letter-spacing:-.01em}.lg b{color:var(--ochre);font-weight:400}
+aside button{display:flex;align-items:center;gap:10px;background:none;border:0;color:#cfdbd2;text-align:left;padding:10px;border-radius:8px;font-size:14px}
+aside button:hover{background:rgb(255 255 255/.06)}
+aside button[aria-current=page]{background:rgb(255 255 255/.1);color:#fff;font-weight:500}
+aside button i{width:14px;height:14px;border-radius:4px;border:1.5px solid currentColor;opacity:.8}
+aside button[aria-current=page] i{background:var(--ochre);border-color:var(--ochre);opacity:1}
+aside .sep{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#b4c6ba;padding:22px 10px 8px}
+aside .me{margin-top:auto;display:flex;gap:10px;align-items:center;padding:12px 10px;border-top:1px solid rgb(255 255 255/.1);font-size:13px}
+aside .me span{width:30px;height:30px;border-radius:50%;background:var(--ochre);color:var(--green);display:grid;place-items:center;font-weight:600}
+main{padding:30px 36px 48px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.top h1{font-size:26px;font-weight:600;letter-spacing:-.01em}
+.top p{color:var(--mute);font-size:13px;margin-top:2px}
+.search{display:flex;gap:10px}
+.search input{width:260px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 14px;font:inherit}
+.prim{background:var(--green);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:500}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.kpi small{color:var(--mute);font-size:12px}
+.kpi b{display:block;font-size:30px;font-weight:600;letter-spacing:-.02em;margin-top:6px}
+.kpi em{font-style:normal;font-size:12px;color:#2f7a48}
+.grid{display:grid;grid-template-columns:1.7fr 1fr;gap:14px;margin-top:14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:12px;flex-wrap:wrap}
+.ph h2{font-size:15px;font-weight:600}
+.seg{display:flex;gap:4px;background:var(--bg);border-radius:9px;padding:3px}
+.seg button{border:0;background:none;padding:6px 11px;border-radius:7px;font-size:12px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgb(0 0 0/.08);font-weight:500}
+table{width:100%;border-collapse:collapse}
+th{font-size:11px;font-weight:500;color:var(--mute);text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+td{padding:13px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr{cursor:pointer;transition:background .15s}
+tbody tr:hover{background:#fafaf6}
+tbody tr[aria-selected=true]{background:#f3efe2}
+td small{display:block;color:var(--mute);font-size:12px}
+.st{display:inline-block;border-radius:6px;padding:3px 8px;font-size:12px;font-weight:500}
+.st-p{background:#fbefd5;color:#8a5a00}.st-g{background:#e3f0e6;color:#256638}.st-l{background:#e6ecf7;color:#3c5a99}.st-r{background:#f8e3dd;color:#a2412a}
+.bar{height:6px;border-radius:3px;background:var(--line);width:110px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green)}
+.det h3{font-family:News,serif;font-weight:400;font-size:28px;letter-spacing:-.01em;margin:6px 0 2px}
+.det .who{color:var(--mute)}
+.det dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:20px 0;font-size:13px}
+.det dt{color:var(--mute)}
+.tl{list-style:none;border-left:2px solid var(--line);margin:8px 0 0 6px;padding-left:18px;display:grid;gap:14px}
+.tl li{position:relative;font-size:13px}.tl li:before{content:"";position:absolute;left:-25px;top:3px;width:10px;height:10px;border-radius:50%;background:var(--line)}
+.tl li.done:before{background:var(--green)}.tl li.now:before{background:var(--ochre);box-shadow:0 0 0 4px rgb(212 166 80/.25)}
+.tl span{display:block;color:var(--mute);font-size:12px}
+.role{color:#b4c6ba}.kpi em.warn{color:#8a5a00}.b5{font-weight:500}.none{color:#61746a}
+.foot{color:var(--mute);font-size:12px;margin-top:22px}.foot a{color:var(--green);text-decoration:underline}
+.toast{position:fixed;right:24px;bottom:24px;background:var(--green);color:#fff;border-radius:10px;padding:12px 16px;font-size:13px;transform:translateY(120px);visibility:hidden;transition:transform .35s;z-index:9}.toast.on{transform:none;visibility:visible}
+@media (max-width:980px){.app{grid-template-columns:1fr}aside{flex-direction:row;overflow-x:auto;padding:10px;gap:2px}aside .sep,aside .me,.lg{display:none}main{padding:22px 18px}.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.search input{width:100%}.bar{width:60px}.hide-s{display:none}}
+</style>
+</head>
+<body>
+<aside class="demo" aria-label="Aviso">Software de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a> · editora fictícia, dados ilustrativos</aside>
+<div class="app">
+<aside aria-label="Navegação"><div class="lg">margem<b>.</b></div>
+<button type="button" aria-current="page"><i></i>Produção</button><button type="button"><i></i>Títulos</button><button type="button"><i></i>Autores</button><button type="button"><i></i>Gráficas</button><button type="button"><i></i>Distribuição</button>
+<p class="sep">Relatórios</p><button type="button"><i></i>Custos por título</button><button type="button"><i></i>Vendas</button>
+<div class="me"><span>IV</span><div>Inês Valente<br><small class="role">Editora</small></div></div></aside>
+<main id="main">
+<div class="top"><div><h1>Produção editorial</h1><p>Semana 51 · dezembro 2026</p></div><div class="search"><input type="search" id="q" placeholder="Procurar título ou autor" aria-label="Procurar"><button class="prim" id="new" type="button">+ Novo título</button></div></div>
+<div class="kpis"><div class="kpi"><small>Títulos em produção</small><b>14</b><em>3 entram em gráfica esta semana</em></div><div class="kpi"><small>Tiragem total</small><b>23 400</b><em>exemplares previstos</em></div><div class="kpi"><small>Provas pendentes</small><b>6</b><em class="warn">2 com o autor</em></div><div class="kpi"><small>Custo médio</small><b>3,18 €</b><em>por exemplar</em></div></div>
+<div class="grid">
+<section class="panel"><div class="ph"><h2>Títulos em curso</h2><div class="seg" role="group" aria-label="Filtrar por fase"><button type="button" aria-pressed="true" data-f="all">Todos</button><button type="button" aria-pressed="false" data-f="Provas">Provas</button><button type="button" aria-pressed="false" data-f="Paginação">Paginação</button><button type="button" aria-pressed="false" data-f="Gráfica">Gráfica</button></div></div>
+<table><thead><tr><th>Título</th><th>Fase</th><th class="hide-s">Progresso</th><th>Saída</th></tr></thead><tbody id="rows"></tbody></table></section>
+<section class="panel det" id="det" aria-live="polite"></section>
+</div>
+<p class="foot">Projeto de demonstração. A Margem é uma editora fictícia e todos os dados são ilustrativos. Design e desenvolvimento: <a href="https://latewindstudio.com">Late Wind Studio</a>.</p>
+</main></div>
+<div class="toast" id="t" role="status"></div>
+<script>
+const D=[
+{t:'A linha da costa',a:'Inês Valente',f:'Provas',c:'st-p',p:78,s:'09 jan',tir:'3 000',pg:'248',pap:'Munken Print 90 g',h:['Contrato assinado','Edição de texto','Paginação','Provas com a autora','Gráfica']},
+{t:'Casas de granito',a:'Rui Amaral',f:'Gráfica',c:'st-g',p:92,s:'16 jan',tir:'2 500',pg:'184',pap:'Munken Pure 120 g',h:['Contrato assinado','Edição de texto','Paginação','Provas','Gráfica']},
+{t:'O ofício da página',a:'Ana Teixeira',f:'Paginação',c:'st-l',p:45,s:'30 jan',tir:'1 800',pg:'312',pap:'Holmen Book 70 g',h:['Contrato assinado','Edição de texto','Paginação','Provas','Gráfica']},
+{t:'Mar de inverno',a:'Tiago Morais',f:'Revisão',c:'st-r',p:22,s:'13 fev',tir:'2 000',pg:'156',pap:'Munken Print 90 g',h:['Contrato assinado','Revisão','Paginação','Provas','Gráfica']},
+{t:'Jardins do Norte',a:'Clara Fonseca',f:'Paginação',c:'st-l',p:52,s:'27 fev',tir:'4 000',pg:'224',pap:'Arctic Volume 115 g',h:['Contrato assinado','Edição de texto','Paginação','Provas','Gráfica']},
+{t:'Cartas do estuário',a:'Miguel Rocha',f:'Provas',c:'st-p',p:70,s:'06 mar',tir:'1 500',pg:'132',pap:'Munken Print 90 g',h:['Contrato assinado','Edição de texto','Paginação','Provas','Gráfica']}];
+const R=document.getElementById('rows'),X=document.getElementById('det');let F='all',Q='',sel=0;
+function stage(d){return {Revisão:1,Paginação:2,Provas:3,Gráfica:4}[d.f]??2}
+function det(i){const d=D[i];const k=stage(d);X.innerHTML=`<span class="st ${d.c}">${d.f}</span><h3>${d.t}</h3><p class="who">${d.a}</p><dl><dt>Tiragem</dt><dd>${d.tir} exemplares</dd><dt>Páginas</dt><dd>${d.pg}</dd><dt>Papel</dt><dd>${d.pap}</dd><dt>Saída prevista</dt><dd>${d.s} 2027</dd></dl><ol class="tl">${d.h.map((h,j)=>`<li class="${j<k?'done':j===k?'now':''}">${h}<span>${j<k?'concluído':j===k?'em curso':'por fazer'}</span></li>`).join('')}</ol>`}
+function bars(){R.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%')}
+function draw(){const v=D.map((d,i)=>[d,i]).filter(([d])=>(F==='all'||d.f===F)&&(d.t+d.a).toLowerCase().includes(Q));R.innerHTML=v.map(([d,i])=>`<tr tabindex="0" data-i="${i}" aria-selected="${i===sel}"><td><b class="b5">${d.t}</b><small>${d.a}</small></td><td><span class="st ${d.c}">${d.f}</span></td><td class="hide-s"><aside class="bar" aria-label="Aviso"><i data-w="${d.p}"></i></aside></td><td>${d.s}</td></tr>`).join('')||'<tr><td colspan="4" class="none">Nenhum título encontrado.</td></tr>';bars()}
+R.addEventListener('click',e=>{const r=e.target.closest('tr[data-i]');if(r){sel=+r.dataset.i;draw();det(sel)}});
+R.addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest('tr[data-i]');if(r){sel=+r.dataset.i;draw();det(sel)}}});
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));F=b.dataset.f;draw()}));
+document.getElementById('q').addEventListener('input',e=>{Q=e.target.value.toLowerCase();draw()});
+const T=document.getElementById('t');document.getElementById('new').addEventListener('click',()=>{T.textContent='Demonstração: aqui abriria o formulário de novo título.';T.classList.add('on');setTimeout(()=>T.classList.remove('on'),2400)});
+draw();det(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matéria — Oficina de papel, Porto · Projeto de demonstração</title>
+<meta name="description" content="Loja online de demonstração criada por Late Wind Studio para uma oficina de papel fictícia.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 0A100 100 0 0 1 100 200Z' fill='%23b5532f'/%3E%3Cpath d='M100 0A100 100 0 0 0 100 200Z' fill='%233a302b'/%3E%3C/svg%3E">
+<link rel="preload" href="../fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fraunces;src:url(../fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Schib;src:url(../fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--terra:#b5532f;--char:#231d1a;--coal:#3a302b;--paper:#f3ece2;--cream:#faf6f0;--mute:#7a6d63;--line:#e2d8cb;--w:1240px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Schib,system-ui,sans-serif;color:var(--char);background:var(--cream);-webkit-font-smoothing:antialiased;line-height:1.5}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.fr{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.bar{background:var(--char);color:#efe6da;font-size:13px;text-align:center;padding:9px 16px}
+.bar a{text-decoration:underline;color:#e9a07d}
+header{position:sticky;top:0;z-index:20;background:rgb(250 246 240/.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:66px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
+.logo{font-family:Fraunces,serif;font-size:28px;letter-spacing:-.02em}
+.logo b{color:var(--terra);font-weight:400}
+.nav .r{display:flex;justify-content:flex-end;gap:22px;align-items:center;font-size:15px}
+.cart{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:var(--char)}
+.cart span:not(.vh){min-width:22px;height:22px;border-radius:11px;background:var(--terra);color:#fff;font-size:12px;display:grid;place-items:center;padding:0 6px;transition:transform .3s}
+.cart span.pop{transform:scale(1.3)}
+.hero{padding:28px 0 0}
+.hero-g{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;min-height:600px}
+.h-copy{background:var(--char);color:#f3ece2;border-radius:24px;padding:56px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.h-copy .k{color:#c9b9a8}
+.h-copy h1{font-size:clamp(48px,5.8vw,84px);line-height:1;margin-top:auto;position:relative;z-index:1}
+.h-copy h1 i{color:#e08a62}
+.h-copy p{color:#cdbfb1;font-size:17px;max-width:32ch;margin-top:22px;position:relative;z-index:1}
+.half{position:absolute;right:-90px;bottom:-90px;width:340px;height:340px;border-radius:50%;background:linear-gradient(90deg,var(--coal) 50%,var(--terra) 50%);opacity:.95}
+.h-img{border-radius:24px;overflow:hidden;position:relative}
+.h-img img{object-position:55% 50%}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:14px 26px;font-size:15px;font-weight:500;border:0;transition:background .2s,transform .2s}
+.btn-l{background:#f3ece2;color:var(--char);margin-top:32px;align-self:flex-start;position:relative;z-index:1}
+.btn-l:hover{background:#fff}
+section.blk{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px}
+.head h2{font-size:clamp(38px,4.4vw,58px);line-height:1.02}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);background:none;border-radius:999px;padding:8px 16px;font-size:14px;color:var(--char)}
+.filters button[aria-pressed=true]{background:var(--char);border-color:var(--char);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.p{display:flex;flex-direction:column}
+.p .ph{aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--paper);position:relative}
+.p .ph img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.p:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;left:12px;top:12px;background:#fff;border-radius:999px;font-size:12px;padding:4px 10px}
+.p h3{font-size:17px;font-weight:600;margin-top:16px}
+.p .d{font-size:14px;color:var(--mute);margin-top:2px}
+.p .row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.p .pr{font-family:Fraunces,serif;font-size:22px;color:var(--terra)}
+.add{border:1px solid var(--char);background:none;border-radius:999px;padding:7px 14px;font-size:13px;color:var(--char);transition:background .2s,color .2s}
+.add:hover,.add.ok{background:var(--char);color:#fff}
+.p[hidden]{display:none}
+.story{background:var(--paper)}
+.story .g{display:grid;grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}
+.story .ph{border-radius:24px;overflow:hidden;aspect-ratio:1/1.05}
+.story h2{font-size:clamp(40px,4.8vw,64px);line-height:1.02;margin:18px 0 24px}
+.story h2 i{color:var(--terra)}
+.story p{font-size:18px;color:#5d5149;max-width:40ch}
+.steps{list-style:none;margin-top:36px;display:grid;gap:0;border-top:1px solid var(--line)}
+.steps li{display:flex;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+.steps b{font-family:Fraunces,serif;font-weight:400;color:var(--terra);min-width:28px}
+.ir .g{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}
+.ir h2{font-size:clamp(38px,4.4vw,58px);line-height:1.02;margin:16px 0 20px}
+.ir p{color:#5d5149;font-size:17px;max-width:38ch}
+.ir-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}
+.ir-top{display:flex;justify-content:space-between;align-items:start}
+.ir-top b{font-family:Fraunces,serif;font-weight:400;font-size:52px;line-height:1;letter-spacing:-.02em}
+.up{background:#e7f2ea;color:#2f7a48;border-radius:999px;font-size:13px;padding:4px 10px}
+.ir-card svg{width:100%;height:120px;margin:18px 0 6px}
+.docs{list-style:none;border-top:1px solid var(--line)}
+.docs li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.docs span{color:var(--mute);font-size:13px}
+.small{font-size:12px;color:var(--mute);margin-top:14px}
+.news{background:var(--char);color:#f3ece2;text-align:center}
+.news h2{font-size:clamp(36px,4vw,54px);line-height:1.05}
+.news p{color:#cdbfb1;margin:16px auto 30px;max-width:44ch}
+.news form{display:flex;gap:10px;justify-content:center;max-width:460px;margin:0 auto}
+.news input{flex:1;border-radius:999px;border:1px solid #5a4d45;background:transparent;color:#fff;padding:14px 20px;font:inherit;font-size:15px}
+.news input::placeholder{color:#a8998c}
+.news .btn{background:var(--terra);color:#fff}
+footer{padding:64px 0 44px;font-size:14px;color:var(--mute)}
+.f{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+.f a{color:var(--terra);text-decoration:underline}
+.op30{object-position:30% 50%}.mt12{margin-top:12px}.vh{position:absolute;left:-9999px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,120px);visibility:hidden;background:var(--char);color:#fff;border-radius:999px;padding:12px 20px;font-size:14px;transition:transform .4s cubic-bezier(.2,.7,.2,1);z-index:50}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media (max-width:960px){
+ .nav{grid-template-columns:auto 1fr}.nav ul{display:none}
+ .hero-g,.story .g,.ir .g{grid-template-columns:1fr;gap:28px}.hero-g{min-height:0}.h-copy{padding:36px;min-height:420px}.h-img{aspect-ratio:4/3}
+ .grid{grid-template-columns:1fr 1fr}.head{flex-direction:column;align-items:start}
+ section.blk{padding:80px 0}
+ .news form{flex-direction:column}
+ .half{width:200px;height:200px;right:-70px;bottom:-70px;opacity:.6}
+ .h-copy p{max-width:26ch}
+}
+</style>
+</head>
+<body>
+<aside class="bar" aria-label="Aviso">Projeto de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a> · marca fictícia, nada é vendido</aside>
+<header><nav class="nav wrap" aria-label="Principal">
+<ul><li><a href="#loja">Cadernos</a></li><li><a href="#loja">Papel</a></li><li><a href="#oficina">Oficina</a></li><li><a href="#investidores">Investidores</a></li></ul>
+<a class="logo" href="#top">matéria<b>.</b></a>
+<div class="r"><a href="#loja">Procurar</a><button class="cart" type="button"><span class="vh">Cesto, artigos:</span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span id="n">0</span></button></div>
+</nav></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-g">
+<div class="h-copy"><p class="k">Oficina de papel · Porto · desde 1998</p><h1 class="fr">O cuidado está no <i>detalhe</i>.</h1><p>Papel feito à mão, cadernos cosidos um a um e edições de autor, numa oficina aberta a visitas.</p><a class="btn btn-l" href="#loja">Ver a coleção de inverno</a><span class="half" aria-hidden="true"></span></div>
+<div class="h-img"><img src="../img/book.webp" alt="Caderno com capa em tela terracota e costura à vista" fetchpriority="high"></div>
+</div></section>
+<section class="blk" id="loja"><div class="wrap">
+<div class="head rv"><div><p class="k">Coleção de inverno</p><h2 class="fr mt12">Papel com intenção.</h2></div>
+<div class="filters" role="group" aria-label="Filtrar produtos"><button type="button" aria-pressed="true" data-f="all">Todos</button><button type="button" aria-pressed="false" data-f="c">Cadernos</button><button type="button" aria-pressed="false" data-f="p">Papel</button><button type="button" aria-pressed="false" data-f="k">Cartões</button></div></div>
+<div class="grid">
+<article class="p rv" data-c="c"><div class="ph"><img src="../img/book.webp" alt="Caderno cosido à mão" loading="lazy" class="op30"><span class="tag">Novo</span></div><h3>Caderno cosido à mão</h3><p class="d">Capa em tela · 120 páginas</p><div class="row"><span class="pr">24 €</span><button class="add" type="button">Adicionar</button></div></article>
+<article class="p rv" data-c="p"><div class="ph"><img src="../img/torn.webp" alt="Folhas de papel de algodão com bordas irregulares" loading="lazy"></div><h3>Papel de algodão</h3><p class="d">A4 · 10 folhas · 300 g</p><div class="row"><span class="pr">16 €</span><button class="add" type="button">Adicionar</button></div></article>
+<article class="p rv" data-c="p"><div class="ph"><img src="../img/stack.webp" alt="Pilha de papéis de várias texturas" loading="lazy"></div><h3>Bloco de amostras</h3><p class="d">Seis texturas de papel</p><div class="row"><span class="pr">12 €</span><button class="add" type="button">Adicionar</button></div></article>
+<article class="p rv" data-c="k"><div class="ph"><img src="../img/leaf.webp" alt="Cartão impresso com folha em relevo" loading="lazy"><span class="tag">Edição limitada</span></div><h3>Cartões impressos</h3><p class="d">Pack de 8 · tipografia</p><div class="row"><span class="pr">9 €</span><button class="add" type="button">Adicionar</button></div></article>
+</div></div></section>
+<section class="blk story" id="oficina"><div class="wrap g">
+<div class="ph rv"><img src="../img/torn.webp" alt="Papel feito à mão com fibras visíveis" loading="lazy"></div>
+<div class="rv"><p class="k">A oficina</p><h2 class="fr">Feito <i>à mão</i>, no Porto.</h2><p>Cada folha passa por quatro mãos antes de chegar a casa. Trabalhamos com algodão reciclado e tintas à base de água.</p>
+<ol class="steps"><li><b>01</b>Polpa de algodão reciclado</li><li><b>02</b>Folha formada à mão e prensada</li><li><b>03</b>Secagem lenta, dois dias</li><li><b>04</b>Corte, costura e embalagem</li></ol></div>
+</div></section>
+<section class="blk ir" id="investidores"><div class="wrap g">
+<div class="rv"><p class="k">Investidores</p><h2 class="fr">A mesma clareza, para quem investe.</h2><p>Resultados, apresentações e calendário financeiro no mesmo website da loja, com a mesma identidade.</p></div>
+<div class="ir-card rv"><div class="ir-top"><div><p class="k">Cotação · ilustrativa</p><b>8,42 €</b></div><span class="up">+1,2 %</span></div>
+<svg viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 92 L50 88 L100 95 L150 80 L200 84 L250 70 L300 74 L350 60 L400 66 L450 50 L500 54 L550 38 L600 34" fill="none" stroke="#b5532f" stroke-width="2.5"/><path d="M0 92 L50 88 L100 95 L150 80 L200 84 L250 70 L300 74 L350 60 L400 66 L450 50 L500 54 L550 38 L600 34 L600 120 L0 120Z" fill="#b5532f" opacity=".08"/></svg>
+<ul class="docs"><li>Resultados do 3.º trimestre <span>12 nov 2026</span></li><li>Apresentação a investidores <span>12 nov 2026</span></li><li>Calendário financeiro 2027 <span>1 dez 2026</span></li></ul>
+<p class="small">Demonstração com dados simulados. A Matéria é uma marca fictícia.</p></div>
+</div></section>
+<section class="blk news"><div class="wrap rv"><h2 class="fr">Uma carta por estação.</h2><p>Novas edições, visitas à oficina e papel que só fazemos uma vez.</p>
+<form id="nf"><label class="vh" for="em">Email</label><input id="em" type="email" placeholder="O seu email" required><button class="btn" type="submit">Subscrever</button></form></div></section>
+</main>
+<footer><div class="wrap f"><span>Projeto de demonstração. A Matéria é uma marca fictícia; preços e cotação são ilustrativos e as fotografias foram geradas com IA.</span><span>Design e desenvolvimento: <a href="https://latewindstudio.com">Late Wind Studio</a></span></div></footer>
+<div class="toast" id="t" role="status" aria-live="polite"></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const T=document.getElementById('t');let tt;function toast(m){T.textContent=m;T.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>T.classList.remove('on'),2400)}
+document.getElementById('nf').addEventListener('submit',e=>{e.preventDefault();toast('Demonstração: nenhum email foi guardado.')});let n=0;const N=document.getElementById('n');
+document.querySelectorAll('.add').forEach(b=>b.addEventListener('click',()=>{n++;N.textContent=n;N.classList.add('pop');setTimeout(()=>N.classList.remove('pop'),300);b.classList.add('ok');b.textContent='No cesto';toast(b.closest('.p').querySelector('h3').textContent+' adicionado ao cesto')}));
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.p').forEach(p=>p.hidden=!(b.dataset.f==='all'||p.dataset.c===b.dataset.f))}));
+</script>
+</body>
+</html>

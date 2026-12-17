@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlântico — Instituto de estudos do mar · Projeto de demonstração</title>
+<meta name="description" content="Website de demonstração criado por Late Wind Studio para uma instituição fictícia de investigação marinha.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 40'%3E%3Cpath d='M2 34c12 0 18-6 24-16S40 2 52 4c-8 4-10 10-6 14 4 3 10 2 16 0-6 10-16 16-30 16z' fill='%231f3a5c'/%3E%3C/svg%3E">
+<link rel="preload" href="../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:News;src:url(../fonts/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:DM;src:url(../fonts/dmsans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{--navy:#1f3a5c;--ink:#16283f;--mute:#4d6178;--sand:#f4f1ea;--paper:#fbf9f4;--line:#dcd6ca;--buoy:#d7e34a;--w:1200px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:DM,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.5}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.serif{font-family:News,Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.demo{background:var(--ink);color:#e9eef4;font-size:13px;text-align:center;padding:9px 16px}
+.demo a{text-decoration:underline;color:var(--buoy)}
+header{position:sticky;top:0;z-index:20;background:rgb(251 249 244/.86);-webkit-backdrop-filter:saturate(160%) blur(16px);backdrop-filter:saturate(160%) blur(16px);border-bottom:1px solid rgb(22 40 63/.08)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:650;font-size:22px;letter-spacing:-.04em}
+.logo svg{width:34px}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--ink);opacity:.8}.nav ul a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;font-size:15px;font-weight:500;text-decoration:none;transition:transform .2s,background .2s}
+.btn-p{background:var(--navy);color:#fff}.btn-p:hover{background:var(--ink)}
+.btn-g{border:1px solid rgb(22 40 63/.25);color:var(--ink)}.btn-g:hover{background:#fff}
+.nav .btn{padding:9px 18px;font-size:14px}
+.hero{padding:72px 0 96px}
+.hero-g{display:grid;grid-template-columns:1fr 1.08fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(52px,7.2vw,104px);line-height:.98;margin:22px 0 28px}
+.hero h1 i{color:var(--navy)}
+.hero p.lead{font-size:20px;color:var(--mute);max-width:30ch}
+.hero .acts{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+.hero figure{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:5/4.4;box-shadow:0 40px 80px -40px rgb(22 40 63/.45)}
+.hero figure img{object-position:40% 50%;transform:scale(1.04);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.hero figure.in img{transform:scale(1)}
+.chip{position:absolute;left:18px;bottom:18px;background:rgb(255 255 255/.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:999px;padding:8px 14px;font-size:13px;display:flex;gap:8px;align-items:center}
+.chip i{width:8px;height:8px;border-radius:50%;background:#2fb36d;box-shadow:0 0 0 4px rgb(47 179 109/.18)}
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats .wrap>div{padding:40px 0 38px}
+.stats .wrap>div+div{padding-left:32px;border-left:1px solid var(--line)}
+.stats b{display:block;font-family:News,serif;font-weight:400;font-size:56px;letter-spacing:-.03em;color:var(--navy);line-height:1}
+.stats span{display:block;margin-top:10px;color:var(--mute);font-size:15px;max-width:20ch}
+section.blk{padding:120px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:48px}
+.head h2{font-size:clamp(38px,4.6vw,60px);line-height:1.02}
+.head p{max-width:38ch;color:var(--mute);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{text-decoration:none;display:block}
+.card .ph{aspect-ratio:4/3;border-radius:16px;overflow:hidden}
+.card .ph img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.04)}
+.card .k{margin-top:20px;display:block}
+.card h3{font-family:News,serif;font-weight:400;font-size:30px;letter-spacing:-.02em;margin-top:8px}
+.card p{color:var(--mute);margin-top:8px;font-size:16px;max-width:34ch}
+.card .more{display:inline-block;margin-top:14px;color:var(--navy);font-weight:500;font-size:15px}
+.live{background:var(--ink);color:#e9eef4}
+.live .g{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.live h2{font-size:clamp(38px,4.6vw,60px);line-height:1.02;color:#fff}
+.live p{color:#b4c2d2;margin-top:22px;font-size:17px;max-width:36ch}
+.live .k{color:var(--buoy)}
+.panel{background:#1d3350;border-radius:20px;padding:28px;border:1px solid rgb(255 255 255/.08)}
+.ph-top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#b4c2d2}
+.ph-top b{color:#fff;font-size:17px;font-weight:500}
+.tabs{display:flex;gap:6px;background:rgb(255 255 255/.06);border-radius:999px;padding:4px}
+.tabs button{border:0;background:none;color:#b4c2d2;font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.read{display:flex;gap:40px;margin:26px 0 8px}
+.read b{display:block;font-family:News,serif;font-weight:400;font-size:46px;color:#fff;letter-spacing:-.02em;line-height:1}
+.read span{font-size:13px;color:#8fa3b8}
+.panel svg{width:100%;height:170px;display:block;margin-top:14px}
+.note{font-size:12px;color:#8fa3b8;margin-top:14px}
+.report .g{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+.report .cover{max-width:420px;aspect-ratio:990/1400;border-radius:6px;overflow:hidden;box-shadow:0 2px 3px rgb(0 0 0/.12),24px 40px 80px -20px rgb(22 40 63/.35);transform:rotate(-2deg)}
+.report h2{font-size:clamp(38px,4.6vw,60px);line-height:1.02;margin:18px 0 22px}
+.report p{color:var(--mute);font-size:18px;max-width:40ch}
+.report ul{list-style:none;margin:30px 0 34px;border-top:1px solid var(--line)}
+.report li{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.report li span{color:var(--mute);font-size:14px}
+.band{position:relative;min-height:620px;color:#fff;display:flex;align-items:flex-end}
+.band img{position:absolute;inset:0}
+.band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(14 31 52/0) 30%,rgb(14 31 52/.82))}
+.band .wrap{position:relative;z-index:1;padding-bottom:80px;width:100%}
+.band h2{font-size:clamp(40px,5.4vw,76px);line-height:1;max-width:14ch}
+.band p{margin-top:18px;font-size:18px;color:#dce5ee;max-width:42ch}
+.band .btn{margin-top:28px;background:#fff;color:var(--ink)}
+footer{background:var(--sand);padding:80px 0 48px;font-size:15px}
+.f-g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer .fh{font-size:13px;font-weight:600;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:9px;color:var(--mute)}
+footer ul a{text-decoration:none}
+.f-note{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:24px;color:var(--mute);font-size:13px}
+.f-note a{color:var(--navy);text-decoration:underline}
+.f-about{color:var(--mute);margin-top:14px;max-width:28ch}.k-buoy{color:#d7e34a!important}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero figure img{transform:none}}
+@media (max-width:900px){
+ .nav ul{display:none}
+ .hero{padding:40px 0 64px}.hero-g,.live .g,.report .g{grid-template-columns:1fr;gap:40px}
+ .stats .wrap{grid-template-columns:1fr 1fr}.stats .wrap>div:nth-child(3){border-left:0;padding-left:0}.stats .wrap>div{padding:28px 0}.stats .wrap>div+div{padding-left:24px}.stats .wrap>div:nth-child(3){padding-left:0}
+ .stats b{font-size:42px}
+ section.blk{padding:80px 0}.head{flex-direction:column;align-items:start;gap:16px}
+ .cards{grid-template-columns:1fr;gap:40px}
+ .report .cover{max-width:280px}
+ .f-g{grid-template-columns:1fr 1fr}.f-note{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<aside class="demo" aria-label="Aviso">Projeto de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a> · instituição fictícia, dados ilustrativos</aside>
+<header><nav class="nav wrap" aria-label="Principal">
+<a class="logo" href="#top"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 34c12 0 18-6 24-16S40 2 52 4c-8 4-10 10-6 14 4 3 10 2 16 0-6 10-16 16-30 16z" fill="currentColor"/></svg>atlântico.</a>
+<ul><li><a href="#investigacao">Investigação</a></li><li><a href="#dados">Dados abertos</a></li><li><a href="#relatorio">Publicações</a></li><li><a href="#escolas">Escolas</a></li></ul>
+<a class="btn btn-p" href="#escolas">Apoiar o instituto</a>
+</nav></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-g">
+<div><p class="k">Instituto de estudos do mar · Lisboa</p>
+<h1 class="serif">O oceano, <i>explicado</i> com rigor.</h1>
+<p class="lead">Investigação independente sobre a costa portuguesa, publicada de forma aberta e acessível a todos.</p>
+<div class="acts"><a class="btn btn-p" href="#relatorio">Ler o relatório anual</a><a class="btn btn-g" href="#investigacao">Ver expedições</a></div></div>
+<figure class="rv"><img src="../img/cliff.webp" alt="Falésias da costa portuguesa sobre o Atlântico" fetchpriority="high"><span class="chip"><i></i>Expedição Berlengas · em curso</span></figure>
+</div></section>
+<section class="stats" aria-label="O instituto em números"><div class="wrap">
+<div><b>900 km</b><span>de costa monitorizada</span></div><div><b>12</b><span>estações oceanográficas</span></div><div><b>48</b><span>estudos em acesso aberto em 2025</span></div><div><b>3 200</b><span>alunos no programa de escolas</span></div>
+</div></section>
+<section class="blk" id="investigacao"><div class="wrap">
+<div class="head rv"><h2 class="serif">Três frentes de trabalho.</h2><p>Do fundo do mar à sala de aula: medimos, publicamos e explicamos o que acontece na costa.</p></div>
+<div class="cards">
+<a class="card rv" href="#dados"><div class="ph"><img src="../img/fish.webp" alt="Cardume de sardinhas em água azul" loading="lazy"></div><span class="k">Investigação</span><h3>Peixes pelágicos</h3><p>Como a temperatura da água muda as rotas da sardinha e do carapau.</p><span class="more">Ler os estudos ›</span></a>
+<a class="card rv" href="#dados"><div class="ph"><img src="../img/grass.webp" alt="Pradaria marinha em águas pouco profundas" loading="lazy"></div><span class="k">Conservação</span><h3>Pradarias marinhas</h3><p>Mapeamento das pradarias que guardam carbono e abrigam juvenis.</p><span class="more">Ver o mapa ›</span></a>
+<a class="card rv" href="#dados"><div class="ph"><img src="../img/buoy.webp" alt="Boia oceanográfica amarela no mar" loading="lazy"></div><span class="k">Dados abertos</span><h3>Rede de boias</h3><p>Doze boias medem ondulação e temperatura a cada dez minutos.</p><span class="more">Abrir os dados ›</span></a>
+</div></div></section>
+<section class="blk live" id="dados"><div class="wrap g">
+<div class="rv"><p class="k">Dados em tempo real</p><h2 class="serif">Cada boia publica o que mede.</h2><p>Os dados ficam disponíveis para investigadores, escolas e pescadores, sem pedidos nem formulários.</p></div>
+<div class="panel rv" id="buoy">
+<div class="ph-top"><div><b>Boia B-07</b><br>Berlengas · 39,4° N</div><div class="tabs" role="group" aria-label="Medição"><button type="button" aria-pressed="true" data-m="t">Temperatura</button><button type="button" aria-pressed="false" data-m="w">Ondulação</button></div></div>
+<div class="read"><div><b id="rv">16,4 °C</b><span id="rl">temperatura da água à superfície</span></div><div><b id="rv2">+0,6</b><span>face à média de dezembro</span></div></div>
+<svg viewBox="0 0 600 170" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gA" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d7e34a" stop-opacity=".35"/><stop offset="1" stop-color="#d7e34a" stop-opacity="0"/></linearGradient></defs><path id="area" fill="url(#gA)"/><path id="line" fill="none" stroke="#d7e34a" stroke-width="2.5"/></svg>
+<p class="note">Últimas 48 horas · dados ilustrativos</p>
+</div></div></section>
+<section class="blk report" id="relatorio"><div class="wrap g">
+<div class="cover rv"><img src="../img/a-rep-cover.webp" alt="Capa do relatório anual 2025 do Atlântico" loading="lazy"></div>
+<div class="rv"><p class="k">Relatório anual 2025</p><h2 class="serif">Um ano a medir o mar.</h2><p>O que aprendemos em doze meses de expedições, o que publicámos e como foi usado cada euro de financiamento.</p>
+<ul><li>Relatório anual 2025 <span>PDF · 8,2 MB</span></li><li>Contas e parecer do auditor <span>PDF · 1,1 MB</span></li><li>Resumo em inglês <span>PDF · 2,4 MB</span></li></ul>
+<a class="btn btn-p" href="#relatorio">Ler online</a></div>
+</div></section>
+<section class="band" id="escolas"><img src="../img/kelp.webp" alt="Floresta de laminárias vista debaixo de água" loading="lazy"><div class="wrap rv">
+<p class="k k-buoy">Programa de escolas</p><h2 class="serif">Levar a turma ao fundo do mar.</h2><p>Visitas à estação da Berlenga, materiais para professores e aulas com investigadores, para o 1.º ao 12.º ano.</p><a class="btn" href="#escolas">Inscrever uma turma</a></div></section>
+</main>
+<footer><div class="wrap">
+<div class="f-g"><div><a class="logo" href="#top"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 34c12 0 18-6 24-16S40 2 52 4c-8 4-10 10-6 14 4 3 10 2 16 0-6 10-16 16-30 16z" fill="currentColor"/></svg>atlântico.</a><p class="f-about">Instituto independente de estudos do mar. Lisboa, Portugal.</p></div>
+<div><p class="fh">Instituto</p><ul><li><a href="#investigacao">Investigação</a></li><li><a href="#relatorio">Publicações</a></li><li><a href="#escolas">Escolas</a></li></ul></div>
+<div><p class="fh">Dados</p><ul><li><a href="#dados">Rede de boias</a></li><li><a href="#dados">Arquivo</a></li><li><a href="#dados">API</a></li></ul></div>
+<div><p class="fh">Contacto</p><ul><li>Lisboa · Portugal</li><li>Newsletter mensal</li></ul></div></div>
+<div class="f-note"><span>Projeto de demonstração. O Atlântico é uma instituição fictícia; os dados são ilustrativos e as fotografias foram geradas com IA.</span><span>Design e desenvolvimento: <a href="https://latewindstudio.com">Late Wind Studio</a></span></div>
+</div></footer>
+<script>
+(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const D={t:{v:'16,4 °C',l:'temperatura da água à superfície',d:'+0,6',s:[15.6,15.8,15.7,16,16.1,15.9,16.2,16.4,16.3,16.1,16.3,16.6,16.5,16.4,16.7,16.6,16.4]},w:{v:'2,8 m',l:'altura significativa da ondulação',d:'−0,4',s:[3.6,3.4,3.5,3.1,3.2,2.9,3,2.7,2.9,2.6,2.8,2.5,2.7,3,2.9,2.7,2.8]}};
+const L=document.getElementById('line'),A=document.getElementById('area');
+function draw(k){const s=D[k].s,mn=Math.min(...s)-.2,mx=Math.max(...s)+.2,pts=s.map((v,i)=>[i*600/(s.length-1),160-(v-mn)/(mx-mn)*140]);let d='M'+pts.map(p=>p.map(n=>n.toFixed(1)).join(' ')).join(' L');L.setAttribute('d',d);A.setAttribute('d',d+' L600 170 L0 170Z');document.getElementById('rv').textContent=D[k].v;document.getElementById('rl').textContent=D[k].l;document.getElementById('rv2').textContent=D[k].d}
+draw('t');document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.m)}));})();
+</script>
+</body>
+</html>
