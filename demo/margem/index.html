@@ -3,112 +3,162 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Margem — Produção editorial · Software de demonstração</title>
+<title>Margem, produção editorial (software de demonstração)</title>
 <meta name="description" content="Painel de produção editorial de demonstração criado por Late Wind Studio para uma editora fictícia.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 140'%3E%3Cpath d='M0 140V60a60 60 0 0 1 120 0v80H84V62a24 24 0 0 0-48 0v78z' fill='%231e3328'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 140'%3E%3Cpath d='M0 140V60a60 60 0 0 1 120 0v80H84V62a24 24 0 0 0-48 0v78z' fill='%231f4d3a'/%3E%3C/svg%3E">
 <style>
-@font-face{font-family:Plex;src:url(../fonts/plex-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Plex;src:url(../fonts/plex-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Plex;src:url(../fonts/plex-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:News;src:url(../fonts/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
-:root{--green:#1e3328;--green2:#2c4a3a;--ochre:#d4a650;--bg:#f6f5f0;--card:#fff;--ink:#1b2a22;--mute:#55685e;--line:#e3e6df}
+@font-face{font-family:Plex;src:url(/demo/fonts/plex-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url(/demo/fonts/plex-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Plex;src:url(/demo/fonts/plex-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:News;src:url(/demo/fonts/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--bg:#f7f7f5;--panel:#fff;--ink:#1c1f1d;--mute:#5d645f;--line:#e4e5e1;--green:#1f4d3a;--ed:#cfd9d3;--pg:#a9c3d3;--pv:#e4c47c;--gr:#1f4d3a;--wk:48px}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Plex,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;font-size:14px}
-button{font:inherit;cursor:pointer}
-.demo{background:var(--ochre);color:#1b2a22;font-size:13px;text-align:center;padding:8px 14px}
-.demo a{text-decoration:underline;color:inherit;font-weight:600}
-.app{display:grid;grid-template-columns:232px 1fr;min-height:calc(100vh - 34px)}
-aside{background:var(--green);color:#dfe8e1;padding:22px 14px;display:flex;flex-direction:column;gap:4px}
-.lg{font-family:News,serif;font-size:26px;color:#f1ede2;padding:0 10px 24px;letter-spacing:-.01em}.lg b{color:var(--ochre);font-weight:400}
-aside button{display:flex;align-items:center;gap:10px;background:none;border:0;color:#cfdbd2;text-align:left;padding:10px;border-radius:8px;font-size:14px}
-aside button:hover{background:rgb(255 255 255/.06)}
-aside button[aria-current=page]{background:rgb(255 255 255/.1);color:#fff;font-weight:500}
-aside button i{width:14px;height:14px;border-radius:4px;border:1.5px solid currentColor;opacity:.8}
-aside button[aria-current=page] i{background:var(--ochre);border-color:var(--ochre);opacity:1}
-aside .sep{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#b4c6ba;padding:22px 10px 8px}
-aside .me{margin-top:auto;display:flex;gap:10px;align-items:center;padding:12px 10px;border-top:1px solid rgb(255 255 255/.1);font-size:13px}
-aside .me span{width:30px;height:30px;border-radius:50%;background:var(--ochre);color:var(--green);display:grid;place-items:center;font-weight:600}
-main{padding:30px 36px 48px;min-width:0}
-.top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.top h1{font-size:26px;font-weight:600;letter-spacing:-.01em}
-.top p{color:var(--mute);font-size:13px;margin-top:2px}
-.search{display:flex;gap:10px}
-.search input{width:260px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 14px;font:inherit}
-.prim{background:var(--green);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:500}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.kpi small{color:var(--mute);font-size:12px}
-.kpi b{display:block;font-size:30px;font-weight:600;letter-spacing:-.02em;margin-top:6px}
-.kpi em{font-style:normal;font-size:12px;color:#2f7a48}
-.grid{display:grid;grid-template-columns:1.7fr 1fr;gap:14px;margin-top:14px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:12px;flex-wrap:wrap}
-.ph h2{font-size:15px;font-weight:600}
-.seg{display:flex;gap:4px;background:var(--bg);border-radius:9px;padding:3px}
-.seg button{border:0;background:none;padding:6px 11px;border-radius:7px;font-size:12px;color:var(--mute)}
-.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgb(0 0 0/.08);font-weight:500}
-table{width:100%;border-collapse:collapse}
-th{font-size:11px;font-weight:500;color:var(--mute);text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
-td{padding:13px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
-tbody tr{cursor:pointer;transition:background .15s}
-tbody tr:hover{background:#fafaf6}
-tbody tr[aria-selected=true]{background:#f3efe2}
-td small{display:block;color:var(--mute);font-size:12px}
-.st{display:inline-block;border-radius:6px;padding:3px 8px;font-size:12px;font-weight:500}
-.st-p{background:#fbefd5;color:#8a5a00}.st-g{background:#e3f0e6;color:#256638}.st-l{background:#e6ecf7;color:#3c5a99}.st-r{background:#f8e3dd;color:#a2412a}
-.bar{height:6px;border-radius:3px;background:var(--line);width:110px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green)}
-.det h3{font-family:News,serif;font-weight:400;font-size:28px;letter-spacing:-.01em;margin:6px 0 2px}
-.det .who{color:var(--mute)}
-.det dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:20px 0;font-size:13px}
-.det dt{color:var(--mute)}
-.tl{list-style:none;border-left:2px solid var(--line);margin:8px 0 0 6px;padding-left:18px;display:grid;gap:14px}
-.tl li{position:relative;font-size:13px}.tl li:before{content:"";position:absolute;left:-25px;top:3px;width:10px;height:10px;border-radius:50%;background:var(--line)}
-.tl li.done:before{background:var(--green)}.tl li.now:before{background:var(--ochre);box-shadow:0 0 0 4px rgb(212 166 80/.25)}
-.tl span{display:block;color:var(--mute);font-size:12px}
-.role{color:#b4c6ba}.kpi em.warn{color:#8a5a00}.b5{font-weight:500}.none{color:#61746a}
-.foot{color:var(--mute);font-size:12px;margin-top:22px}.foot a{color:var(--green);text-decoration:underline}
-.toast{position:fixed;right:24px;bottom:24px;background:var(--green);color:#fff;border-radius:10px;padding:12px 16px;font-size:13px;transform:translateY(120px);visibility:hidden;transition:transform .35s;z-index:9}.toast.on{transform:none;visibility:visible}
-@media (max-width:980px){.app{grid-template-columns:1fr}aside{flex-direction:row;overflow-x:auto;padding:10px;gap:2px}aside .sep,aside .me,.lg{display:none}main{padding:22px 18px}.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.search input{width:100%}.bar{width:60px}.hide-s{display:none}}
+body{font-family:Plex,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;font-size:14px;line-height:1.45;font-variant-numeric:tabular-nums}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.notice{font-size:12.5px;color:var(--mute);padding:7px 24px;border-bottom:1px solid var(--line);background:#fff}
+.notice a{color:var(--ink)}
+.bar{height:58px;display:flex;align-items:center;gap:28px;padding:0 24px;background:#fff;border-bottom:1px solid var(--line)}
+.lg{font-family:News,Georgia,serif;font-size:24px;letter-spacing:-.01em;color:var(--green)}
+.tabs{display:flex;gap:4px;height:100%}
+.tabs button{height:100%;padding:0 12px;color:var(--mute);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button[aria-current=page]{color:var(--ink);border-color:var(--ink);font-weight:500}
+.bar .sp{margin-left:auto;display:flex;gap:10px;align-items:center}
+.bar input{width:240px;border:1px solid var(--line);border-radius:6px;padding:7px 11px;background:var(--bg)}
+.prim{background:var(--green);color:#fff;border-radius:6px;padding:8px 14px;font-weight:500}
+.prim:hover{background:#163a2b}
+.av{width:30px;height:30px;border-radius:50%;background:#e9e2cf;display:grid;place-items:center;font-size:12px;font-weight:600;color:#5b4a1f}
+main{padding:28px 24px 40px;max-width:1600px;margin:0 auto}
+.ttl{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.ttl h1{font-size:24px;font-weight:600;letter-spacing:-.01em}
+.ttl p{color:var(--mute);margin-top:2px}
+.kp{display:flex;gap:0;margin-top:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.kp div{flex:1;padding:14px 18px}
+.kp div+div{border-left:1px solid var(--line)}
+.kp small{color:var(--mute);font-size:12.5px}
+.kp b{display:block;font-size:24px;font-weight:500;letter-spacing:-.01em;margin-top:2px}
+.kp em{font-style:normal;font-size:12.5px;color:var(--mute)}
+.kp em.w{color:#8a5a00}
+.work>*{min-width:0}.work{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;margin-top:20px;align-items:start}
+.pn{background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.ph h2{font-size:14px;font-weight:600}
+.leg{display:flex;gap:16px;font-size:12.5px;color:var(--mute);flex-wrap:wrap}
+.leg span{display:inline-flex;align-items:center;gap:6px}
+.leg i{width:14px;height:8px;border-radius:2px}.l-ed{background:var(--ed)}.l-pg{background:var(--pg)}.l-pv{background:var(--pv)}.l-gr{background:var(--gr)}.leg i.l-out{width:9px;height:9px;transform:rotate(45deg);border:2px solid var(--ink);background:#fff;border-radius:0}
+.gw{overflow-x:auto}
+.g{display:grid;grid-template-columns:224px repeat(17,var(--wk));min-width:calc(224px + 17 * var(--wk))}
+.g .h{font-size:11.5px;color:var(--mute);padding:8px 0 8px 6px;border-bottom:1px solid var(--line);border-left:1px solid var(--line);white-space:nowrap}
+.g .h.m{font-weight:600;color:var(--ink)}
+.g .h0{border-left:0;padding-left:16px}
+.r{display:contents}
+.t{display:flex;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);text-align:left;width:100%;min-width:0}
+.cv{width:24px;height:34px;border-radius:1px 3px 3px 1px;flex:none;box-shadow:inset 3px 0 0 rgb(0 0 0/.12),0 1px 2px rgb(0 0 0/.12)}
+.t b{font-family:News,Georgia,serif;font-weight:500;font-size:16px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t small{color:var(--mute);font-size:12.5px}
+.t>span{min-width:0}
+.lane{grid-column:2/-1;position:relative;border-bottom:1px solid var(--line);background:repeating-linear-gradient(90deg,transparent 0 calc(var(--wk) - 1px),var(--line) calc(var(--wk) - 1px) var(--wk))}
+.seg{position:absolute;top:50%;height:16px;margin-top:-8px;border-radius:3px}
+.seg.ed{background:var(--ed)}.seg.pg{background:var(--pg)}.seg.pv{background:var(--pv)}.seg.gr{background:var(--gr)}
+.out{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;transform:rotate(45deg);background:#fff;border:2px solid var(--ink)}
+.r.sel .t,.r.sel .lane{background-color:#f3f5f1}
+.r:hover .t{background:#fafaf8}
+.today{position:absolute;top:0;bottom:0;width:0;border-left:1.5px solid #b0442c;pointer-events:none;z-index:2}
+.today span{position:absolute;top:-1px;left:4px;background:#fff;padding:0 3px;font-size:11px;color:#b0442c;font-weight:500;white-space:nowrap}
+.gb{position:relative}
+.det{padding:20px}
+.det .ph2{display:flex;gap:16px}
+.det .cvb{width:72px;height:104px;border-radius:2px 5px 5px 2px;flex:none;box-shadow:inset 6px 0 0 rgb(0 0 0/.12),0 8px 18px -8px rgb(0 0 0/.35);padding:10px 8px;color:#fff;font-family:News,Georgia,serif;font-size:11px;line-height:1.15}
+.det h3{font-family:News,Georgia,serif;font-weight:500;font-size:24px;line-height:1.15;letter-spacing:-.01em}
+.det .who{color:var(--mute);margin-top:4px}
+.det .ph3{margin-top:8px;font-size:12.5px;font-weight:500}
+.det dl{display:grid;grid-template-columns:auto 1fr;margin-top:20px;border-top:1px solid var(--line)}
+.det dt,.det dd{padding:9px 0;border-bottom:1px solid var(--line)}
+.det dt{color:var(--mute);padding-right:18px}
+.steps{list-style:none;margin-top:20px}
+.steps li{display:grid;grid-template-columns:18px 1fr auto;gap:10px;align-items:center;padding:7px 0}
+.steps i{width:10px;height:10px;border-radius:50%;border:1.5px solid #b9beb9}
+.steps li.done i{background:var(--green);border-color:var(--green)}
+.steps li.now i{background:var(--pv);border-color:#a37c1e}
+.steps li span:last-child{color:var(--mute);font-size:12.5px}
+.det .act{margin-top:20px;display:flex;gap:8px}
+.ghost{border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.ghost:hover{background:var(--bg)}
+.foot{color:var(--mute);font-size:12.5px;margin-top:24px}
+.foot a{color:var(--ink)}
+.toast{position:fixed;right:24px;bottom:24px;background:var(--ink);color:#fff;border-radius:6px;padding:11px 14px;font-size:13px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:none}
+@media (max-width:1100px){.work{grid-template-columns:1fr}.bar input{width:160px}}
+@media (max-width:720px){.tabs,.bar input,.av{display:none}.kp{flex-wrap:wrap}.kp div{flex:1 1 50%}.kp div:nth-child(3){border-left:0}.kp div:nth-child(n+3){border-top:1px solid var(--line)}.g{grid-template-columns:200px repeat(17,var(--wk))}.notice{padding:7px 16px}main{padding:20px 16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<aside class="demo" aria-label="Aviso">Software de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a> · editora fictícia, dados ilustrativos</aside>
-<div class="app">
-<aside aria-label="Navegação"><div class="lg">margem<b>.</b></div>
-<button type="button" aria-current="page"><i></i>Produção</button><button type="button"><i></i>Títulos</button><button type="button"><i></i>Autores</button><button type="button"><i></i>Gráficas</button><button type="button"><i></i>Distribuição</button>
-<p class="sep">Relatórios</p><button type="button"><i></i>Custos por título</button><button type="button"><i></i>Vendas</button>
-<div class="me"><span>IV</span><div>Inês Valente<br><small class="role">Editora</small></div></div></aside>
-<main id="main">
-<div class="top"><div><h1>Produção editorial</h1><p>Semana 51 · dezembro 2026</p></div><div class="search"><input type="search" id="q" placeholder="Procurar título ou autor" aria-label="Procurar"><button class="prim" id="new" type="button">+ Novo título</button></div></div>
-<div class="kpis"><div class="kpi"><small>Títulos em produção</small><b>14</b><em>3 entram em gráfica esta semana</em></div><div class="kpi"><small>Tiragem total</small><b>23 400</b><em>exemplares previstos</em></div><div class="kpi"><small>Provas pendentes</small><b>6</b><em class="warn">2 com o autor</em></div><div class="kpi"><small>Custo médio</small><b>3,18 €</b><em>por exemplar</em></div></div>
-<div class="grid">
-<section class="panel"><div class="ph"><h2>Títulos em curso</h2><div class="seg" role="group" aria-label="Filtrar por fase"><button type="button" aria-pressed="true" data-f="all">Todos</button><button type="button" aria-pressed="false" data-f="Provas">Provas</button><button type="button" aria-pressed="false" data-f="Paginação">Paginação</button><button type="button" aria-pressed="false" data-f="Gráfica">Gráfica</button></div></div>
-<table><thead><tr><th>Título</th><th>Fase</th><th class="hide-s">Progresso</th><th>Saída</th></tr></thead><tbody id="rows"></tbody></table></section>
-<section class="panel det" id="det" aria-live="polite"></section>
-</div>
-<p class="foot">Projeto de demonstração. A Margem é uma editora fictícia e todos os dados são ilustrativos. Design e desenvolvimento: <a href="https://latewindstudio.com">Late Wind Studio</a>.</p>
-</main></div>
+<aside class="notice" aria-label="Aviso">Software de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Editora fictícia, dados ilustrativos.</aside>
+<header class="bar">
+ <span class="lg">margem</span>
+ <nav class="tabs" aria-label="Secções"><button type="button" aria-current="page">Produção</button><button type="button">Títulos</button><button type="button">Autores</button><button type="button">Gráficas</button><button type="button">Vendas</button></nav>
+ <div class="sp"><label class="vh" for="q">Procurar título ou autor</label><input type="search" id="q" placeholder="Procurar título ou autor"><button type="button" class="prim" id="new">Novo título</button><span class="av" title="Inês Valente, editora">IV</span></div>
+</header>
+<main>
+ <div class="ttl"><div><h1>Produção</h1><p>Semana 51, 14 a 20 de dezembro de 2026</p></div></div>
+ <div class="kp">
+  <div><small>Títulos em produção</small><b>14</b><em>3 entram em gráfica esta semana</em></div>
+  <div><small>Tiragem prevista</small><b>23 400</b><em>exemplares até março</em></div>
+  <div><small>Provas por devolver</small><b>6</b><em class="w">2 atrasadas pelo autor</em></div>
+  <div><small>Custo médio</small><b>3,18 €</b><em>por exemplar</em></div>
+ </div>
+ <div class="work">
+  <section class="pn" aria-labelledby="gh">
+   <div class="ph"><h2 id="gh">Calendário de produção</h2>
+    <div class="leg" aria-hidden="true"><span><i class="l-ed"></i>Edição</span><span><i class="l-pg"></i>Paginação</span><span><i class="l-pv"></i>Provas</span><span><i class="l-gr"></i>Gráfica</span><span><i class="l-out"></i>Saída</span></div></div>
+   <div class="gw"><div class="gb"><div class="g" id="g"></div></div></div>
+  </section>
+  <section class="pn det" id="det" aria-live="polite"></section>
+ </div>
+ <p class="foot">Projeto de demonstração. A Margem é uma editora fictícia e todos os dados são ilustrativos. Design e desenvolvimento: <a href="https://latewindstudio.com">Late Wind Studio</a>.</p>
+</main>
 <div class="toast" id="t" role="status"></div>
 <script>
+(()=>{
+// weeks from 30 Nov 2026; s=[ed,pg,pv,gr] as [start,end] week indexes
+const W=17,TODAY=2.5;
 const D=[
-{t:'A linha da costa',a:'Inês Valente',f:'Provas',c:'st-p',p:78,s:'09 jan',tir:'3 000',pg:'248',pap:'Munken Print 90 g',h:['Contrato assinado','Edição de texto','Paginação','Provas com a autora','Gráfica']},
-{t:'Casas de granito',a:'Rui Amaral',f:'Gráfica',c:'st-g',p:92,s:'16 jan',tir:'2 500',pg:'184',pap:'Munken Pure 120 g',h:['Contrato assinado','Edição de texto','Paginação','Provas','Gráfica']},
-{t:'O ofício da página',a:'Ana Teixeira',f:'Paginação',c:'st-l',p:45,s:'30 jan',tir:'1 800',pg:'312',pap:'Holmen Book 70 g',h:['Contrato assinado','Edição de texto','Paginação','Provas','Gráfica']},
-{t:'Mar de inverno',a:'Tiago Morais',f:'Revisão',c:'st-r',p:22,s:'13 fev',tir:'2 000',pg:'156',pap:'Munken Print 90 g',h:['Contrato assinado','Revisão','Paginação','Provas','Gráfica']},
-{t:'Jardins do Norte',a:'Clara Fonseca',f:'Paginação',c:'st-l',p:52,s:'27 fev',tir:'4 000',pg:'224',pap:'Arctic Volume 115 g',h:['Contrato assinado','Edição de texto','Paginação','Provas','Gráfica']},
-{t:'Cartas do estuário',a:'Miguel Rocha',f:'Provas',c:'st-p',p:70,s:'06 mar',tir:'1 500',pg:'132',pap:'Munken Print 90 g',h:['Contrato assinado','Edição de texto','Paginação','Provas','Gráfica']}];
-const R=document.getElementById('rows'),X=document.getElementById('det');let F='all',Q='',sel=0;
-function stage(d){return {Revisão:1,Paginação:2,Provas:3,Gráfica:4}[d.f]??2}
-function det(i){const d=D[i];const k=stage(d);X.innerHTML=`<span class="st ${d.c}">${d.f}</span><h3>${d.t}</h3><p class="who">${d.a}</p><dl><dt>Tiragem</dt><dd>${d.tir} exemplares</dd><dt>Páginas</dt><dd>${d.pg}</dd><dt>Papel</dt><dd>${d.pap}</dd><dt>Saída prevista</dt><dd>${d.s} 2027</dd></dl><ol class="tl">${d.h.map((h,j)=>`<li class="${j<k?'done':j===k?'now':''}">${h}<span>${j<k?'concluído':j===k?'em curso':'por fazer'}</span></li>`).join('')}</ol>`}
-function bars(){R.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%')}
-function draw(){const v=D.map((d,i)=>[d,i]).filter(([d])=>(F==='all'||d.f===F)&&(d.t+d.a).toLowerCase().includes(Q));R.innerHTML=v.map(([d,i])=>`<tr tabindex="0" data-i="${i}" aria-selected="${i===sel}"><td><b class="b5">${d.t}</b><small>${d.a}</small></td><td><span class="st ${d.c}">${d.f}</span></td><td class="hide-s"><aside class="bar" aria-label="Aviso"><i data-w="${d.p}"></i></aside></td><td>${d.s}</td></tr>`).join('')||'<tr><td colspan="4" class="none">Nenhum título encontrado.</td></tr>';bars()}
-R.addEventListener('click',e=>{const r=e.target.closest('tr[data-i]');if(r){sel=+r.dataset.i;draw();det(sel)}});
-R.addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest('tr[data-i]');if(r){sel=+r.dataset.i;draw();det(sel)}}});
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));F=b.dataset.f;draw()}));
+{t:'A linha da costa',a:'Inês Valente',c:'#2f5f7a',s:[[0,1],[1,2.5],[2.5,5],[5,6]],o:6.3,tir:'3 000',pg:248,pap:'Munken Print 90 g',gf:'Gráfica Maiadouro'},
+{t:'Casas de granito',a:'Rui Amaral',c:'#7a6a5a',s:[[0,.5],[.5,1.5],[1.5,2.4],[2.4,4]],o:4.4,tir:'2 500',pg:184,pap:'Munken Pure 120 g',gf:'Gráfica Maiadouro'},
+{t:'O ofício da página',a:'Ana Teixeira',c:'#1f4d3a',s:[[0,2],[2,5],[5,7],[7,8.5]],o:8.6,tir:'1 800',pg:312,pap:'Holmen Book 70 g',gf:'Norprint'},
+{t:'Mar de inverno',a:'Tiago Morais',c:'#3d4a6b',s:[[1,4],[4,7],[7,9.5],[9.5,10.5]],o:10.9,tir:'2 000',pg:156,pap:'Munken Print 90 g',gf:'Norprint'},
+{t:'Jardins do Norte',a:'Clara Fonseca',c:'#6b7d3a',s:[[0,3],[3,6],[6,9],[9,12]],o:12.6,tir:'4 000',pg:224,pap:'Arctic Volume 115 g',gf:'Gráfica Maiadouro'},
+{t:'Cartas do estuário',a:'Miguel Rocha',c:'#8a4b3c',s:[[2,5],[5,8],[8,11],[11,13]],o:13.6,tir:'1 500',pg:132,pap:'Munken Print 90 g',gf:'Norprint'},
+{t:'Quintais',a:'Sofia Lemos',c:'#a07a2c',s:[[4,7],[7,10],[10,13],[13,15]],o:15.6,tir:'2 200',pg:176,pap:'Holmen Book 80 g',gf:'Gráfica Maiadouro'}];
+const PH=['Edição','Paginação','Provas','Gráfica'],K=['ed','pg','pv','gr'];
+const months=[['dez',0,5],['jan',5,9],['fev',9,13],['mar',13,17]];
+const start=new Date(2026,10,30);
+const g=document.getElementById('g'),X=document.getElementById('det');let sel=0,Q='';
+const fmt=w=>{const d=new Date(start);d.setDate(d.getDate()+Math.round(w*7));return d.toLocaleDateString('pt-PT',{day:'numeric',month:'short'}).replace('.','')};
+const phaseAt=d=>{const i=d.s.findIndex(([a,b])=>TODAY>=a&&TODAY<b);return i<0?(TODAY<d.s[0][0]?-1:4):i};
+function head(){let h='<div class="h h0">Título</div>';for(let w=0;w<W;w++){const d=new Date(start);d.setDate(d.getDate()+w*7);const p=new Date(d);p.setDate(p.getDate()-7);const m=w===0||p.getMonth()!==d.getMonth();h+=`<div class="h${m?' m':''}">${m?d.toLocaleDateString('pt-PT',{month:'short'}).replace('.','')+' ':''}${d.getDate()}</div>`}return h}
+function draw(){
+ const v=D.map((d,i)=>[d,i]).filter(([d])=>(d.t+d.a).toLowerCase().includes(Q));
+ g.innerHTML=head()+v.map(([d,i])=>`<div class="r${i===sel?' sel':''}"><button type="button" class="t" data-i="${i}" aria-pressed="${i===sel}"><span class="cv" style="background:${d.c}" aria-hidden="true"></span><span><b>${d.t}</b><small>${d.a}</small></span></button><div class="lane" aria-hidden="true">${d.s.map(([a,b],k)=>`<span class="seg ${K[k]}" style="left:calc(${a} * var(--wk) + 2px);width:calc(${b-a} * var(--wk) - 4px)"></span>`).join('')}<span class="out" style="left:calc(${d.o} * var(--wk))"></span></div></div>`).join('')+(v.length?'':'<div style="grid-column:1/-1;padding:20px 16px;color:var(--mute)">Nenhum título com esse nome ou autor.</div>');
+ let t=g.parentNode.querySelector('.today');if(!t){t=document.createElement('div');t.className='today';t.innerHTML='<span>hoje</span>';g.parentNode.appendChild(t)}
+ t.style.left=`calc(${getComputedStyle(g).gridTemplateColumns.split(' ')[0]} + ${TODAY} * var(--wk))`;
+}
+function det(i){const d=D[i],p=phaseAt(d);
+ X.innerHTML=`<div class="ph2"><div class="cvb" style="background:${d.c}" aria-hidden="true">${d.t}</div><div><h3>${d.t}</h3><p class="who">${d.a}</p><p class="ph3">${p<0?'Ainda não começou':p>3?'Concluído':PH[p]+' até '+fmt(d.s[p][1])}</p></div></div>
+ <dl><dt>Saída</dt><dd>${fmt(d.o)} de ${(()=>{const x=new Date(start);x.setDate(x.getDate()+Math.round(d.o*7));return x.getFullYear()})()}</dd><dt>Tiragem</dt><dd>${d.tir} exemplares</dd><dt>Páginas</dt><dd>${d.pg}</dd><dt>Papel</dt><dd>${d.pap}</dd><dt>Gráfica</dt><dd>${d.gf}</dd></dl>
+ <ol class="steps">${PH.map((h,k)=>`<li class="${k<p?'done':k===p?'now':''}"><i aria-hidden="true"></i><span>${h}</span><span>${fmt(d.s[k][0])} a ${fmt(d.s[k][1])}</span></li>`).join('')}</ol>
+ <div class="act"><button type="button" class="prim" data-m="Demonstração: as provas seriam enviadas ao autor.">Enviar provas</button><button type="button" class="ghost" data-m="Demonstração: abriria a ficha completa do título.">Abrir ficha</button></div>`}
+g.addEventListener('click',e=>{const b=e.target.closest('.t');if(b){sel=+b.dataset.i;draw();det(sel)}});
 document.getElementById('q').addEventListener('input',e=>{Q=e.target.value.toLowerCase();draw()});
-const T=document.getElementById('t');document.getElementById('new').addEventListener('click',()=>{T.textContent='Demonstração: aqui abriria o formulário de novo título.';T.classList.add('on');setTimeout(()=>T.classList.remove('on'),2400)});
+const T=document.getElementById('t');let tt;const toast=m=>{T.textContent=m;T.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>T.classList.remove('on'),2400)};
+document.getElementById('new').onclick=()=>toast('Demonstração: abriria o formulário de novo título.');
+X.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b)toast(b.dataset.m)});
 draw();det(0);
+})();
 </script>
 </body>
 </html>
