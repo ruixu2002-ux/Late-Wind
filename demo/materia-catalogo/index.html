@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catálogo de inverno da Matéria (projeto de demonstração)</title>
+<meta name="description" content="Catálogo de demonstração para folhear, criado por Late Wind Studio para uma oficina de papel fictícia.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23f2f1ed'/%3E%3Ctext x='20' y='29' font-family='Georgia' font-size='26' text-anchor='middle' fill='%231d1c1a'%3Em%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/demo/img/cat/cover.webp" as="image">
+<style>
+@font-face{font-family:CasD;src:url(/demo/fonts/caslon-display.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Schib;src:url(/demo/fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--paper:#f2f1ed;--ink:#1d1c1a;--graph:#625e57;--line:#d9d6cf;--blue:#2c3a6b;--pad:clamp(20px,4vw,56px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Schib,system-ui,sans-serif;color:var(--ink);background:#e7e4dd;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.notice{font-size:13px;color:var(--graph);padding:8px var(--pad);border-bottom:1px solid var(--line);background:var(--paper);display:flex;justify-content:space-between;gap:16px;align-items:center}
+.notice .back{flex:none;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;padding:28px var(--pad) 0}
+.logo{font-family:CasD,Georgia,serif;font-size:30px;text-decoration:none}
+header p{font-size:15px;color:var(--graph)}
+header p a{color:var(--ink);text-underline-offset:4px}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px var(--pad) 36px;gap:28px}
+.stage{width:min(100%,calc((100vh - 260px) * 1.414),1180px);aspect-ratio:1.414}
+.book{position:relative;width:100%;height:100%;perspective:2600px;transition:transform .9s cubic-bezier(.3,.7,.2,1)}
+.book.closed{transform:translateX(-25%)}
+.book.ended{transform:translateX(25%)}
+.leaf{position:absolute;top:0;right:0;width:50%;height:100%;transform-style:preserve-3d;transform-origin:0 50%;transition:transform .9s cubic-bezier(.3,.7,.2,1)}
+.leaf.turned{transform:rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:var(--paper)}
+.face img{width:100%;height:100%;object-fit:cover;display:block}
+.face.front{box-shadow:inset 18px 0 24px -18px rgb(0 0 0/.28),0 20px 40px -20px rgb(0 0 0/.35)}
+.face.back{transform:rotateY(180deg);box-shadow:inset -18px 0 24px -18px rgb(0 0 0/.28),0 20px 40px -20px rgb(0 0 0/.35)}
+.leaf:first-child .face.front{border-radius:0 3px 3px 0}
+.controls{display:flex;align-items:center;gap:20px;font-size:15px}
+.controls button{min-width:44px;min-height:44px;padding:0 16px;border:1px solid rgb(29 28 26/.25);border-radius:999px}
+.controls button:hover:not(:disabled){border-color:var(--ink)}
+.controls button:disabled{opacity:.35;cursor:default}
+.where{min-width:9.5em;text-align:center;color:var(--graph);font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--graph);padding:0 var(--pad) 28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:560px){.notice{flex-direction:column;align-items:flex-start;gap:4px}.stage{width:100%}}
+@media (prefers-reduced-motion:reduce){.book,.leaf{transition:none}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<aside class="notice" aria-label="Aviso"><span>Projeto de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Marca fictícia, nada é vendido.</span><a class="back" href="https://latewindstudio.com/trabalho">Voltar a Late Wind Studio</a></aside>
+<header><a class="logo" href="/demo/materia/">matéria</a><p>Coleção de inverno 2026, 8 páginas. <a href="/demo/materia/">Ver a loja online</a></p></header>
+<main>
+ <h1 class="sr-only">Matéria, catálogo de inverno 2026</h1>
+ <div class="stage"><section class="book closed" id="book" aria-roledescription="catálogo" aria-label="Catálogo de inverno"></section></div>
+ <div class="controls"><button type="button" id="prev" aria-label="Página anterior" disabled>Anterior</button><span class="where" id="where" aria-live="polite">Capa</span><button type="button" id="next" aria-label="Página seguinte">Seguinte</button></div>
+</main>
+<footer><span>Projeto de demonstração. A Matéria é uma marca fictícia; as fotografias foram geradas com IA.</span><span>Design e paginação: <a href="https://latewindstudio.com">Late Wind Studio</a></span></footer>
+<script>
+(()=>{
+const pages=[['cover','Capa do catálogo Coleção de inverno'],['l','Papel de algodão com a margem rasgada, com o título Papel feito à mão, no Porto'],['r','Página de produtos com quatro artigos e preços'],['3','Mãos a levantar uma forma de papel da tina'],['4','Página A oficina, com as quatro etapas do papel'],['5','Bloco de amostras com seis papéis e as especificações'],['6','Página Visite a oficina, com um cartão em relevo seco'],['back','Contracapa azul com o nome matéria']];
+const book=document.getElementById('book'),leaves=[];
+for(let i=0;i<pages.length;i+=2){const l=document.createElement('div');l.className='leaf';
+ l.innerHTML=`<div class="face front"><img src="/demo/img/cat/${pages[i][0]}.webp" alt="${pages[i][1]}" ${i?'loading="lazy"':''}></div><div class="face back"><img src="/demo/img/cat/${pages[i+1][0]}.webp" alt="${pages[i+1][1]}" loading="lazy"></div>`;
+ book.appendChild(l);leaves.push(l)}
+let at=0;const n=leaves.length;
+const where=document.getElementById('where'),prev=document.getElementById('prev'),next=document.getElementById('next');
+const label=()=>at===0?'Capa':at===n?'Contracapa':`Páginas ${at*2}–${at*2+1} de 8`;
+function show(){leaves.forEach((l,i)=>{l.classList.toggle('turned',i<at);l.style.zIndex=i<at?i+1:n-i});
+ book.classList.toggle('closed',at===0);book.classList.toggle('ended',at===n);
+ prev.disabled=at===0;next.disabled=at===n;where.textContent=label()}
+next.onclick=()=>{if(at<n){at++;show()}};prev.onclick=()=>{if(at>0){at--;show()}};
+book.addEventListener('click',e=>{const r=book.getBoundingClientRect();(e.clientX-r.left>r.width/2?next:prev).click()});
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()});
+show();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atlântico Campo, app de expedições (projeto de demonstração)</title>
+<meta name="description" content="App de demonstração para equipas de campo, criada por Late Wind Studio para uma instituição fictícia de investigação marinha.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f2536">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 40'%3E%3Cpath d='M2 34c12 0 18-6 24-16S40 2 52 4c-8 4-10 10-6 14 4 3 10 2 16 0-6 10-16 16-30 16z' fill='%230f2536'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Pub;src:url(/demo/fonts/publicsans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--paper:#f6f8f8;--ink:#0f2536;--slate:#4e5f6b;--line:#d3dce0;--sea:#2f6f86;--buoy:#f0b429;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pub,system-ui,sans-serif;color:var(--ink);background:#e6ecee;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+.notice{font-size:13px;color:var(--slate);padding:8px clamp(16px,4vw,48px);border-bottom:1px solid var(--line);background:#fff;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.notice a{color:var(--ink)}.notice .back{flex:none;font-weight:600;text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(32px,6vw,72px) clamp(16px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:clamp(40px,7vw,110px);align-items:center}
+.intro h1{font-weight:500;font-size:clamp(36px,4.4vw,60px);line-height:1.02;letter-spacing:-.035em;max-width:12ch}
+.intro p{color:var(--slate);font-size:18px;line-height:1.55;margin-top:22px;max-width:38ch}
+.intro ul{list-style:none;margin-top:30px;border-top:1px solid var(--ink);max-width:38ch}
+.intro li{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.intro .links{margin-top:28px;display:flex;gap:24px;font-size:15px;font-weight:600}
+.intro .links a{text-underline-offset:4px}
+/* phone */
+.phone{width:390px;height:800px;border-radius:56px;background:#0b0d10;padding:12px;box-shadow:0 0 0 2px #2a2d33,0 40px 80px -30px rgb(15 37 54/.55)}
+.screen{position:relative;width:100%;height:100%;border-radius:44px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.status{height:50px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:0 30px;font-size:15px;font-weight:600}
+.status i{width:120px;height:32px;border-radius:20px;background:#0b0d10;position:absolute;left:50%;top:10px;transform:translateX(-50%)}
+.view{flex:1;overflow-y:auto;padding:6px 18px 24px;scrollbar-width:none}
+.view::-webkit-scrollbar{display:none}
+.view[hidden]{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:36px}
+.top .bk{color:var(--sea);font-size:16px;display:flex;align-items:center;gap:4px;padding:6px 0}
+h2.t{font-size:32px;font-weight:600;letter-spacing:-.025em;margin:6px 0 4px}
+.sub{color:var(--slate);font-size:14px}
+.sub.note{margin-top:10px}
+.card{background:var(--card);border-radius:16px;margin-top:16px;overflow:hidden}
+.trip{position:relative;height:150px;background:#24455a url(/demo/img/berlenga.webp) center/cover}
+.trip:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(8 22 33/0),rgb(8 22 33/.7))}
+.trip div{position:absolute;left:16px;bottom:14px;right:16px;color:#fff;z-index:1}
+.trip b{display:block;font-size:20px;font-weight:600;letter-spacing:-.01em}
+.trip span{font-size:13px;opacity:.85}
+.kv{display:grid;grid-template-columns:repeat(3,1fr)}
+.kv div{padding:12px 14px;font-size:12px;color:var(--slate)}
+.kv div+div{border-left:1px solid var(--line)}
+.kv b{display:block;font-size:18px;font-weight:500;color:var(--ink);margin-top:2px}
+.sec{font-size:13px;color:var(--slate);margin:22px 4px 0}
+.list{list-style:none}
+.list li{display:flex;align-items:center;gap:12px;padding:13px 16px;font-size:16px}
+.list li+li{border-top:1px solid var(--line)}
+.list li button{display:flex;align-items:center;gap:12px;width:100%;text-align:left}
+.chk{width:22px;height:22px;border-radius:50%;border:1.5px solid #9fb0b9;flex:none;display:grid;place-items:center}
+li.done .chk{background:var(--sea);border-color:var(--sea)}
+li.done .chk:after{content:"";width:6px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+li.done .tx{color:var(--slate);text-decoration:line-through}
+.tx{flex:1}.tx small{display:block;font-size:13px;color:var(--slate)}
+.val{font-size:15px;color:var(--slate)}
+.chev{color:#9fb0b9;font-size:20px;line-height:1}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--buoy);flex:none}
+.dot.off{background:#c3ccd1}
+.big{display:flex;gap:28px;margin-top:14px}
+.big div{font-size:13px;color:var(--slate)}
+.big b{display:block;font-size:34px;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
+.seg{display:flex;background:#e3e9ec;border-radius:10px;padding:3px;margin-top:18px}
+.seg button{flex:1;padding:7px;border-radius:8px;font-size:14px;color:var(--slate)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgb(15 37 54/.12)}
+.chart{padding:14px 10px 8px}
+.chart svg{width:100%;height:170px;display:block}
+.chart .ax{font-size:10px;fill:var(--slate)}
+form .field{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-size:16px}
+form .field+.field{border-top:1px solid var(--line)}
+form select,form input{border:0;background:none;text-align:right;color:var(--slate);max-width:60%}
+form input[type=number]{width:80px}
+form textarea{width:100%;border:0;resize:none;min-height:84px;padding:12px 16px;font-size:15px;background:none}
+.save{width:100%;margin-top:18px;background:var(--ink);color:#fff;border-radius:14px;padding:15px;font-size:16px;font-weight:600}
+.save:hover{background:var(--sea)}
+.tabs{flex:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);background:rgb(255 255 255/.92);padding:8px 8px 26px}
+.tabs button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:#5d6e7a;padding:4px}
+.tabs button svg{width:24px;height:24px}
+.tabs button[aria-current=page]{color:var(--sea)}
+.toast{position:absolute;left:18px;right:18px;bottom:96px;background:var(--ink);color:#fff;border-radius:14px;padding:13px 16px;font-size:14px;opacity:0;transform:translateY(8px);transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:none}
+.foot{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 32px;font-size:13px;color:var(--slate)}
+@media (max-width:860px){
+ .wrap{grid-template-columns:1fr;padding:0}
+ .intro{padding:28px 20px 0}
+ .phone{width:100%;height:auto;border-radius:0;padding:0;box-shadow:none;background:none}
+ .screen{border-radius:0;height:calc(100svh - 40px);min-height:640px}
+ .status{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<aside class="notice" aria-label="Aviso"><span>Projeto de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Instituição fictícia, dados ilustrativos.</span><a class="back" href="https://latewindstudio.com/trabalho">Voltar a Late Wind Studio</a></aside>
+<main class="wrap">
+ <div class="intro">
+  <h1>Atlântico Campo, a app das equipas no mar.</h1>
+  <p>Os investigadores do Atlântico usam-na a bordo para seguir a expedição do dia, ver as leituras das boias e registar observações, mesmo com pouca rede.</p>
+  <ul><li>Expedição do dia, com tarefas para marcar</li><li>Doze estações com as últimas 48 horas</li><li>Registo de observações em menos de um minuto</li></ul>
+  <div class="links"><a href="/demo/atlantico/">Ver o website do Atlântico</a></div>
+ </div>
+ <div class="phone"><div class="screen">
+  <div class="status" aria-hidden="true"><span>9:41</span><i></i><span>5G</span></div>
+
+  <section class="view" id="v-hoje" aria-label="Hoje">
+   <div class="top"><span class="sub">Quinta, 18 de dezembro</span></div>
+   <h2 class="t">Hoje</h2>
+   <div class="card"><div class="trip"><div><b>Expedição Berlengas</b><span>Saída de Peniche às 7:30, regresso às 16:00</span></div></div>
+    <div class="kv"><div>Água<b>16,4 °C</b></div><div>Ondulação<b>2,1 m</b></div><div>Vento<b>NO 18</b></div></div></div>
+   <p class="sec">Tarefas da equipa</p>
+   <div class="card"><ul class="list" id="tasks">
+    <li class="done"><button type="button" aria-pressed="true"><span class="chk" aria-hidden="true"></span><span class="tx">Calibrar sonda CTD<small>Marta Silveira</small></span></button></li>
+    <li><button type="button" aria-pressed="false"><span class="chk" aria-hidden="true"></span><span class="tx">Recolher amostras na estação B-07<small>Equipa toda</small></span></button></li>
+    <li><button type="button" aria-pressed="false"><span class="chk" aria-hidden="true"></span><span class="tx">Fotografar a pradaria a 8 m<small>Rui Amaral</small></span></button></li>
+    <li><button type="button" aria-pressed="false"><span class="chk" aria-hidden="true"></span><span class="tx">Verificar a bateria da boia<small>Tiago Morais</small></span></button></li>
+   </ul></div>
+   <p class="sec">Observações de hoje</p>
+   <div class="card"><ul class="list" id="obs"><li><span class="tx">Golfinho-comum, grupo de 6<small>10:12, ao largo da ilha</small></span></li></ul></div>
+  </section>
+
+  <section class="view" id="v-est" aria-label="Estações" hidden>
+   <h2 class="t">Estações</h2><p class="sub">Leitura mais recente de cada boia</p>
+   <div class="card"><ul class="list" id="stations"></ul></div>
+  </section>
+
+  <section class="view" id="v-det" aria-label="Estação" hidden>
+   <div class="top"><button type="button" class="bk" id="back">‹ Estações</button></div>
+   <h2 class="t" id="dn">Berlengas</h2><p class="sub" id="dw"></p>
+   <div class="big"><div>Água<b id="dt"></b></div><div>Ondulação<b id="dwv"></b></div></div>
+   <div class="seg" role="group" aria-label="Medição"><button type="button" aria-pressed="true" data-k="t">Temperatura</button><button type="button" aria-pressed="false" data-k="w">Ondulação</button></div>
+   <div class="card chart"><svg id="ch" viewBox="0 0 320 170" preserveAspectRatio="none" role="img" aria-label="Gráfico das últimas 48 horas"></svg></div>
+   <p class="sub note">Últimas 48 horas. Dados ilustrativos.</p>
+  </section>
+
+  <section class="view" id="v-reg" aria-label="Registar" hidden>
+   <h2 class="t">Registar</h2><p class="sub">Nova observação na expedição de hoje</p>
+   <form id="f">
+    <div class="card">
+     <label class="field">Espécie<select id="sp"><option>Golfinho-comum</option><option>Roaz</option><option>Tartaruga-comum</option><option>Cagarra</option><option>Sardinha (cardume)</option></select></label>
+     <label class="field">Quantidade<input id="qt" type="number" min="1" value="1" inputmode="numeric"></label>
+     <label class="field">Estação<select id="st"></select></label>
+    </div>
+    <div class="card"><label class="vh" for="nt">Notas</label><textarea id="nt" placeholder="Notas (opcional)"></textarea></div>
+    <button class="save" type="submit">Guardar observação</button>
+   </form>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+  <nav class="tabs" aria-label="Secções da app">
+   <button type="button" data-v="v-hoje" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Hoje</button>
+   <button type="button" data-v="v-est"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12M8 7h8M7 21l2-6h6l2 6M4 21h16"/></svg>Estações</button>
+   <button type="button" data-v="v-reg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Registar</button>
+  </nav>
+ </div></div>
+</main>
+<footer><p class="foot">Projeto de demonstração. O Atlântico é uma instituição fictícia; os dados são ilustrativos e as fotografias foram geradas com IA. Design e desenvolvimento: <a href="https://latewindstudio.com">Late Wind Studio</a>.</p></footer>
+<script>
+(()=>{
+const S=[['Caminha','Foz do Minho',14.1,2.6],['Viana do Castelo','Ao largo de Viana',14.4,2.8],['Leixões','Porto de Leixões, Matosinhos',14.6,2.4],['Aveiro','Barra de Aveiro',14.9,2.5],['Figueira da Foz','Cabo Mondego',15.2,2.3],['Nazaré','Canhão da Nazaré',15.5,3.4],['Berlengas','Ilha da Berlenga, ao largo de Peniche',16.4,2.1],['Cabo da Roca','Ponto mais ocidental do continente',16.1,2.6],['Sesimbra','Baía de Sesimbra',16.6,1.2],['Sines','Porto de Sines',16.9,1.9],['Sagres','Cabo de São Vicente',17.2,2.2],['Faro','Ria Formosa',17.8,.8]];
+const f=(n,u)=>n.toFixed(1).replace('.',',')+u;
+const views=[...document.querySelectorAll('.view')],tabs=[...document.querySelectorAll('.tabs button')];
+function go(id){views.forEach(v=>v.hidden=v.id!==id);const t=id==='v-det'?'v-est':id;tabs.forEach(b=>{if(b.dataset.v===t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});document.getElementById(id).scrollTop=0}
+tabs.forEach(b=>b.onclick=()=>go(b.dataset.v));
+document.querySelectorAll('#tasks button').forEach(b=>b.onclick=()=>{const li=b.parentElement,d=li.classList.toggle('done');b.setAttribute('aria-pressed',d)});
+const ul=document.getElementById('stations'),st=document.getElementById('st');
+S.forEach((s,i)=>{const li=document.createElement('li');li.innerHTML=`<button type="button"><span class="dot${i===9?' off':''}" aria-hidden="true"></span><span class="tx">${s[0]}<small>${i===9?'Sem leitura há 3 horas':'Há '+(2+i%7)+' min'}</small></span><span class="val">${f(s[2],' °C')}</span><span class="chev" aria-hidden="true">›</span></button>`;li.querySelector('button').onclick=()=>open(i);ul.appendChild(li);
+ const o=document.createElement('option');o.textContent=s[0];if(i===6)o.selected=true;st.appendChild(o)});
+let cur=6,key='t';
+function series(i,k){const s=S[i],b=k==='t'?s[2]:s[3],a=[];for(let h=0;h<=48;h++)a.push(k==='t'?b-.5+Math.sin((h+i*3)/7.6)*.45+Math.sin(h/3.1+i)*.12+h/48*.4:Math.max(.3,b-.6+Math.sin((h+i*5)/9)*.7+Math.sin(h/2.3+i)*.18+h/48*.5));return a}
+function draw(){const v=series(cur,key),mn=Math.min(...v),mx=Math.max(...v),r=mx-mn||1,X=h=>h/48*320,Y=n=>138-(n-mn)/r*118,u=key==='t'?' °C':' m';
+ const g=[0,24,48].map(h=>`<line x1="${X(h)}" x2="${X(h)}" y1="8" y2="146" stroke="#d3dce0" vector-effect="non-scaling-stroke"/><text class="ax" x="${h===48?X(h)-2:X(h)+3}" text-anchor="${h===48?'end':'start'}" y="164">${h===48?'agora':'−'+(48-h)+' h'}</text>`).join('');
+ document.getElementById('ch').innerHTML=g+`<polyline points="${v.map((n,h)=>X(h).toFixed(1)+','+Y(n).toFixed(1)).join(' ')}" fill="none" stroke="#0f2536" stroke-width="2" vector-effect="non-scaling-stroke"/><circle cx="320" cy="${Y(v[48]).toFixed(1)}" r="4" fill="#f0b429" stroke="#0f2536" stroke-width="1.5" vector-effect="non-scaling-stroke"/><text class="ax" x="3" y="${Y(mx)-5}">${f(mx,u)}</text><text class="ax" x="3" y="${Y(mn)+13}">${f(mn,u)}</text>`}
+function open(i){cur=i;const s=S[i];document.getElementById('dn').textContent=s[0];document.getElementById('dw').textContent=s[1];document.getElementById('dt').textContent=f(s[2],' °C');document.getElementById('dwv').textContent=f(s[3],' m');draw();go('v-det')}
+document.getElementById('back').onclick=()=>go('v-est');
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{key=b.dataset.k;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+const T=document.getElementById('toast');let tt;const toast=m=>{T.textContent=m;T.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>T.classList.remove('on'),2200)};
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const sp=document.getElementById('sp').value,q=document.getElementById('qt').value,s=st.value;
+ const now=new Date(),hh=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
+ const li=document.createElement('li');li.innerHTML=`<span class="tx">${sp}${+q>1?', '+q:''}<small>${hh}, estação ${s}</small></span>`;document.getElementById('obs').prepend(li);
+ e.target.reset();st.value='Berlengas';go('v-hoje');toast('Observação guardada. Demonstração: nada foi enviado.')});
+})();
+</script>
+</body>
+</html>

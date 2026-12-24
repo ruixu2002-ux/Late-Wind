@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23f2f1ed'/%3E%3Ctext x='20' y='29' font-family='Georgia' font-size='26' text-anchor='middle' fill='%231d1c1a'%3Em%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="/demo/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/demo/img/book.webp" as="image">
+<link rel="preload" href="/demo/img/hero.webp" as="image">
 <style>
 @font-face{font-family:CasD;src:url(/demo/fonts/caslon-display.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Cas;src:url(/demo/fonts/caslon-400.woff2) format("woff2");font-display:swap}
@@ -36,7 +36,7 @@ header{position:sticky;top:0;z-index:30;background:rgb(242 241 237/.92);-webkit-
 .cart b.pop{transform:translateY(-3px)}
 /* hero */
 .hero figure{height:min(74vh,760px);min-height:420px;overflow:hidden;background:var(--linen)}
-.hero figure img{object-position:50% 30%}
+.hero figure img{object-position:50% 50%}
 .hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:var(--pad);padding-top:44px;padding-bottom:clamp(72px,10vw,140px);align-items:end}
 h1,h2{font-family:CasD,Georgia,serif;font-weight:400;letter-spacing:-.015em}
 .hero h1{font-size:clamp(46px,6.4vw,104px);line-height:.98;max-width:12ch}
@@ -118,10 +118,11 @@ footer{font-size:14px;color:var(--graph);border-top:1px solid var(--line)}
  .grid{gap:36px 14px}.p h3{font-size:17px}.p .row{flex-direction:column;gap:2px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.notice{display:flex;justify-content:space-between;gap:16px;align-items:center}.notice .back{flex:none;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}@media (max-width:560px){.notice{flex-direction:column;align-items:flex-start;gap:4px}}
 </style>
 </head>
 <body>
-<aside class="notice" aria-label="Aviso">Projeto de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Marca fictícia, nada é vendido.</aside>
+<aside class="notice" aria-label="Aviso"><span>Projeto de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Marca fictícia, nada é vendido.</span><a class="back" href="https://latewindstudio.com/trabalho">Voltar a Late Wind Studio</a></aside>
 <header>
  <nav class="wrap nav" aria-label="Principal">
   <ul><li><a href="#colecao">Cadernos</a></li><li><a href="#papel">Papel</a></li><li><a href="#oficina">Oficina</a></li><li><a href="#investidores">Investidores</a></li></ul>
@@ -131,7 +132,7 @@ footer{font-size:14px;color:var(--graph);border-top:1px solid var(--line)}
 </header>
 <main id="top">
  <div class="hero">
-  <figure><img src="/demo/img/book.webp" alt="Caderno com capa em tela terracota e costura à vista, pousado sobre linho" fetchpriority="high"></figure>
+  <figure><img src="/demo/img/hero.webp" alt="Mesa da oficina com folhas de papel a secar num fio, uma forma de madeira e resmas de papel feito à mão" fetchpriority="high"></figure>
   <div class="wrap">
    <h1>Papel feito à mão no Porto, uma folha de cada vez.</h1>
    <div><p>Cadernos cosidos à mão, papel de algodão reciclado e pequenas edições de autor, feitos numa oficina aberta a visitas desde 1998.</p><a class="go" href="#colecao">Ver a coleção de inverno</a></div>
@@ -203,7 +204,7 @@ let n=0;const N=document.getElementById('n');
 document.querySelectorAll('.add').forEach(b=>b.addEventListener('click',()=>{if(b.classList.contains('ok'))return;n++;N.textContent=n;N.classList.add('pop');setTimeout(()=>N.classList.remove('pop'),300);b.classList.add('ok');b.textContent='No cesto';toast(b.closest('.p').querySelector('h3').textContent+' adicionado ao cesto')}));
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.p').forEach(p=>p.hidden=!(b.dataset.f==='all'||p.dataset.c===b.dataset.f))}));
 const D=[['Algodão','torn','Textura do papel de algodão','300 g/m²','A4, A3 e 50 × 70 cm','Algodão reciclado de retalhos têxteis','Rasgada à mão','Para aguarela, gravura e convites que se guardam.'],
-['Linho e algodão','notebook','Caderno com miolo de linho e algodão','180 g/m²','A5 e A4','Linho e algodão, meio por meio','Cortada a direito','Para escrever com caneta de aparo sem atravessar a folha.'],
+['Linho e algodão','linen','Folha de linho e algodão com marcas de caneta','180 g/m²','A5 e A4','Linho e algodão, meio por meio','Cortada a direito','Para escrever com caneta de aparo sem atravessar a folha.'],
 ['Amostras de cor','stack','Seis papéis de tons diferentes empilhados','120 a 250 g/m²','A5','Algodão tingido com pigmentos minerais','Rasgada à mão','Para escolher o papel de um convite ou de uma edição.'],
 ['Cartão de relevo','leaf','Cartão com uma folha em relevo seco','400 g/m²','A6 e quadrado 14 cm','Algodão prensado em duas camadas','Cortada a direito','Para cartões de visita e impressão em relevo seco.']];
 const sw=document.getElementById('sw');

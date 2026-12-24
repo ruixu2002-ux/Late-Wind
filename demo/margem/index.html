@@ -94,10 +94,11 @@ main{padding:28px 24px 40px;max-width:1600px;margin:0 auto}
 @media (max-width:1100px){.work{grid-template-columns:1fr}.bar input{width:160px}}
 @media (max-width:720px){.tabs,.bar input,.av{display:none}.kp{flex-wrap:wrap}.kp div{flex:1 1 50%}.kp div:nth-child(3){border-left:0}.kp div:nth-child(n+3){border-top:1px solid var(--line)}.g{grid-template-columns:200px repeat(17,var(--wk))}.notice{padding:7px 16px}main{padding:20px 16px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.notice{display:flex;justify-content:space-between;gap:16px;align-items:center}.notice .back{flex:none;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}@media (max-width:560px){.notice{flex-direction:column;align-items:flex-start;gap:4px}}
 </style>
 </head>
 <body>
-<aside class="notice" aria-label="Aviso">Software de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Editora fictícia, dados ilustrativos.</aside>
+<aside class="notice" aria-label="Aviso"><span>Software de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Editora fictícia, dados ilustrativos.</span><a class="back" href="https://latewindstudio.com/trabalho">Voltar a Late Wind Studio</a></aside>
 <header class="bar">
  <span class="lg">margem</span>
  <nav class="tabs" aria-label="Secções"><button type="button" aria-current="page">Produção</button><button type="button">Títulos</button><button type="button">Autores</button><button type="button">Gráficas</button><button type="button">Vendas</button></nav>
