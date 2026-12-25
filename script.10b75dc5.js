@@ -214,8 +214,8 @@ document.querySelectorAll('.v20-steps details').forEach(d => d.querySelector('su
   const heads = document.querySelectorAll('main h2, .mstage-name, .reel-head h2');
   const pics = document.querySelectorAll('.svc-card picture, .svc-card > img, .mstage picture, .mstage > img, .service-detail article picture, .selected-image picture, .sig-grid-mosaic > *, .sig-grid-stage > *, .sig-grid-anatomy > *, .sig-grid-strip figure');
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
-  heads.forEach(h => { if (h.getBoundingClientRect().top > vh) { h.classList.add('rv-h'); io.observe(h); } });
-  pics.forEach(p => { if (p.getBoundingClientRect().top > vh) { p.classList.add('rv-i'); io.observe(p); } });
+  // v55: no generic fade-in on scroll; motion only answers the visitor's actions
+  void heads; void pics; void io; void vh;
   // Apple-style service carousel: swipe or use the arrows, no scroll-jacking
   const reel = document.querySelector('.reel');
   if (reel) {
@@ -304,4 +304,24 @@ document.querySelectorAll('.v20-steps details').forEach(d => d.querySelector('su
   svg.innerHTML = `<filter id="lw-lg" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage href="${c.toDataURL()}" preserveAspectRatio="none" result="m"/><feDisplacementMap in="SourceGraphic" in2="m" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter>`;
   document.body.appendChild(svg);
   requestAnimationFrame(() => document.documentElement.setAttribute('data-lg', ''));
+})();
+
+// v55 home hero: three live demos in browser windows; chips or a click bring one forward
+(() => {
+  const box = document.querySelector('[data-demos]');
+  if (!box) return;
+  const wins = [...box.querySelectorAll('.lw-win')], chips = [...box.querySelectorAll('.lw-chips button')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let cur = 0, timer = 0;
+  const show = i => {
+    cur = i;
+    wins.forEach((w, k) => { const p = (k - i + wins.length) % wins.length; w.dataset.p = p; w.tabIndex = p ? -1 : 0; w.setAttribute('aria-hidden', p ? 'true' : 'false'); });
+    chips.forEach((c, k) => c.setAttribute('aria-pressed', k === i));
+  };
+  const auto = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => show((cur + 1) % wins.length), 5000); };
+  chips.forEach((c, k) => c.addEventListener('click', () => { show(k); clearInterval(timer); }));
+  wins.forEach((w, k) => w.addEventListener('click', e => { if (+w.dataset.p) { e.preventDefault(); show(k); clearInterval(timer); } }));
+  box.addEventListener('pointerenter', () => clearInterval(timer));
+  box.addEventListener('focusin', () => clearInterval(timer));
+  show(0); auto();
 })();
