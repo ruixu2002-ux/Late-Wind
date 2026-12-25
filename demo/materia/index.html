@@ -120,7 +120,7 @@ footer{font-size:14px;color:var(--graph);border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .notice{display:flex;justify-content:space-between;gap:16px;align-items:center}.notice .back{flex:none;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}@media (max-width:560px){.notice{flex-direction:column;align-items:flex-start;gap:4px}}
 </style>
-</head>
+<style>/* v54 touch targets */.notice a,footer a{display:inline-block;padding-block:4px}a,button{min-height:24px;min-width:24px}.news>*{min-width:0}.news h2{overflow-wrap:anywhere}.controls{flex-wrap:wrap;justify-content:center;row-gap:8px}@media(max-width:380px){.controls{gap:12px;font-size:14px}}</style></head>
 <body>
 <aside class="notice" aria-label="Aviso"><span>Projeto de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Marca fictícia, nada é vendido.</span><a class="back" href="https://latewindstudio.com/trabalho">Voltar a Late Wind Studio</a></aside>
 <header>
@@ -132,7 +132,7 @@ footer{font-size:14px;color:var(--graph);border-top:1px solid var(--line)}
 </header>
 <main id="top">
  <div class="hero">
-  <figure><img src="/demo/img/hero.webp" alt="Mesa da oficina com folhas de papel a secar num fio, uma forma de madeira e resmas de papel feito à mão" fetchpriority="high"></figure>
+  <figure><img src="/demo/img/hero.webp" srcset="/demo/img/hero-800.webp 800w, /demo/img/hero-1400.webp 1400w, /demo/img/hero.webp 2800w" sizes="100vw" alt="Mesa da oficina com folhas de papel a secar num fio, uma forma de madeira e resmas de papel feito à mão" fetchpriority="high"></figure>
   <div class="wrap">
    <h1>Papel feito à mão no Porto, uma folha de cada vez.</h1>
    <div><p>Cadernos cosidos à mão, papel de algodão reciclado e pequenas edições de autor, feitos numa oficina aberta a visitas desde 1998.</p><a class="go" href="#colecao">Ver a coleção de inverno</a></div>
@@ -144,11 +144,11 @@ footer{font-size:14px;color:var(--graph);border-top:1px solid var(--line)}
    <div class="head"><h2>Coleção de inverno</h2>
     <div class="filters" role="group" aria-label="Filtrar artigos"><button type="button" aria-pressed="true" data-f="all">Tudo</button><button type="button" aria-pressed="false" data-f="c">Cadernos</button><button type="button" aria-pressed="false" data-f="p">Papel</button><button type="button" aria-pressed="false" data-f="k">Cartões</button></div></div>
    <div class="grid">
-    <article class="p big" data-c="c"><figure><img src="/demo/img/notebook.webp" alt="Caderno com capa em tela terracota e costura à vista" loading="lazy"></figure><div class="row"><h3>Caderno cosido à mão</h3><span class="pr">24 €</span></div><p class="sp">Capa em tela, 120 páginas de algodão, 15 × 21 cm</p><button type="button" class="add">Adicionar ao cesto</button></article>
-    <article class="p" data-c="p"><figure><img src="/demo/img/torn.webp" alt="Folha de papel de algodão com a margem rasgada à mão" loading="lazy"></figure><div class="row"><h3>Papel de algodão</h3><span class="pr">16 €</span></div><p class="sp">10 folhas A4, 300 g</p><button type="button" class="add">Adicionar ao cesto</button></article>
-    <article class="p" data-c="p"><figure><img src="/demo/img/stack.webp" alt="Bloco com seis papéis de texturas e tons diferentes" loading="lazy"></figure><div class="row"><h3>Bloco de amostras</h3><span class="pr">12 €</span></div><p class="sp">Seis papéis da oficina</p><button type="button" class="add">Adicionar ao cesto</button></article>
-    <article class="p" data-c="k"><figure><img src="/demo/img/leaf.webp" alt="Cartão impresso com uma folha em relevo seco" loading="lazy"></figure><div class="row"><h3>Cartões em relevo</h3><span class="pr">9 €</span></div><p class="sp">8 cartões e envelopes</p><button type="button" class="add">Adicionar ao cesto</button></article>
-    <article class="p" data-c="c"><figure><img src="/demo/img/marbook.webp" alt="Caderno verde de capa dura sobre a mesa" loading="lazy"></figure><div class="row"><h3>Caderno de capa dura</h3><span class="pr">32 €</span></div><p class="sp">Edição limitada, 200 exemplares</p><button type="button" class="add">Adicionar ao cesto</button></article>
+    <article class="p big" data-c="c"><figure><img src="/demo/img/notebook.webp" srcset="/demo/img/notebook-800.webp 800w, /demo/img/notebook-1400.webp 1400w, /demo/img/notebook.webp 2240w" sizes="(max-width: 760px) 100vw, 50vw" alt="Caderno com capa em tela terracota e costura à vista" loading="lazy"></figure><div class="row"><h3>Caderno cosido à mão</h3><span class="pr">24 €</span></div><p class="sp">Capa em tela, 120 páginas de algodão, 15 × 21 cm</p><button type="button" class="add">Adicionar ao cesto</button></article>
+    <article class="p" data-c="p"><figure><img src="/demo/img/torn.webp" srcset="/demo/img/torn-800.webp 800w, /demo/img/torn-1400.webp 1400w, /demo/img/torn.webp 2240w" sizes="(max-width: 760px) 100vw, 50vw" alt="Folha de papel de algodão com a margem rasgada à mão" loading="lazy"></figure><div class="row"><h3>Papel de algodão</h3><span class="pr">16 €</span></div><p class="sp">10 folhas A4, 300 g</p><button type="button" class="add">Adicionar ao cesto</button></article>
+    <article class="p" data-c="p"><figure><img src="/demo/img/stack.webp" srcset="/demo/img/stack-800.webp 800w, /demo/img/stack-1400.webp 1400w, /demo/img/stack.webp 2240w" sizes="(max-width: 760px) 100vw, 50vw" alt="Bloco com seis papéis de texturas e tons diferentes" loading="lazy"></figure><div class="row"><h3>Bloco de amostras</h3><span class="pr">12 €</span></div><p class="sp">Seis papéis da oficina</p><button type="button" class="add">Adicionar ao cesto</button></article>
+    <article class="p" data-c="k"><figure><img src="/demo/img/leaf.webp" srcset="/demo/img/leaf-800.webp 800w, /demo/img/leaf-1400.webp 1400w, /demo/img/leaf.webp 2240w" sizes="(max-width: 760px) 100vw, 50vw" alt="Cartão impresso com uma folha em relevo seco" loading="lazy"></figure><div class="row"><h3>Cartões em relevo</h3><span class="pr">9 €</span></div><p class="sp">8 cartões e envelopes</p><button type="button" class="add">Adicionar ao cesto</button></article>
+    <article class="p" data-c="c"><figure><img src="/demo/img/marbook.webp" srcset="/demo/img/marbook-800.webp 800w, /demo/img/marbook-1400.webp 1400w, /demo/img/marbook.webp 2240w" sizes="(max-width: 760px) 100vw, 50vw" alt="Caderno verde de capa dura sobre a mesa" loading="lazy"></figure><div class="row"><h3>Caderno de capa dura</h3><span class="pr">32 €</span></div><p class="sp">Edição limitada, 200 exemplares</p><button type="button" class="add">Adicionar ao cesto</button></article>
    </div>
   </div>
  </section>
@@ -162,7 +162,7 @@ footer{font-size:14px;color:var(--graph);border-top:1px solid var(--line)}
      <li><button type="button" aria-pressed="false" data-i="2"><span>Amostras de cor</span><span>120–250 g</span></button></li>
      <li><button type="button" aria-pressed="false" data-i="3"><span>Cartão de relevo</span><span>400 g</span></button></li>
     </ul></div>
-   <div class="swatch"><img id="sw" src="/demo/img/torn.webp" alt="Textura do papel de algodão" loading="lazy"></div>
+   <div class="swatch"><img id="sw" src="/demo/img/torn.webp" srcset="/demo/img/torn-800.webp 800w, /demo/img/torn-1400.webp 1400w, /demo/img/torn.webp 2240w" sizes="(max-width: 760px) 100vw, 50vw" alt="Textura do papel de algodão" loading="lazy"></div>
    <div class="facts" aria-live="polite"><h3 id="fn">Algodão</h3>
     <dl><dt>Gramagem</dt><dd id="f1">300 g/m²</dd><dt>Formatos</dt><dd id="f2">A4, A3 e 50 × 70 cm</dd><dt>Fibra</dt><dd id="f3">Algodão reciclado de retalhos têxteis</dd><dt>Margem</dt><dd id="f4">Rasgada à mão</dd></dl>
     <p class="use" id="f5">Para aguarela, gravura e convites que se guardam.</p></div>
@@ -171,7 +171,7 @@ footer{font-size:14px;color:var(--graph);border-top:1px solid var(--line)}
 
  <section class="shop" id="oficina">
   <div class="wrap wg">
-   <figure><img src="/demo/img/workshop.webp" alt="Mãos a levantar uma forma de papel de uma tina de polpa" loading="lazy"></figure>
+   <figure><img src="/demo/img/workshop.webp" srcset="/demo/img/workshop-800.webp 800w, /demo/img/workshop-1400.webp 1400w, /demo/img/workshop.webp 2800w" sizes="(max-width: 760px) 100vw, 50vw" alt="Mãos a levantar uma forma de papel de uma tina de polpa" loading="lazy"></figure>
    <div><h2>A oficina</h2><p class="l">Cada folha passa por quatro mãos antes de chegar a casa. Usamos algodão reciclado e tintas à base de água.</p>
     <ol class="steps"><li><span>Polpa<small>Retalhos de algodão desfeitos em água durante uma noite</small></span></li><li><span>Folha<small>Levantada à mão na forma e prensada entre feltros</small></span></li><li><span>Secagem<small>Dois dias, ao ar, sem calor</small></span></li><li><span>Acabamento<small>Corte, costura e embalagem em papel reaproveitado</small></span></li></ol></div>
   </div>

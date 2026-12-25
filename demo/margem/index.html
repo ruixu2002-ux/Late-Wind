@@ -96,7 +96,7 @@ main{padding:28px 24px 40px;max-width:1600px;margin:0 auto}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .notice{display:flex;justify-content:space-between;gap:16px;align-items:center}.notice .back{flex:none;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}@media (max-width:560px){.notice{flex-direction:column;align-items:flex-start;gap:4px}}
 </style>
-</head>
+<style>/* v54 touch targets */.notice a,footer a{display:inline-block;padding-block:4px}a,button{min-height:24px;min-width:24px}.news>*{min-width:0}.news h2{overflow-wrap:anywhere}.controls{flex-wrap:wrap;justify-content:center;row-gap:8px}@media(max-width:380px){.controls{gap:12px;font-size:14px}}</style></head>
 <body>
 <aside class="notice" aria-label="Aviso"><span>Software de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Editora fictícia, dados ilustrativos.</span><a class="back" href="https://latewindstudio.com/trabalho">Voltar a Late Wind Studio</a></aside>
 <header class="bar">
@@ -116,7 +116,7 @@ main{padding:28px 24px 40px;max-width:1600px;margin:0 auto}
   <section class="pn" aria-labelledby="gh">
    <div class="ph"><h2 id="gh">Calendário de produção</h2>
     <div class="leg" aria-hidden="true"><span><i class="l-ed"></i>Edição</span><span><i class="l-pg"></i>Paginação</span><span><i class="l-pv"></i>Provas</span><span><i class="l-gr"></i>Gráfica</span><span><i class="l-out"></i>Saída</span></div></div>
-   <div class="gw"><div class="gb"><div class="g" id="g"></div></div></div>
+   <div class="gw" tabindex="0" role="group" aria-label="Calendário de produção"><div class="gb"><div class="g" id="g"></div></div></div>
   </section>
   <section class="pn det" id="det" aria-live="polite"></section>
  </div>

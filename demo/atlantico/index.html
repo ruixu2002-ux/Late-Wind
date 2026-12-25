@@ -53,8 +53,8 @@ h2{font-weight:500;font-size:clamp(32px,3.6vw,52px);line-height:1.06;letter-spac
 .coast{display:grid;grid-template-columns:minmax(300px,1fr) 1.5fr;gap:clamp(32px,6vw,96px);align-items:start}
 .map{position:relative;aspect-ratio:.62;width:calc(100% - 80px);max-width:380px;margin-left:80px}
 .map svg{position:absolute;inset:0;width:100%;height:100%}
-.st{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border:0;background:none;cursor:pointer;border-radius:50%}
-.st:before{content:"";position:absolute;inset:10px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);transition:transform .25s}
+.st{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border:0;background:none;cursor:pointer;border-radius:50%}
+.st:before{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);transition:transform .25s}
 .st[aria-pressed=true]:before{background:var(--buoy);border-color:var(--ink);transform:scale(1.5)}
 .st:hover:before{transform:scale(1.35)}
 .st-l{position:absolute;font-size:12px;color:var(--slate);white-space:nowrap;transform:translate(-100%,-50%);padding-right:22px;pointer-events:none}
@@ -118,7 +118,7 @@ footer{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .notice{display:flex;justify-content:space-between;gap:16px;align-items:center}.notice .back{flex:none;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}@media (max-width:560px){.notice{flex-direction:column;align-items:flex-start;gap:4px}}
 </style>
-</head>
+<style>/* v54 touch targets */.notice a,footer a{display:inline-block;padding-block:4px}a,button{min-height:24px;min-width:24px}.news>*{min-width:0}.news h2{overflow-wrap:anywhere}.controls{flex-wrap:wrap;justify-content:center;row-gap:8px}@media(max-width:380px){.controls{gap:12px;font-size:14px}}</style></head>
 <body>
 <aside class="notice" aria-label="Aviso"><span>Projeto de demonstração criado por <a href="https://latewindstudio.com/trabalho">Late Wind Studio</a>. Instituição fictícia, dados ilustrativos.</span><a class="back" href="https://latewindstudio.com/trabalho">Voltar a Late Wind Studio</a></aside>
 <header id="hd">
@@ -131,7 +131,7 @@ footer{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var
 </header>
 <main id="top">
  <div class="hero">
-  <img src="/demo/img/cliff.webp" alt="Falésias da costa portuguesa ao fim da tarde, com o Atlântico a bater nas rochas" fetchpriority="high">
+  <img src="/demo/img/cliff.webp" srcset="/demo/img/cliff-800.webp 800w, /demo/img/cliff-1400.webp 1400w, /demo/img/cliff.webp 2800w" sizes="100vw" alt="Falésias da costa portuguesa ao fim da tarde, com o Atlântico a bater nas rochas" fetchpriority="high">
   <div class="wrap">
    <h1>Medimos a costa portuguesa a cada dez minutos.</h1>
    <div class="read" role="group" aria-label="Leitura atual da estação das Berlengas">
@@ -168,9 +168,9 @@ footer{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var
   <div class="wrap">
    <div class="intro"><h2>O que estudamos.</h2><p>Três linhas de investigação, todas publicadas em acesso aberto.</p></div>
    <div class="rows">
-    <article class="row"><h3>Rotas da sardinha</h3><div><p>Como a subida da temperatura da água desloca para norte os cardumes de sardinha e carapau, e o que isso significa para a pesca artesanal.</p><a href="#relatorio">Ler os 14 estudos</a></div><figure><img src="/demo/img/fish.webp" alt="Cardume de sardinhas em água azul" loading="lazy"></figure></article>
-    <article class="row"><h3>Pradarias marinhas</h3><div><p>Mapeamento das pradarias do Sado e da ria Formosa, que guardam carbono e servem de abrigo a peixes juvenis.</p><a href="#costa">Ver o mapa</a></div><figure><img src="/demo/img/grass.webp" alt="Pradaria marinha em águas pouco profundas" loading="lazy"></figure></article>
-    <article class="row"><h3>Rede de boias</h3><div><p>Doze boias, da foz do Minho a Vila Real de Santo António. Os dados são públicos e não exigem registo.</p><a href="#costa">Abrir os dados</a></div><figure><img src="/demo/img/buoy.webp" alt="Boia oceanográfica amarela em mar aberto" loading="lazy"></figure></article>
+    <article class="row"><h3>Rotas da sardinha</h3><div><p>Como a subida da temperatura da água desloca para norte os cardumes de sardinha e carapau, e o que isso significa para a pesca artesanal.</p><a href="#relatorio">Ler os 14 estudos</a></div><figure><img src="/demo/img/fish.webp" srcset="/demo/img/fish-800.webp 800w, /demo/img/fish-1400.webp 1400w, /demo/img/fish.webp 2800w" sizes="(max-width: 760px) 100vw, 50vw" alt="Cardume de sardinhas em água azul" loading="lazy"></figure></article>
+    <article class="row"><h3>Pradarias marinhas</h3><div><p>Mapeamento das pradarias do Sado e da ria Formosa, que guardam carbono e servem de abrigo a peixes juvenis.</p><a href="#costa">Ver o mapa</a></div><figure><img src="/demo/img/grass.webp" srcset="/demo/img/grass-800.webp 800w, /demo/img/grass-1400.webp 1400w, /demo/img/grass.webp 2800w" sizes="(max-width: 760px) 100vw, 50vw" alt="Pradaria marinha em águas pouco profundas" loading="lazy"></figure></article>
+    <article class="row"><h3>Rede de boias</h3><div><p>Doze boias, da foz do Minho a Vila Real de Santo António. Os dados são públicos e não exigem registo.</p><a href="#costa">Abrir os dados</a></div><figure><img src="/demo/img/buoy.webp" srcset="/demo/img/buoy-800.webp 800w, /demo/img/buoy-1400.webp 1400w, /demo/img/buoy.webp 2800w" sizes="(max-width: 760px) 100vw, 50vw" alt="Boia oceanográfica amarela em mar aberto" loading="lazy"></figure></article>
    </div>
   </div>
  </section>
@@ -191,7 +191,7 @@ footer{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var
  </section>
 
  <section class="school" id="escolas">
-  <figure><img src="/demo/img/berlenga.webp" alt="Ilha rochosa com um pequeno farol, vista do mar ao início da manhã" loading="lazy"></figure>
+  <figure><img src="/demo/img/berlenga.webp" srcset="/demo/img/berlenga-800.webp 800w, /demo/img/berlenga-1400.webp 1400w, /demo/img/berlenga.webp 2800w" sizes="(max-width: 760px) 100vw, 50vw" alt="Ilha rochosa com um pequeno farol, vista do mar ao início da manhã" loading="lazy"></figure>
   <div class="wrap">
    <h2>Uma aula na estação da Berlenga.</h2>
    <div><p>Visitas de um dia à estação, materiais para professores e aulas por videochamada com investigadores. Para turmas do 1.º ao 12.º ano, sem custos para as escolas públicas.</p><a class="act" href="#escolas">Inscrever uma turma</a></div>
@@ -217,7 +217,7 @@ const P=(la,lo)=>[(lo+9.75)/2.55*100,(42.05-la)/5.2*160*.96+3];
 const sm=pts=>{let o='M'+pts[0].join(' ');for(let i=1;i<pts.length-1;i++){const m=[(pts[i][0]+pts[i+1][0])/2,(pts[i][1]+pts[i+1][1])/2];o+='Q'+pts[i].map(v=>v.toFixed(2)).join(' ')+' '+m.map(v=>v.toFixed(2)).join(' ')}return o+'L'+pts[pts.length-1].join(' ')};const d=sm(C.map(c=>P(...c)));
 document.getElementById('cl').setAttribute('d',d);document.getElementById('land').setAttribute('d',d+'L100 '+P(...C[C.length-1])[1].toFixed(2)+'L100 0L'+P(...C[0])[0].toFixed(2)+' 0Z');
 document.getElementById('sea').setAttribute('d',sm(C.map(c=>P(c[0],c[1]-.14))));
-const S=[['Caminha',41.84,-8.95,'Foz do Minho',14.1,2.6],['Viana do Castelo',41.68,-8.93,'Ao largo de Viana',14.4,2.8],['Leixões',41.18,-8.78,'Porto de Leixões, Matosinhos',14.6,2.4],['Aveiro',40.64,-8.86,'Ao largo da barra de Aveiro',14.9,2.5],['Figueira da Foz',40.14,-8.98,'Ao largo do Cabo Mondego',15.2,2.3],['Nazaré',39.59,-9.2,'Canhão da Nazaré',15.5,3.4],['Berlengas',39.41,-9.51,'Ilha da Berlenga, 39,41° N, ao largo de Peniche',16.4,2.1],['Cabo da Roca',38.78,-9.62,'Ponto mais ocidental do continente',16.1,2.6],['Sesimbra',38.4,-9.2,'Baía de Sesimbra',16.6,1.2],['Sines',37.94,-8.98,'Ao largo do porto de Sines',16.9,1.9],['Sagres',36.97,-9.03,'Cabo de São Vicente',17.2,2.2],['Faro',36.93,-7.95,'Ao largo da ria Formosa',17.8,0.8]];
+const S=[['Caminha',41.87,-8.96,'Foz do Minho',14.1,2.6],['Esposende',41.53,-8.88,'Ao largo de Esposende',14.4,2.8],['Leixões',41.18,-8.78,'Porto de Leixões, Matosinhos',14.6,2.4],['Aveiro',40.64,-8.86,'Ao largo da barra de Aveiro',14.9,2.5],['Figueira da Foz',40.14,-8.98,'Ao largo do Cabo Mondego',15.2,2.3],['Nazaré',39.59,-9.2,'Canhão da Nazaré',15.5,3.4],['Berlengas',39.41,-9.51,'Ilha da Berlenga, 39,41° N, ao largo de Peniche',16.4,2.1],['Cabo da Roca',38.78,-9.62,'Ponto mais ocidental do continente',16.1,2.6],['Sesimbra',38.4,-9.2,'Baía de Sesimbra',16.6,1.2],['Sines',37.94,-8.98,'Ao largo do porto de Sines',16.9,1.9],['Sagres',36.97,-9.03,'Cabo de São Vicente',17.2,2.2],['Faro',36.93,-7.95,'Ao largo da ria Formosa',17.8,0.8]];
 const map=document.getElementById('map');let cur=6,key='t';
 S.forEach((s,i)=>{const [x,y]=P(s[1],s[2]);const b=document.createElement('button');b.className='st';b.style.left=x+'%';b.style.top=(y/160*100)+'%';b.setAttribute('aria-label','Estação '+s[0]);b.setAttribute('aria-pressed',i===cur);b.onclick=()=>sel(i);map.appendChild(b);
  if([0,2,6,9,11].includes(i)){const l=document.createElement('span');l.className='st-l';l.textContent=s[0];l.style.left=x+'%';l.style.top=(y/160*100)+'%';map.appendChild(l)}});
