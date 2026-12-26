@@ -1,6 +1,28 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/identidade-e-cartoes-de-visita",
+      "destination": "/catalogos-e-brochuras",
+      "permanent": true
+    },
+    {
+      "source": "/relatorios-e-apresentacoes",
+      "destination": "/planos-de-negocio#relatorios",
+      "permanent": true
+    },
+    {
+      "source": "/en/brand-identity-business-cards",
+      "destination": "/en/catalogues-and-brochures",
+      "permanent": true
+    },
+    {
+      "source": "/en/reports-and-presentations",
+      "destination": "/en/business-plans#relatorios",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/en",
