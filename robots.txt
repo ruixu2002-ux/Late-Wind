@@ -2,4 +2,101 @@ User-agent: *
 Allow: /
 Disallow: /404
 
+User-agent: Googlebot
+Allow: /
+Disallow: /404
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /404
+
+User-agent: Bingbot
+Allow: /
+Disallow: /404
+
+User-agent: GPTBot
+Allow: /
+Disallow: /404
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /404
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /404
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /404
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /404
+
+User-agent: Claude-User
+Allow: /
+Disallow: /404
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /404
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /404
+
+User-agent: Applebot
+Allow: /
+Disallow: /404
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /404
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /404
+
+User-agent: YandexBot
+Allow: /
+Disallow: /404
+
+User-agent: Baiduspider
+Allow: /
+Disallow: /404
+
+User-agent: Sogou web spider
+Allow: /
+Disallow: /404
+
+User-agent: 360Spider
+Allow: /
+Disallow: /404
+
+User-agent: Bytespider
+Allow: /
+Disallow: /404
+
+User-agent: YisouSpider
+Allow: /
+Disallow: /404
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /404
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /404
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /404
+
+User-agent: CCBot
+Allow: /
+Disallow: /404
+
 Sitemap: https://latewindstudio.com/sitemap.xml
+Sitemap: https://latewindstudio.com/sitemap-images.xml

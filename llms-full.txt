@@ -1,0 +1,1706 @@
+# Late Wind Studio
+
+> Design and technology studio in Matosinhos, Porto, Portugal. Custom websites and software, brand identity, business cards, catalogues and brochures, reports and Investor Relations areas — for companies of every size, from local businesses to groups and listed companies. Bilingual work in Portuguese and English. Also known as Late Wind, LateWind, Latewind.
+
+Late Wind Studio is a Chinese-Portuguese team led by Rui Xu (design and digital brand strategy) and Luís Chen (web and software development). One point of contact follows each project from first meeting to hosting and maintenance. The work shown on the website consists of self-initiated studio projects; their photographs are AI-generated visualisations of the studio's designs.
+
+Contact: hello.latewind@gmail.com · +351 964 474 132 · Av. Comendador Ferreira de Matos, 856/864, 3.º frt., 4450-121 Matosinhos, Portugal
+
+This file holds the full text of every page in English and Portuguese. The site is also published in German, French, Dutch, Spanish and Chinese (see llms.txt).
+
+# English
+
+## Custom websites for your company.
+
+URL: https://latewindstudio.com/en
+
+Website studio in Matosinhos, Porto
+Custom websites for your company.
+We design, build and look after your company website. The three projects you see here are live: open them and try them.
+Request a website proposal See all work latewindstudio.com/demo/atlantico Open website latewindstudio.com/demo/materia Open website latewindstudio.com/demo/margem Open website Atlântico Corporate website Matéria Online shop Margem Custom software Studio projects, with fictional brands created by the studio.
+
+### Studio projects.
+Websites, an app and a catalogue you can open and use. We created each brand from scratch to show how we work.
+See all five projects
+
+#### Atlântico Campo
+App for iPhone and Android
+Open app
+
+#### Matéria catalogue
+Catalogue to browse online
+Leaf through
+
+#### Atlântico identity
+Brand, stationery and annual report
+See the case study
+
+### A custom website, and everything that goes with it.
+The same team handles design, development and print, so your brand looks the same on screen and on paper.
+
+#### Custom websites
+Corporate sites, service sites and online shops, designed for your company rather than from a template. In several languages, with content management and maintenance.
+From €1,450
+
+- Corporate websites
+- Online stores
+
+#### Apps and software
+Apps for iPhone and Android, client portals and internal tools.
+Apps from €3,900
+
+- Mobile apps
+- Custom software
+
+#### Business cards
+Logo, cards and stationery, followed through to the printer.
+Design from €90
+
+- Brand identity and business cards
+
+#### Catalogues and books
+Catalogues, brochures and books, laid out, proofread and followed through printing.
+Design from €490
+
+- Catalogues, brochures and books Starting prices for design and development. Printing is quoted separately.
+We also make reports and presentations , business plans e Investor Relations areas .
+
+### How we work.
+Five stages. At the end of each you get something concrete to approve.
+See the full approach
+- 1 #### Listen Project brief. Goals, audiences, scope and timeline agreed in writing.
+- 2 #### Define Structure and direction. Information architecture, content plan and creative direction.
+- 3 #### Create System and prototype. Visual system, page mock-ups and a clickable prototype.
+- 4 #### Build Tested product. Website, software or final files reviewed in every language.
+- 5 #### Look after Launch and maintenance. Controlled publishing and a maintenance plan. A project in mind?
+
+### Your next website starts with a conversation.
+Tell us what your company needs: a website, an app or a catalogue. We reply within 1 working day.
+Request a proposal See how we work
+
+#### Frequently asked questions
+How much does a website cost? +
+A corporate website of up to 8 pages in one language starts at €1,450. More languages, an online shop or integrations increase the price. Before we start, we send a fixed proposal with the cost and a staged schedule.
+How much does an app cost? +
+A first version of the app (MVP) for iPhone and Android starts at €3,900. The final price depends on features and integrations. The fixed proposal sets out the cost and a staged schedule.
+How much does a catalogue cost? +
+Design for an 8 to 12 page catalogue starts at €490. Larger catalogues are quoted by page count. Printing is quoted separately, depending on paper, finishes and print run.
+Do you migrate the current website? +
+Yes. We audit the existing content, keep or redirect the old addresses and protect what the website has already earned in search engines.
+Can our team update the website? +
+Yes. The website comes with content management and short training for whoever will publish. We can also handle updates for you.
+Do you handle printing? +
+Yes. We prepare the files, get quotes and proofs and oversee production. We can also hand over the files if you prefer your own printer.
+
+## Accessibility
+
+URL: https://latewindstudio.com/en/accessibility
+
+Accessibility
+Last reviewed: 7 December 2026
+
+### Aim
+This website was designed and built to meet the Web Content Accessibility Guidelines (WCAG) 2.1, level AA.
+
+### What we did
+
+- Semantic headings, landmarks and lists, plus a link that skips straight to the content.
+- Full keyboard navigation, with focus always visible.
+- Colour contrast between text and background checked.
+- Alternative text on meaningful images, and the system preference for reduced motion is respected.
+- Automated checks with axe and Lighthouse on desktop and mobile before every release.
+
+### Known limitations
+Images in the self-initiated projects are illustrative; the essential information about each project is also in the page text.
+
+### Contact
+If you come across an accessibility barrier, write to hello.latewind@gmail.com or call +351 964 474 132 . Tell us the page and the problem you found.
+
+## How much does it cost to build an app?
+
+URL: https://latewindstudio.com/en/app-cost
+
+Price guides How much does it cost to build an app?
+At Late Wind, a first version of an iPhone and Android app, the so-called MVP, starts at €3,900. A first version does only the essentials, so it reaches people quickly and you learn from real use before investing more.
+First version (MVP) for iPhone and Android From €3,900 Starting prices for design and development. The final proposal depends on the scope.
+
+### What changes the price
+
+- Accounts and sign-in. An app without accounts is simpler than one with profiles, permissions and password recovery.
+- Payments. Charging inside the app adds integration, testing and app store rules.
+- Links to other systems, such as your website, an ERP or a booking calendar.
+- A management panel so your team can change content without coding.
+- Notifications, maps, the camera or offline use.
+
+### Why one codebase
+We use React Native, which lets the same app ship on iPhone and Android. That lowers the initial cost and makes updates faster.
+
+### Costs that continue afterwards
+Apple and Google charge their own fees to publish in their stores, paid directly to them. Servers and maintenance, with updates for new iOS and Android versions, are set out in the proposal.
+
+### How to ask for a useful proposal
+
+- Who will use the app and for what, in one sentence.
+- The three things the first version has to do.
+- The systems it has to connect to.
+- The date you need it in the stores. Request an app proposal See the app service We reply within 1 working day.
+
+## From the first meeting to the last detail.
+
+URL: https://latewindstudio.com/en/approach
+
+How we work
+From the first meeting to the last detail.
+Every project starts by listening. Then we move through five stages, and at the end of each one you receive something concrete to approve.
+
+- Listen
+- Define
+- Create
+- Build
+- Look after Listen
+
+### We start with a conversation
+We get to know the organisation, its goals, audiences and regulatory context. We leave the first meeting with scope and timeline clear.
+You receive Project brief Goals, audiences, scope and timeline agreed in writing.
+Define
+
+### We organise before we design
+Content, priorities and creative direction are set out in one base the whole team shares.
+You receive Structure and direction Information architecture, content plan and creative direction.
+Create
+
+### Desenhamos e afinamos consigo
+We explore concepts and design the visual system, the pages and a prototype you can try.
+You receive System and prototype Visual system, page mock-ups and a clickable prototype.
+Build
+
+### We build and test
+We develop the website, software or print files, testing along the way and in the agreed languages.
+You receive Tested product Website, software or final files reviewed in every language.
+Look after
+
+### We launch and stay
+We check content, performance and security before publishing. Then we look after hosting, maintenance and new versions.
+You receive Launch and maintenance Controlled publishing and a maintenance plan.
+In every project
+One person stays with your project from the first call to maintenance.
+- Made to measure. No generic templates: every project starts from the company's requirements.
+- Rigor institucional. Your digital presence handled with the care of an official document.
+- Current technology. Secure technology, chosen to last and to be maintained.
+- Bilingual precision. Portuguese and English reviewed with the same rigour. Shall we start?
+
+### Start with the first stage.
+The first conversation is for listening. You leave it with the scope and next steps clear.
+Discuss a project See projects Matosinhos, Portugal
+
+## Atlântico
+
+URL: https://latewindstudio.com/en/atlantico
+
+No. 01
+Atlântico
+An institutional presence imagined for an organisation devoted to understanding the ocean.
+Type Self-initiated project Disciplines Identity · Website · App · Print The study
+
+### Knowledge of the sea, in every medium.
+Identity, digital platform and printed communication share one language, drawn from the ocean and from coastal knowledge.
+01 — Identity system
+02 — Website on desktop
+03 — Website on mobile
+04 — Publication and stationery
+05 — Identity detail
+
+### The project in three points.
+
+#### The challenge
+A scientific organisation has to explain complex research to very different audiences, from researchers to schools and funders, without losing rigour.
+
+#### The decisions
+An institutional sans (Public Sans) handles data and navigation; the Newsreader serif is kept for long reads and the annual report. Atlantic blue is the only strong colour, and coastal photography replaces illustration.
+
+#### What it includes
+Wave symbol and identity system, a website with research, expeditions and open data, a mobile version, a logbook app for expeditions, the annual report and stationery.
+
+### One identity across every medium.
+The direction brings together landscape, typography and digital structure. The images are presentation studies; they do not document a real client project.
+Share this study
+Share on LinkedIn Copy link Next study
+
+### Matéria.
+View project
+
+## Business plans, reports and presentations.
+
+URL: https://latewindstudio.com/en/business-plans
+
+Services · Plans and reports
+Business plans, reports and presentations.
+We write and design business plans, annual reports, proposals and presentations for investors, banks and funding applications, in Portuguese, English and Chinese.
+What it includes
+
+### From the thinking to the final document.
+We help you think the project through, not just lay it out.
+
+- Structure of the plan and project concept
+- Writing the text from your ideas and figures
+- Market and competitor analysis with cited sources
+- Financial model presented in clear charts
+- Pitch deck for investors or banks
+- Versions in Portuguese, English and Chinese What we design
+
+### Clear documents, from the cover to the last page.
+We structure the content before we design the page.
+
+- Annual reports and sustainability reports
+- Sales proposals and business plans
+- Investor and results presentations
+- Brochures, catalogues and books
+- Infographics and data visualisation
+- Print, PDF and web versions, in Portuguese and English What our business plans include
+
+### Every chapter answers an investor's question.
+We structure the document in the order a bank or investor reads it.
+
+- Executive summary
+- Problem and opportunity
+- Market and competition
+- Business model
+- Commercial plan
+- Financial plan
+- Team
+- Risks and next steps Before we begin
+
+### Frequently asked questions.
+Will you write the plan for us? +
+Yes. We write from your ideas, documents and figures. The decisions and final numbers are always your company's.
+Can they be used for funding applications? +
+Yes. We adapt the structure to what the bank, investor or support programme asks for, based on the rules you give us.
+Do you only design, or help with the copy too? +
+Both. We can lay out the content you send or help structure and edit the text in Portuguese and English.
+Do you create templates the team can reuse? +
+Yes. We deliver presentation and document templates so the team can produce new versions to the same standard.
+Can the report have a web version? +
+Yes. As well as the PDF and the printed version, we can publish the report as an accessible web page.
+Other services
+Identity and catalogues Brand, cards and catalogues Corporate websites Design, development and maintenance A project to present?
+
+### Get ready for the investor conversation.
+We turn your ideas and figures into a clear plan and a convincing presentation.
+Discuss a project See how we work Matosinhos, Portugal
+
+## How much does catalogue design cost?
+
+URL: https://latewindstudio.com/en/catalogue-cost
+
+Price guides How much does catalogue design cost?
+At Late Wind, design for an 8 to 12 page catalogue starts at €490. Printing is quoted separately, because it depends on the paper, finishes and print run you choose.
+Design of an 8 to 12 page catalogue From €490 Starting prices for design and development. The final proposal depends on the scope.
+
+### What changes the design price
+
+- Page count. Larger catalogues are quoted by number of pages.
+- Tables and product sheets. Many products with prices and codes need a careful grid.
+- Photography. We use the images you already have; new photography is quoted separately.
+- Languages. Each language version is laid out and proofread.
+
+### How printing is quoted
+The printer’s price depends on the format, paper, finishes such as blind embossing or varnish, and quantity. We request quotes, show you the options side by side and follow the proofs through to delivery.
+
+### What you receive
+Final files ready for the printer and a light PDF to send by email. If you prefer your own printer, we hand the files over to you.
+Request a catalogue proposal See the catalogue service We reply within 1 working day.
+
+## Identity, business cards and catalogues.
+
+URL: https://latewindstudio.com/en/catalogues-and-brochures
+
+Services · Design and print
+Identity, business cards and catalogues.
+We create the company’s visual identity and the printed pieces that go with it: business cards, stationery, catalogues, brochures and books, through to the printer.
+What it includes
+
+### A brand people recognise on paper and on screen.
+We design the system and the pieces the company will actually use.
+
+- Brand strategy and positioning
+- Logo, colour, typography and visual system
+- Brand guidelines
+- Business cards, letterhead and envelopes
+- Document, email and presentation templates
+- Print management and finishes What we design
+
+### Pages that sell the product without trying too hard.
+A catalogue is often the first thing a client takes home. We treat it as a piece of the brand.
+
+- Product catalogues and price lists
+- Corporate and company presentation brochures
+- Leaflets, flyers and folders
+- Books, magazines and periodicals
+- Lightweight PDF for email and a web version
+- Printing and delivery to Portugal and the rest of Europe We follow production
+
+### From the press to your door.
+We are at the printer when the job goes on press, and we follow finishing and shipping.
+Hand-sewn binding
+Paper with a torn edge
+Blind embossing on the cover
+Before we begin
+
+### Frequently asked questions.
+Can you update just the business cards? +
+Yes. If the identity already exists, we design the cards and stationery from the current guidelines.
+Do you handle printing? +
+Yes. We prepare the files, get quotes and proofs and oversee production. We can also hand over the files if you prefer your own printer.
+How much do business cards cost? +
+Business card design starts at €90. Printing is quoted separately, depending on paper, finishes and quantity.
+Can the catalogue have a digital version? +
+Yes. Besides the printed version, we deliver a lightweight PDF to send by email and, where it makes sense, a web version.
+How much does a catalogue cost? +
+Design for an 8 to 12 page catalogue starts at €490. Larger catalogues are quoted by page count. Printing is quoted separately, depending on paper, finishes and print run.
+Other services
+Online stores Shopify, WooCommerce and custom Plans and reports Plans, reports and presentations A catalogue or brochure on the way?
+
+### Your catalogue, printed and delivered.
+Send us the content you have. We handle the design, the printer and shipping across Europe.
+Discuss a project See how we work Matosinhos, Portugal
+
+## Talk to us about your project.
+
+URL: https://latewindstudio.com/en/contact
+
+Contact · Late Wind Studio
+Talk to us about your project.
+A website, an online shop, an app, business cards or a catalogue. Tell us what you need: we reply within 1 working day.
+Website App or software Cards and identity Catalogue or book Or write to us directly Name Email Company What kind of project is it? Choose an option Website Online shop App or custom software Business cards and identity Catalogue, brochure or book Report or presentation Business plan Investor Relations Several areas Something else Tell us about the project What you enter here goes into the email you prepare. Privacy information .
+Prepare email Opens your email app so you can review and send the message. Copy email Your project
+
+### Tell us more.
+Share your idea, your goals and what you already know about the project. You don’t need to have every answer.
+Rather write or call? hello.latewind@gmail.com +351 964 474 132 WhatsApp Av. Comendador Ferreira de Matos, 856/864, 3.º frt. 4450-121 Matosinhos, Portugal
+
+## Corporate websites for demanding companies.
+
+URL: https://latewindstudio.com/en/corporate-websites
+
+Services · Corporate websites
+Corporate websites for demanding companies.
+We design and build corporate websites in Portuguese and English: fast, accessible and easy for your team to update. From the first sketch to hosting and maintenance.
+What it includes
+
+### A complete website, not just a pretty screen.
+We handle structure, copy, design and technology as one piece of work.
+
+- Information architecture and content plan
+- Interface design (UI/UX) for desktop and mobile
+- Portuguese and English versions of equal quality
+- Fast, secure development with content management
+- Technical SEO, WCAG 2.1 AA accessibility and structured data
+- Hosting, security updates and maintenance How we work
+
+### Decisions in writing, prototypes before code.
+We start with your audiences and what each of them needs to find. Structure and a clickable prototype are approved before development, and we test speed, accessibility and both languages before launch.
+See the full approach Before we begin
+
+### Frequently asked questions.
+Which technology do you use? +
+It depends on the project: high-performance static sites, WordPress when the team edits often, or Next.js and React for platforms with more logic. We explain the choice in writing.
+Can our team update the website? +
+Yes. The website comes with content management and short training for whoever will publish. We can also handle updates for you.
+Do you migrate the current website? +
+Yes. We audit the existing content, keep or redirect the old addresses and protect what the website has already earned in search engines.
+How long does a website take? +
+It depends on the number of pages, languages and features. After a first conversation we send a proposal with the cost and a stage-by-stage schedule.
+How much does a website cost? +
+A corporate website of up to 8 pages in one language starts at €1,450. More languages, an online shop or integrations increase the price. Before we start, we send a fixed proposal with the cost and a staged schedule.
+Other services
+Online stores Shopify, WooCommerce and custom Mobile apps iPhone and Android in React Native Identity and catalogues Brand, cards and catalogues Renewing your website?
+
+### Let's design your website.
+Tell us who the site is for and what it must do. We propose structure, timeline and budget.
+Discuss a project See how we work Matosinhos, Portugal
+
+## Custom software for the way your company works.
+
+URL: https://latewindstudio.com/en/custom-software
+
+Services · Custom software
+Custom software for the way your company works.
+Web applications, business platforms, client portals and members’ areas, designed and built by one team and connected to the systems your company already uses.
+What we build
+
+### Tools made for the way your team works.
+When a spreadsheet or off-the-shelf software is no longer enough, we build what’s missing.
+
+- Web applications and business platforms
+- Client portals, members’ areas and intranets
+- Integrations with ERP, CRM, invoicing and other systems
+- Management dashboards and process automation
+- Interface design (UI/UX) tested with the people who will use it
+- Hosting, security, maintenance and further development How we work
+
+### Small releases, tested and visible.
+First we define the problem and the users. Then we design the flow, deliver in stages and test each part with your team. We work with React, Next.js, Supabase and WordPress, depending on the project, and we document what we build.
+See the full approach Before we begin
+
+### Frequently asked questions.
+Do we own the software? +
+Scope, code ownership and licences are set out in writing in the proposal, before we start.
+Can you keep maintaining the software after launch? +
+Yes. We take care of hosting, security updates and new features, with a level of support agreed together.
+Do you work with systems we already have? +
+Yes. We integrate with existing systems whenever they offer a secure way to connect, to avoid duplicate work.
+How much does custom software cost? +
+It depends on the scope. We start with a conversation and a short discovery, and the proposal sets out the cost and schedule by stage, so you can decide with the facts.
+Other services
+Mobile apps iPhone and Android in React Native Corporate websites Design, development and maintenance Online stores Shopify, WooCommerce and custom A process that needs its own software?
+
+### Which process do you want to simplify?
+Describe how your team works today. We show you what a tool of your own could change.
+Discuss a project See how we work Matosinhos, Portugal
+
+## Online stores that sell every day.
+
+URL: https://latewindstudio.com/en/ecommerce-websites
+
+Services · Online stores
+Online stores that sell every day.
+We build online stores and e-commerce websites on Shopify, WooCommerce or custom code: catalogue, payments, shipping and invoicing, in several languages.
+What it includes
+
+### A complete store, ready to sell.
+We choose the platform for your business, not the other way round.
+
+- Store on Shopify, WooCommerce or custom development
+- Product catalogue, variants and stock
+- Card, MB Way, PayPal and other payment methods
+- Shipping, taxes and invoicing connected to the store
+- Multiple languages and currencies to sell across Europe
+- SEO, speed and support after launch How we work
+
+### Designed for people who shop on their phone.
+We design the mobile checkout first, where most visits happen. We migrate products from an old store, keep the addresses that already bring visits and test payment end to end before launch.
+See corporate websites Before we begin
+
+### Frequently asked questions.
+Which platform should we use? +
+Shopify to launch quickly with little maintenance, WooCommerce if you already use WordPress, and custom development when the sales model is different. We explain the choice in writing.
+Can you migrate our current store? +
+Yes. We move products, customers and orders where the platform allows, and redirect the old addresses.
+Can the store sell in other countries? +
+Yes. We set up languages, currencies, taxes and shipping rules to sell in Portugal and across Europe.
+Other services
+Mobile apps iPhone and Android in React Native Identity and catalogues Brand, cards and catalogues Corporate websites Design, development and maintenance Want to sell online?
+
+### Ready to sell online?
+Tell us what you sell and where. We choose the right platform with you.
+Discuss a project See how we work Matosinhos, Portugal
+
+## Price guides
+
+URL: https://latewindstudio.com/en/guides
+
+Price guides
+What it costs and what affects the price, explained with our starting prices.
+
+- How much does a company website cost in Portugal? From €1,450
+- How much does it cost to build an app? From €3,900
+- How much does catalogue design cost? From €490
+
+## Investor areas, clear and rigorous.
+
+URL: https://latewindstudio.com/en/investor-relations-websites
+
+Services · Investor Relations
+Investor areas, clear and rigorous.
+Investor Relations websites and sections for listed companies and companies preparing to list: regulated information, financial calendar and documents that are easy to find, in Portuguese and English.
+What it includes
+
+### Everything an investor looks for, in the right place.
+We organise the investor area around the real questions of shareholders, analysts and journalists.
+
+- Announcements and inside information, by date and topic
+- Annual reports, results presentations and archive
+- Financial calendar and general meeting
+- Corporate governance, boards and statutory documents
+- Share price, IR contacts and alerts
+- Fast publishing by your team on results days Investor Relations
+PT EN Share price · Euronext Lisbon
+€8.42 +1.2%
+
+- Calendar 2027 financial calendar 1 Dec 2026
+- Results Third-quarter results 12 Nov 2026
+- Report Half-year report 30 Sep 2026
+- Meeting General meeting: resolutions 20 May 2026 Demo with simulated data.
+Who it’s for
+
+### Companies answerable to investors and regulators.
+Companies listed on Euronext Lisbon and other markets, companies preparing for an IPO and groups that report to shareholders and lenders. We design the investor area with the same identity as the main website, so it reads as one company.
+See corporate websites Before we begin
+
+### Frequently asked questions.
+Do you integrate the share price and announcements? +
+Yes. We can connect the share price to a market data provider, and we organise announcements for fast publishing. The demo above uses simulated data.
+Can the investor area sit inside our current website? +
+Yes. We can build the section inside your existing website or redesign the whole, keeping one navigation and identity.
+Do you also design the reports and presentations? +
+Yes. Annual reports, results presentations and general meeting documents follow the same visual system as the investor area.
+Do you also work with companies that are not listed? +
+Yes. Family groups, companies that report to banks or investors and companies preparing to grow use the same information structure, scaled to each one.
+Other services
+Corporate websites Design, development and maintenance Plans and reports Plans, reports and presentations Custom software Platforms, portals and integrations Preparing your investor area?
+
+### Get your investor area ready.
+We help you meet your disclosure obligations with a clear area for analysts and shareholders.
+Discuss a project See how we work Matosinhos, Portugal
+
+## Legal information
+
+URL: https://latewindstudio.com/en/legal
+
+Legal information
+Company name and legal form — Tax number (NIPC) — Commercial registry — Share capital — Registered address Av. Comendador Ferreira de Matos, 856/864, 3.º frt., 4450-121 Matosinhos, Portugal
+
+## Margem
+
+URL: https://latewindstudio.com/en/margem
+
+No. 03
+Margem
+A study of publishing, identity and the pleasure of turning pages.
+Type Self-initiated project Disciplines Identity · Editorial · Software The study
+
+### The rhythm of a page. The memory of a book.
+Margem explores how format, paper and layout can carry a story through, from the front cover to the last printed detail.
+01 — Identity system
+02 — Book and inside pages
+03 — Cover and stationery
+04 — Paper and print detail
+05 — Editorial layout
+
+### The project in three points.
+
+#### The challenge
+An independent publisher needs an identity that works on a book cover as well as in an internal production system.
+
+#### The decisions
+Newsreader for the books and the brand; IBM Plex Sans for the internal tool, legible in tables. Forest green and ochre as the series colours, and the arch as the shape that links cover, page and screen.
+
+#### What it includes
+Identity and cover system, book layout, blind-embossed stationery and an editorial production dashboard with titles, stages and deadlines.
+
+### Stories made to last.
+A self-initiated project exploring the rhythm of a publication and the materials that go with it.
+Share this study
+Share on LinkedIn Copy link Next study · No. 01
+
+### Atlântico.
+View study
+
+## Matéria
+
+URL: https://latewindstudio.com/en/materia
+
+No. 02
+Matéria
+An exploration of identity through paper, colour and composition.
+Type Self-initiated project Disciplines Identity · Online shop · Investors The study
+
+### Paper turns an idea into presence.
+Texture, layout and print build a world for books, cards and workshop experiences.
+01 — Identity system
+02 — Website on desktop
+03 — Website on mobile
+04 — Identity detail
+
+### The project in three points.
+
+#### The challenge
+A paper workshop in Porto wants to sell online without losing its handmade character and, as a company, to present itself to investors with the same clarity.
+
+#### The decisions
+Libre Caslon, the classic letterpress serif, carries the brand voice; Schibsted Grotesk runs the interface. Paper grey and fountain-pen blue come from the workshop itself, and the brand relies on typography alone.
+
+#### What it includes
+Identity and letterpress stationery, a corporate website, an online shop with product pages and an investor area with share price, documents and calendar, using illustrative data.
+
+### From the screen to your hands.
+An illustrative visual concept, not work delivered to a client. A real identity would be developed with its own content, materials and specifications.
+Share this study
+Share on LinkedIn Copy link Shall we start?
+
+### A brand for your company?
+From identity to business cards and stationery, we design everything with the same care.
+Discuss a project See how we work
+
+## Mobile apps for iPhone and Android.
+
+URL: https://latewindstudio.com/en/mobile-app-development
+
+Services · Mobile apps
+Mobile apps for iPhone and Android.
+We design and build iOS and Android apps with React Native: one codebase, both app stores, and the same team from the first sketch to publishing and maintenance.
+What it includes
+
+### From idea to the App Store and Google Play.
+We take care of the whole product, not just the code.
+
+- Product definition, user flows and a clickable prototype
+- Interface design (UI/UX) for iOS and Android
+- React Native development, one codebase
+- APIs, payments, notifications and your backend
+- Publishing on the App Store and Google Play
+- Maintenance, updates and new versions How we work
+
+### A prototype first, then the app.
+We start with a prototype you can try on your phone, to test the idea before investing in development. Then we deliver in stages, with test builds your team installs and comments on.
+See custom software Before we begin
+
+### Frequently asked questions.
+Why React Native? +
+It lets the same app ship on iPhone and Android from one codebase, which lowers cost and speeds up updates while keeping a native experience.
+Do you handle app store publishing? +
+Yes. We prepare the listings, screenshots and review submissions for the App Store and Google Play, in your company's accounts.
+Can the app connect to our systems? +
+Yes. We connect the app to your website, ERP, CRM or database through secure APIs, or build the backend from scratch.
+How much does an app cost? +
+A first version of the app (MVP) for iPhone and Android starts at €3,900. The final price depends on features and integrations. The fixed proposal sets out the cost and a staged schedule.
+Other services
+Custom software Platforms, portals and integrations Online stores Shopify, WooCommerce and custom Corporate websites Design, development and maintenance An app on the way?
+
+### Tell us about your app idea.
+We start with a prototype you can try on your phone before you invest in development.
+Discuss a project See how we work Matosinhos, Portugal
+
+## Privacy policy
+
+URL: https://latewindstudio.com/en/privacy
+
+Privacy policy
+Last updated: 7 December 2026
+
+### Data controller
+Late Wind Studio, Av. Comendador Ferreira de Matos, 856/864, 3.º frt., 4450-121 Matosinhos, Portugal. Email: hello.latewind@gmail.com . Telephone: +351 964 474 132 .
+
+### What data we process
+
+- Contact by email or telephone: name, email, company (optional), type of project and the message you send us.
+- Visiting the website: technical data needed to deliver the pages and protect the website against abuse, such as IP address, browser type and the pages requested.
+
+### Why we use the data and on what legal basis
+To answer your enquiry and prepare a proposal, we process the data to take steps at your request before entering into a contract (Article 6(1)(b) GDPR). To protect the website and the form against abuse, we process data on the basis of our legitimate interest in keeping the service secure (Article 6(1)(f) GDPR).
+We do not use your data for advertising, we do not sell it and we do not make automated decisions about you.
+
+### Cookies
+This website does not use cookies, so we do not ask for your consent to cookies.
+
+### Service providers
+
+- Vercel Inc. — website hosting and protection against abuse. These providers act on our behalf and may process data outside the European Economic Area. Where they do, transfers are covered by a European Commission adequacy decision or by the standard contractual clauses approved by the Commission.
+
+### How long we keep the data
+
+- Messages and correspondence: up to 24 months after the last contact, unless a contract follows, in which case we keep the data for the applicable legal period.
+- Technical access data: only for the short period needed to keep the service secure, in line with the hosting provider’s practices.
+
+### Your rights
+You can ask for access to, rectification, erasure, restriction of processing and portability of your data, and object to processing based on legitimate interest. Just write to the contact above; we reply within one month.
+If you believe your rights have not been respected, you can lodge a complaint with the Portuguese data protection authority (CNPD) through the CNPD website .
+
+### Changes
+If this policy changes, we will publish the new version here with the date of the update.
+
+## From website to annual report.
+
+URL: https://latewindstudio.com/en/services
+
+Services
+From website to annual report.
+We bring strategy, design and development together to build brands, websites and software that hold together on screen, on paper and in the company’s daily work.
+Websites, platforms and software
+
+### Digital
+Corporate websites Design, development, SEO and maintenance Investor Relations Investor areas and regulated information Custom software Platforms, portals and integrations Mobile apps iPhone and Android with React Native Online stores Shopify, WooCommerce and custom Brand, print and the documents your company signs
+
+### Print and documents
+Identity and catalogues Brand, cards and catalogues Plans and reports Plans, reports and presentations For listed companies
+
+### An investor area that is always up to date.
+Share price, financial calendar, results and shareholder meetings, in Portuguese and English, updated by your own team without depending on us.
+See Investor Relations Investor Relations
+PT EN Share price · Euronext Lisbon
+€8.42 +1.2%
+
+- Calendar 2027 financial calendar 1 Dec 2026
+- Results Third-quarter results 12 Nov 2026
+- Report Half-year report 30 Sep 2026
+- Meeting General meeting: resolutions 20 May 2026 Demo with simulated data.
+Planning a project?
+
+### Which of these do you need?
+If you are not sure, tell us the goal. We will tell you where to start.
+Discuss a project See how we work Matosinhos, Portugal
+
+## Design and technology in one team.
+
+URL: https://latewindstudio.com/en/studio
+
+An independent studio in Matosinhos
+Design and technology in one team.
+A studio in Matosinhos that designs and builds brands, websites, software and publications for companies with institutional responsibilities.
+Meet the people How we see it
+
+### We write, design and code to the same standard.
+Our work starts with listening. We look for what makes each organisation distinct and turn it into a coherent visual language, from paper to screen.
+For companies with institutional responsibilities, communication has to be clear, verifiable and easy to use, in Portuguese and in English.
+From thinking to form
+
+### Three disciplines, one studio.
+Identity, digital and editorial. Pick an area to see what it covers.
+01 Identity Brands and printed applications 02 Digital Websites, platforms and software 03 Editorial Books, brochures and reports
+
+### Who does the work.
+A Chinese-Portuguese team working across strategy, image and software engineering.
+Design and strategy
+
+#### Rui Xu
+Web design and digital brand strategy, focused on projects for companies in Portugal and across Europe.
+Development and technology
+
+#### Luís Chen
+Web and software development, performance and project management, with experience of what European companies require.
+Together
+
+#### Rui and Luís
+Both follow each project from start to finish: the same team designs, builds and maintains the website, the app or the platform.
+How we work
+
+### One point of contact from start to finish.
+See how we work Shall we start?
+
+### Come and meet the studio.
+We are in Matosinhos, next to Porto. Visit us at the studio or talk to us by video.
+Discuss a project See how we work Matosinhos, Portugal
+
+## How much does a company website cost in Portugal?
+
+URL: https://latewindstudio.com/en/website-cost
+
+Price guides How much does a company website cost in Portugal?
+The short answer: at Late Wind, a corporate website of up to 8 pages in one language starts at €1,450. The rest of this guide explains what pushes the price up and what to ask before accepting a proposal.
+Corporate website of up to 8 pages, one language From €1,450 Starting prices for design and development. The final proposal depends on the scope.
+
+### What changes the price
+
+- The number of pages and of different templates. Ten pages sharing one structure cost less than five pages that are all different.
+- Languages. Each language adds copy review, pages and testing.
+- Content. If the copy and photos already exist, there is less work than if we have to write or produce them.
+- Features. An online shop, bookings, a client area or links to other systems increase the price.
+- Migration. Moving an old website means gathering its content and redirecting its addresses so you keep your Google traffic.
+
+### What is included
+Custom design, development, a content management system your team can publish with, and a short training session. Technical SEO and accessibility are part of the work, not extras.
+
+### Costs that continue after launch
+The domain and hosting are paid every year. Maintenance, with security updates and small changes, is optional and set out in the proposal.
+
+### How to ask for a useful proposal
+
+- How many pages you have in mind and in which languages.
+- Two or three websites you like, and why.
+- Whether you already have copy, photos and a logo.
+- The date you need the website by. With this we send a fixed proposal with the cost and a staged schedule.
+Request a website proposal See the website service We reply within 1 working day.
+
+## Projects you can open and try.
+
+URL: https://latewindstudio.com/en/work
+
+Work
+Projects you can open and try.
+Three websites, an app and a catalogue, each with its own brand, content and technology.
+Corporate website · Research
+
+### Atlântico.
+The ocean, explained with rigour. An editorial website for very different audiences.
+Open website See the case ›
+- Editorial typography
+- Live data
+- Responsive Online shop · Investors
+
+### Matéria.
+Handmade paper sold online, with an investor area that is just as clear.
+Open website See the case ›
+- Online shop
+- Investor area
+- Texture and colour Custom software
+
+### Margem.
+A publisher's production dashboard, from contract to printer.
+Open website See the case ›
+- Web app
+- Filters and search
+- Title records Mobile app · iPhone and Android
+
+### Atlântico Campo.
+The app for teams at sea: the day’s expedition, buoy readings and logging observations.
+Open app See the service ›
+- Clickable prototype
+- Data charts
+- Logging form Catalogue · Print
+
+### Matéria catalogue.
+The winter catalogue of a paper workshop, to leaf through page by page.
+Leaf through See the service ›
+- Layout
+- Product photography
+- Ready for the printer Demonstration projects: fictional brands, illustrative data.
+Planning a project?
+
+### The next one could be yours.
+In a first conversation, with no commitment, we show you how we would approach your project.
+Discuss a project See how we work Matosinhos, Portugal
+
+# Português
+
+## Acessibilidade
+
+URL: https://latewindstudio.com/acessibilidade
+
+Acessibilidade
+Última revisão: 7 de dezembro de 2026
+
+### Objetivo
+Este website foi desenhado e desenvolvido para cumprir as Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.1, nível AA.
+
+### O que fizemos
+
+- Estrutura semântica de títulos, regiões e listas, e uma ligação para saltar diretamente para o conteúdo.
+- Navegação completa por teclado, com foco sempre visível.
+- Contraste de cor verificado entre texto e fundo.
+- Texto alternativo nas imagens com conteúdo e respeito pela preferência do sistema por menos movimento.
+- Verificação automática com axe e Lighthouse em computador e telemóvel antes de cada publicação.
+
+### Limitações conhecidas
+As imagens dos projetos autorais são ilustrativas; a informação essencial de cada projeto está também no texto da página.
+
+### Contacto
+Se encontrar alguma barreira de acesso, escreva para hello.latewind@gmail.com ou ligue para +351 964 474 132 . Indique a página e o problema encontrado.
+
+## Apps móveis para iPhone e Android.
+
+URL: https://latewindstudio.com/apps-moveis
+
+Serviços · Apps móveis
+Apps móveis para iPhone e Android.
+Desenhamos e desenvolvemos apps para iOS e Android com React Native: uma só base de código, as duas lojas, e a mesma equipa do primeiro esboço à publicação e à manutenção.
+O que inclui
+
+### Da ideia à App Store e ao Google Play.
+Tratamos do produto completo, não só do código.
+
+- Definição do produto, fluxos e protótipo navegável
+- Design de interface (UI/UX) para iOS e Android
+- Desenvolvimento em React Native, uma só base de código
+- Ligação a APIs, pagamentos, notificações e ao seu backend
+- Publicação na App Store e no Google Play
+- Manutenção, atualizações e novas versões Como trabalhamos
+
+### Primeiro um protótipo, depois a app.
+Começamos por um protótipo que se pode experimentar no telemóvel, para validar a ideia antes de investir no desenvolvimento. Depois entregamos por etapas, com versões de teste que a sua equipa instala e comenta.
+Ver software à medida Antes de começarmos
+
+### Perguntas frequentes.
+Porquê React Native? +
+Permite publicar a mesma app em iPhone e Android com uma só base de código, o que reduz custos e acelera as atualizações, mantendo uma experiência nativa.
+Tratam da publicação nas lojas? +
+Sim. Preparamos as fichas, as imagens e os pedidos de revisão para a App Store e o Google Play, nas contas da sua empresa.
+A app pode ligar-se ao nosso sistema? +
+Sim. Ligamos a app ao seu website, ERP, CRM ou base de dados através de APIs seguras, ou criamos o backend de raiz.
+Quanto custa uma app? +
+Uma primeira versão da app (MVP), para iPhone e Android, começa nos 3.900 €. O valor final depende das funcionalidades e das integrações. A proposta fechada indica o custo e o calendário por etapas.
+Outros serviços
+Software à medida Plataformas, portais e integrações Lojas online Shopify, WooCommerce e à medida Websites institucionais Design, desenvolvimento e manutenção Uma app a caminho?
+
+### Conte-nos a sua ideia de app.
+Começamos por um protótipo que pode experimentar no telemóvel antes de investir no desenvolvimento.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Atlântico
+
+URL: https://latewindstudio.com/atlantico
+
+Nº 01
+Atlântico
+Uma presença institucional imaginada para uma organização dedicada ao conhecimento do oceano.
+Tipo Projeto autoral Áreas Identidade · Website · App · Impressos O estudo
+
+### Conhecimento do mar, em cada suporte.
+Identidade, plataforma digital e comunicação impressa partilham uma linguagem inspirada no oceano e no conhecimento costeiro.
+01 — Sistema de identidade
+02 — Website em computador
+03 — Website em telemóvel
+04 — Publicação e papelaria
+05 — Detalhe de identidade
+
+### O projeto em três pontos.
+
+#### O desafio
+Uma organização científica precisa de explicar investigação complexa a públicos muito diferentes, de investigadores a escolas e financiadores, sem perder rigor.
+
+#### As decisões
+Uma sans institucional (Public Sans) trata dados e navegação; a serifa Newsreader fica para os textos longos e o relatório. O azul do Atlântico é a única cor forte, e a fotografia de costa substitui a ilustração.
+
+#### O que inclui
+Símbolo da onda e sistema de identidade, website com investigação, expedições e dados abertos, versão para telemóvel, app de diário de bordo para expedições, relatório anual e papelaria.
+
+### Uma identidade que atravessa meios.
+A direção reúne paisagem, tipografia e estrutura digital. As imagens são estudos de apresentação e não documentam um projeto de cliente real.
+Partilhar este estudo
+Partilhar no LinkedIn Copiar ligação Próximo estudo
+
+### Matéria.
+Ver projeto
+
+## Identidade, cartões de visita e catálogos.
+
+URL: https://latewindstudio.com/catalogos-e-brochuras
+
+Serviços · Design e impressão
+Identidade, cartões de visita e catálogos.
+Criamos a identidade visual da empresa e as peças impressas que a acompanham: cartões de visita, papelaria, catálogos, brochuras e livros, até à gráfica.
+O que inclui
+
+### Uma marca que se reconhece no papel e no ecrã.
+Desenhamos o sistema e as peças que a empresa realmente vai usar.
+
+- Estratégia e posicionamento da marca
+- Logótipo, cores, tipografia e sistema visual
+- Manual de normas da marca
+- Cartões de visita, papel de carta e envelopes
+- Modelos de documentos, email e apresentações
+- Acompanhamento de impressão e acabamentos O que desenhamos
+
+### Páginas que vendem o produto sem esforço.
+Um catálogo é muitas vezes a primeira coisa que o cliente leva para casa. Tratamos dele como uma peça de marca.
+
+- Catálogos de produtos e tabelas de preços
+- Brochuras institucionais e de apresentação da empresa
+- Desdobráveis, flyers e folhetos
+- Livros, revistas e publicações periódicas
+- PDF leve para enviar por email e versão web
+- Impressão e envio para Portugal e para o resto da Europa Acompanhamos a produção
+
+### Da máquina à sua morada.
+Estamos na gráfica quando o trabalho entra em máquina e acompanhamos o acabamento e o envio.
+Encadernação cosida à mão
+Papel com margem rasgada
+Relevo seco na capa
+Antes de começarmos
+
+### Perguntas frequentes.
+Podem atualizar só os cartões de visita? +
+Sim. Se a identidade já existe, desenhamos os cartões e a papelaria a partir das normas atuais.
+Tratam da impressão? +
+Sim. Preparamos os ficheiros, pedimos orçamentos e provas e acompanhamos a produção. Também entregamos os ficheiros se preferir usar a sua gráfica.
+Quanto custam os cartões de visita? +
+O design dos cartões de visita começa nos 90 €. A impressão é orçamentada à parte, conforme o papel, os acabamentos e a quantidade.
+O catálogo pode ter versão digital? +
+Sim. Além da versão impressa, entregamos um PDF leve para enviar por email e, se fizer sentido, uma versão web.
+Quanto custa um catálogo? +
+O design de um catálogo de 8 a 12 páginas começa nos 490 €. Catálogos maiores são orçamentados pelo número de páginas. A impressão é orçamentada à parte, conforme o papel, os acabamentos e a tiragem.
+Outros serviços
+Lojas online Shopify, WooCommerce e à medida Planos e relatórios Planos, relatórios e apresentações Um catálogo ou uma brochura a caminho?
+
+### O seu catálogo, impresso e entregue.
+Envie-nos o conteúdo que tem. Tratamos do design, da gráfica e do envio para a Europa.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Fale connosco sobre o seu projeto.
+
+URL: https://latewindstudio.com/contacto
+
+Contacto · Late Wind Studio
+Fale connosco sobre o seu projeto.
+Um website, uma loja online, uma app, cartões de visita ou um catálogo. Conte-nos o que precisa: respondemos no prazo de 1 dia útil.
+Website App ou software Cartões e identidade Catálogo ou livro Ou escreva-nos diretamente Nome Email Empresa Que tipo de projeto procura? Selecione uma opção Website Loja online App ou software à medida Cartões de visita e identidade Catálogo, brochura ou livro Relatório ou apresentação Plano de negócio Relação com Investidores Várias áreas Outro projeto Conte-nos sobre o projeto Os dados introduzidos serão incluídos no email que preparar. Informação de privacidade .
+Preparar email Abre a sua aplicação de email para rever e enviar a mensagem. Copiar email O seu projeto
+
+### Conte-nos mais.
+Partilhe a sua ideia, objetivos e o que já sabe sobre o projeto. Não precisa de ter todas as respostas.
+Prefere escrever ou ligar? hello.latewind@gmail.com +351 964 474 132 WhatsApp Av. Comendador Ferreira de Matos, 856/864, 3.º frt. 4450-121 Matosinhos, Portugal
+
+## Design e tecnologia na mesma equipa.
+
+URL: https://latewindstudio.com/estudio
+
+Um estúdio independente em Matosinhos
+Design e tecnologia na mesma equipa.
+Um estúdio em Matosinhos que desenha e desenvolve marcas, websites, software e publicações para empresas com responsabilidades institucionais.
+Conheça quem faz O nosso ponto de vista
+
+### Escrevemos, desenhamos e programamos com o mesmo critério.
+O nosso trabalho começa pela escuta. Procuramos o que torna cada organização única e transformamo-lo numa linguagem visual coerente — do papel ao ecrã.
+Para empresas com responsabilidades institucionais, a comunicação tem de ser clara, verificável e fácil de usar, em português e em inglês.
+Do pensamento à forma
+
+### Três disciplinas, um só estúdio.
+Identidade, digital e editorial. Escolha uma área para ver o que inclui.
+01 Identidade Marcas e aplicações impressas 02 Digital Websites, plataformas e software 03 Editorial Livros, brochuras e relatórios
+
+### Quem faz.
+Uma equipa sino-portuguesa a trabalhar entre estratégia, imagem e engenharia de software.
+Design e estratégia
+
+#### Rui Xu
+Design web e estratégia de marca digital, com foco em projetos para empresas em Portugal e na Europa.
+Desenvolvimento e tecnologia
+
+#### Luís Chen
+Desenvolvimento web e de software, desempenho e gestão de projeto, com experiência nos requisitos de empresas europeias.
+Em conjunto
+
+#### Rui e Luís
+Os dois acompanham cada projeto do início ao fim: a mesma equipa desenha, desenvolve e mantém o website, a app ou a plataforma.
+Como trabalhamos
+
+### Um interlocutor do início ao fim.
+Descubra como trabalhamos Vamos começar?
+
+### Venha conhecer o estúdio.
+Estamos em Matosinhos, ao lado do Porto. Recebemo-lo no estúdio ou falamos por vídeo.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Guias de preços
+
+URL: https://latewindstudio.com/guias
+
+Guias de preços
+Quanto custa e o que conta para o preço, explicado com os nossos valores de partida.
+
+- Quanto custa um website para uma empresa em Portugal? Desde 1.450 €
+- Quanto custa desenvolver uma app? Desde 3.900 €
+- Quanto custa o design de um catálogo? Desde 490 €
+
+## Websites à medida para a sua empresa.
+
+URL: https://latewindstudio.com/
+
+Estúdio de websites em Matosinhos, Porto
+Websites à medida para a sua empresa.
+Desenhamos, desenvolvemos e mantemos o website da sua empresa. Os três projetos que vê aqui estão online: abra-os e experimente.
+Pedir proposta para um website Ver todo o trabalho latewindstudio.com/demo/atlantico Abrir website latewindstudio.com/demo/materia Abrir website latewindstudio.com/demo/margem Abrir website Atlântico Website institucional Matéria Loja online Margem Software à medida Projetos autorais, com marcas fictícias criadas pelo estúdio.
+
+### Projetos autorais.
+Websites, uma app e um catálogo que pode abrir e usar. Criámos cada marca de raiz para mostrar como trabalhamos.
+Ver os cinco projetos
+
+#### Atlântico Campo
+App para iPhone e Android
+Abrir app
+
+#### Catálogo Matéria
+Catálogo para folhear online
+Folhear catálogo
+
+#### Identidade Atlântico
+Marca, papelaria e relatório anual
+Ver o estudo
+
+### Um website à medida, e tudo o que o acompanha.
+A mesma equipa trata do design, do desenvolvimento e da impressão, por isso a sua marca fica igual no ecrã e no papel.
+
+#### Websites à medida
+Sites institucionais, de serviços e lojas online, desenhados para a sua empresa e não a partir de um modelo. Em várias línguas, com gestão de conteúdos e manutenção.
+Desde 1.450 €
+
+- Websites institucionais
+- Lojas online
+
+#### Apps e software
+Apps para iPhone e Android, portais de clientes e ferramentas internas.
+Apps desde 3.900 €
+
+- Apps móveis
+- Software à medida
+
+#### Cartões de visita
+Logótipo, cartões e papelaria, acompanhados até à gráfica.
+Design desde 90 €
+
+- Identidade e cartões de visita
+
+#### Catálogos e livros
+Catálogos, brochuras e livros paginados, revistos e acompanhados na impressão.
+Design desde 490 €
+
+- Catálogos, brochuras e livros Preços de partida para design e desenvolvimento. A impressão é orçamentada à parte.
+Também fazemos relatórios e apresentações , planos de negócio e áreas de Relação com Investidores .
+
+### Como trabalhamos.
+Cinco etapas. No fim de cada uma recebe algo concreto para aprovar.
+Ver o método completo
+- 1 #### Ouvir Resumo do projeto. Objetivos, públicos, âmbito e calendário acordados por escrito.
+- 2 #### Definir Estrutura e direção. Arquitetura de informação, plano de conteúdos e direção criativa.
+- 3 #### Criar Sistema e protótipo. Sistema visual, maquetas das páginas e protótipo navegável.
+- 4 #### Construir Produto testado. Website, software ou ficheiros finais revistos em todas as línguas.
+- 5 #### Acompanhar Lançamento e manutenção. Publicação controlada e plano de manutenção. Um projeto em mente?
+
+### O seu próximo website começa com uma conversa.
+Diga-nos o que a empresa precisa: um website, uma app ou um catálogo. Respondemos no prazo de 1 dia útil.
+Pedir proposta Ver como trabalhamos
+
+#### Perguntas frequentes
+Quanto custa um website? +
+Um website institucional até 8 páginas, numa língua, começa nos 1.450 €. Mais línguas, loja online ou integrações aumentam o valor. Antes de começar enviamos uma proposta fechada, com o custo e o calendário por etapas.
+Quanto custa uma app? +
+Uma primeira versão da app (MVP), para iPhone e Android, começa nos 3.900 €. O valor final depende das funcionalidades e das integrações. A proposta fechada indica o custo e o calendário por etapas.
+Quanto custa um catálogo? +
+O design de um catálogo de 8 a 12 páginas começa nos 490 €. Catálogos maiores são orçamentados pelo número de páginas. A impressão é orçamentada à parte, conforme o papel, os acabamentos e a tiragem.
+Fazem a migração do website atual? +
+Sim. Levantamos o conteúdo existente, mantemos ou redirecionamos os endereços antigos e protegemos o que o website já conquistou nos motores de pesquisa.
+A nossa equipa consegue atualizar o website? +
+Sim. Entregamos o website com gestão de conteúdos e formação curta para quem vai publicar. Também podemos tratar das atualizações por si.
+Tratam da impressão? +
+Sim. Preparamos os ficheiros, pedimos orçamentos e provas e acompanhamos a produção. Também entregamos os ficheiros se preferir usar a sua gráfica.
+
+## Lojas online que vendem todos os dias.
+
+URL: https://latewindstudio.com/lojas-online
+
+Serviços · Lojas online
+Lojas online que vendem todos os dias.
+Criamos lojas online e websites de comércio eletrónico em Shopify, WooCommerce ou à medida: catálogo, pagamentos, envios e faturação, em várias línguas.
+O que inclui
+
+### Uma loja completa, pronta a vender.
+Escolhemos a plataforma pelo seu negócio, não ao contrário.
+
+- Loja em Shopify, WooCommerce ou desenvolvimento à medida
+- Catálogo de produtos, variantes e stock
+- Pagamentos com cartão, MB Way, PayPal e outros meios
+- Envios, impostos e faturação ligados à loja
+- Várias línguas e moedas para vender na Europa
+- SEO, velocidade e acompanhamento depois do lançamento Como trabalhamos
+
+### Pensada para quem compra no telemóvel.
+Desenhamos primeiro o percurso de compra no telemóvel, onde acontece a maior parte das visitas. Migramos produtos de uma loja antiga, mantemos os endereços que já trazem visitas e testamos o pagamento de ponta a ponta antes do lançamento.
+Ver websites institucionais Antes de começarmos
+
+### Perguntas frequentes.
+Que plataforma devemos usar? +
+Shopify para lançar depressa e com pouca manutenção, WooCommerce quando já usa WordPress, e desenvolvimento à medida quando o modelo de venda é diferente. Explicamos a escolha por escrito.
+Fazem a migração da loja atual? +
+Sim. Transferimos produtos, clientes e encomendas quando a plataforma o permite, e redirecionamos os endereços antigos.
+A loja pode vender noutros países? +
+Sim. Preparamos várias línguas, moedas, impostos e regras de envio para vender em Portugal e no resto da Europa.
+Outros serviços
+Apps móveis iPhone e Android em React Native Identidade e catálogos Marca, cartões e catálogos Websites institucionais Design, desenvolvimento e manutenção Quer vender online?
+
+### Pronto para vender online?
+Diga-nos o que vende e para onde. Escolhemos consigo a plataforma certa.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Margem
+
+URL: https://latewindstudio.com/margem
+
+Nº 03
+Margem
+Uma investigação sobre edição, identidade e o prazer de folhear.
+Tipo Projeto autoral Áreas Identidade · Editorial · Software O estudo
+
+### O ritmo de uma página. A memória de um livro.
+Margem explora como formato, papel e composição podem dar continuidade a uma história: da primeira capa ao último detalhe impresso.
+01 — Sistema de identidade
+02 — Livro e páginas interiores
+03 — Capa e papelaria
+04 — Detalhe de papel e impressão
+05 — Composição editorial
+
+### O projeto em três pontos.
+
+#### O desafio
+Uma editora independente precisa de uma identidade que funcione tanto na capa de um livro como num sistema interno de produção.
+
+#### As decisões
+Newsreader para os livros e a marca; IBM Plex Sans para a ferramenta interna, legível em tabelas. Verde floresta e ocre como cores da coleção, e o arco como forma que liga capa, página e ecrã.
+
+#### O que inclui
+Identidade e sistema de capas, paginação de livro, papelaria com gravação a seco e painel de produção editorial com títulos, fases e prazos.
+
+### Histórias feitas para ficar.
+Um projeto autoral que explora o ritmo de uma publicação e os materiais que a acompanham.
+Partilhar este estudo
+Partilhar no LinkedIn Copiar ligação Próximo estudo · Nº 01
+
+### Atlântico.
+Ver estudo
+
+## Matéria
+
+URL: https://latewindstudio.com/materia
+
+Nº 02
+Matéria
+Uma exploração da identidade através do papel, da cor e da composição.
+Tipo Projeto autoral Áreas Identidade · Loja online · Investidores O estudo
+
+### O papel transforma uma ideia em presença.
+Texturas, composição e impressão desenham um universo para explorar livros, cartões e experiências de oficina.
+01 — Sistema de identidade
+02 — Website em computador
+03 — Website em telemóvel
+04 — Detalhe de identidade
+
+### O projeto em três pontos.
+
+#### O desafio
+Uma oficina de papel do Porto quer vender online sem perder o carácter artesanal e, como empresa, apresentar-se a investidores com a mesma clareza.
+
+#### As decisões
+Libre Caslon, a serifa clássica da impressão tipográfica, para a voz da marca; Schibsted Grotesk para a interface. O cinzento do papel e o azul da tinta de caneta vêm da própria oficina, e a marca vive só da tipografia.
+
+#### O que inclui
+Identidade e papelaria em letterpress, website institucional, loja online com fichas de produto e área de investidores com cotação, documentos e calendário, com dados ilustrativos.
+
+### Do ecrã para as mãos.
+Conceito visual ilustrativo, não um trabalho entregue a um cliente. Uma identidade real seria desenvolvida com conteúdos, materiais e especificações próprios.
+Partilhar este estudo
+Partilhar no LinkedIn Copiar ligação Vamos começar?
+
+### Uma marca para a sua empresa?
+Da identidade aos cartões e à papelaria, desenhamos tudo com o mesmo rigor.
+Falar sobre um projeto Ver como trabalhamos
+
+## Do primeiro encontro ao último detalhe.
+
+URL: https://latewindstudio.com/metodo
+
+Como trabalhamos
+Do primeiro encontro ao último detalhe.
+Cada projeto começa por ouvir. Depois avançamos por cinco momentos, e no fim de cada um recebe algo concreto para aprovar.
+
+- Ouvir
+- Definir
+- Criar
+- Construir
+- Acompanhar Ouvir
+
+### Começamos por uma conversa
+Conhecemos a organização, os objetivos, os públicos e o contexto regulatório. Saímos da primeira reunião com o âmbito e o calendário claros.
+Recebe Resumo do projeto Objetivos, públicos, âmbito e calendário acordados por escrito.
+Definir
+
+### Organizamos antes de desenhar
+Conteúdos, prioridades e direção criativa ficam arrumados numa base que a equipa toda partilha.
+Recebe Estrutura e direção Arquitetura de informação, plano de conteúdos e direção criativa.
+Criar
+
+### Desenhamos e afinamos consigo
+Exploramos conceitos e desenhamos o sistema visual, as páginas e um protótipo que pode experimentar.
+Recebe Sistema e protótipo Sistema visual, maquetas das páginas e protótipo navegável.
+Construir
+
+### Construímos e testamos
+Desenvolvemos o website, o software ou os ficheiros de impressão, com testes ao longo do caminho e as versões linguísticas acordadas.
+Recebe Produto testado Website, software ou ficheiros finais revistos em todas as línguas.
+Acompanhar
+
+### Lançamos e ficamos
+Revemos conteúdo, desempenho e segurança antes de publicar. Depois tratamos do alojamento, da manutenção e das novas versões.
+Recebe Lançamento e manutenção Publicação controlada e plano de manutenção.
+Em cada projeto
+A mesma pessoa acompanha o seu projeto do primeiro contacto à manutenção.
+- À medida. Sem modelos genéricos: cada projeto parte dos requisitos da empresa.
+- Rigor institucional. A presença digital tratada com o cuidado de um documento oficial.
+- Base técnica atual. Tecnologia segura, escolhida para durar e para ser mantida.
+- Precisão bilingue. Português e inglês revistos com o mesmo rigor. Vamos começar?
+
+### Comece pela primeira etapa.
+A primeira conversa serve para ouvir. Sai dela com o âmbito e os próximos passos claros.
+Falar sobre um projeto Ver projetos Matosinhos, Portugal
+
+## Planos de negócio, relatórios e apresentações.
+
+URL: https://latewindstudio.com/planos-de-negocio
+
+Serviços · Planos e relatórios
+Planos de negócio, relatórios e apresentações.
+Escrevemos e desenhamos planos de negócio, relatórios e contas, propostas e apresentações para investidores, bancos e candidaturas, em português, inglês e chinês.
+O que inclui
+
+### Do raciocínio ao documento final.
+Ajudamos a pensar o projeto, não só a paginá-lo.
+
+- Estrutura do plano e do conceito do projeto
+- Redação do texto a partir das suas ideias e números
+- Análise de mercado e concorrência com fontes citadas
+- Modelo financeiro apresentado em gráficos claros
+- Apresentação para investidores ou bancos (pitch deck)
+- Versões em português, inglês e chinês O que desenhamos
+
+### Documentos claros, da capa à última página.
+Estruturamos o conteúdo antes de desenhar a página.
+
+- Relatórios e contas e relatórios de sustentabilidade
+- Propostas comerciais e planos de negócio
+- Apresentações a investidores e de resultados
+- Brochuras, catálogos e livros
+- Infografia e visualização de dados
+- Versões impressas, PDF e web, em português e inglês O que um plano nosso inclui
+
+### Cada capítulo responde a uma pergunta do investidor.
+Organizamos o documento pela ordem em que um banco ou investidor o lê.
+
+- Sumário executivo
+- Problema e oportunidade
+- Mercado e concorrência
+- Modelo de negócio
+- Plano comercial
+- Plano financeiro
+- Equipa
+- Riscos e próximos passos Antes de começarmos
+
+### Perguntas frequentes.
+Escrevem o plano por nós? +
+Sim. Escrevemos a partir das suas ideias, documentos e números. As decisões e os números finais são sempre da sua empresa.
+Servem para candidaturas e financiamento? +
+Sim. Adaptamos a estrutura ao que o banco, o investidor ou o programa de apoio pede, a partir das regras que nos indicar.
+Fazem só o design ou também ajudam no texto? +
+As duas coisas. Podemos paginar o conteúdo que nos envia ou ajudar a estruturar e rever o texto em português e inglês.
+Criam modelos para a equipa reutilizar? +
+Sim. Entregamos modelos de apresentação e de documentos para que a equipa produza novas versões com a mesma qualidade.
+O relatório pode ter versão web? +
+Sim. Além do PDF e da versão impressa, podemos publicar o relatório como página web acessível.
+Outros serviços
+Identidade e catálogos Marca, cartões e catálogos Websites institucionais Design, desenvolvimento e manutenção Um projeto para apresentar?
+
+### Prepare a conversa com o investidor.
+Partimos das suas ideias e números para um plano claro e uma apresentação que convence.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Política de privacidade
+
+URL: https://latewindstudio.com/privacidade
+
+Política de privacidade
+Última atualização: 7 de dezembro de 2026
+
+### Responsável pelo tratamento
+Late Wind Studio, Av. Comendador Ferreira de Matos, 856/864, 3.º frt., 4450-121 Matosinhos, Portugal. Email: hello.latewind@gmail.com . Telefone: +351 964 474 132 .
+
+### Que dados tratamos
+
+- Contacto por email ou telefone: nome, email, empresa (opcional), tipo de projeto e a mensagem que nos envia.
+- Visita ao website: dados técnicos necessários para entregar as páginas e proteger o website contra abusos, por exemplo, endereço IP, tipo de navegador e páginas pedidas.
+
+### Para que usamos os dados e com que fundamento
+Para responder ao seu pedido e preparar uma proposta, tratamos os dados para diligências pré-contratuais a seu pedido (art. 6.º, n.º 1, al. b) do RGPD). Para proteger o website e o formulário contra abusos, tratamos dados com base no interesse legítimo na segurança do serviço (art. 6.º, n.º 1, al. f)).
+Não usamos os seus dados para publicidade, não os vendemos e não tomamos decisões automatizadas a seu respeito.
+
+### Cookies
+O website não usa cookies. Por isso não lhe pedimos consentimento para cookies.
+
+### Prestadores de serviços
+
+- Vercel Inc. — alojamento do website e proteção contra abusos. Estes prestadores atuam por nossa conta e podem tratar dados fora do Espaço Económico Europeu. Nesse caso, as transferências estão protegidas por uma decisão de adequação da Comissão Europeia ou pelas cláusulas contratuais-tipo aprovadas pela Comissão.
+
+### Durante quanto tempo guardamos os dados
+
+- Mensagens e correspondência: até 24 meses após o último contacto, salvo se daí resultar uma relação contratual. Nesse caso, guardamos os dados durante o prazo legal aplicável.
+- Dados técnicos de acesso: apenas pelo período curto necessário à segurança do serviço, de acordo com as práticas do prestador de alojamento.
+
+### Os seus direitos
+Pode pedir acesso, retificação, apagamento, limitação do tratamento e portabilidade dos seus dados, e opor-se ao tratamento baseado em interesse legítimo. Basta escrever para o contacto indicado acima; respondemos no prazo de um mês.
+Se considerar que os seus direitos não foram respeitados, pode apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD), através do website da CNPD .
+
+### Alterações
+Se esta política mudar, publicamos aqui a nova versão com a data de atualização.
+
+## Quanto custa o design de um catálogo?
+
+URL: https://latewindstudio.com/quanto-custa-um-catalogo
+
+Guias de preços Quanto custa o design de um catálogo?
+Na Late Wind, o design de um catálogo de 8 a 12 páginas começa nos 490 €. A impressão é orçamentada à parte, porque depende do papel, dos acabamentos e da tiragem que escolher.
+Design de catálogo com 8 a 12 páginas Desde 490 € Preços de partida para design e desenvolvimento. A proposta final depende do âmbito.
+
+### O que faz variar o preço do design
+
+- Número de páginas. Catálogos maiores são orçamentados pelo número de páginas.
+- Tabelas e fichas de produto. Muitos produtos com preços e referências exigem uma grelha cuidada.
+- Fotografia. Usamos as imagens que já tem; fotografia nova é orçamentada à parte.
+- Línguas. Cada versão linguística é paginada e revista.
+
+### Como se orçamenta a impressão
+O preço da gráfica depende do formato, do papel, dos acabamentos, como relevo seco ou verniz, e da quantidade. Pedimos orçamentos, mostramos as opções lado a lado e acompanhamos as provas até à entrega.
+
+### O que recebe
+Os ficheiros finais prontos para a gráfica e um PDF leve para enviar por email. Se preferir a sua gráfica, entregamos-lhe os ficheiros.
+Pedir proposta para um catálogo Ver o serviço de catálogos Respondemos no prazo de 1 dia útil.
+
+## Quanto custa um website para uma empresa em Portugal?
+
+URL: https://latewindstudio.com/quanto-custa-um-website
+
+Guias de preços Quanto custa um website para uma empresa em Portugal?
+A resposta curta: na Late Wind, um website institucional até 8 páginas, numa língua, começa nos 1.450 €. O resto deste guia explica o que faz o valor subir e o que deve perguntar antes de aceitar uma proposta.
+Website institucional até 8 páginas, numa língua Desde 1.450 € Preços de partida para design e desenvolvimento. A proposta final depende do âmbito.
+
+### O que faz variar o preço
+
+- Número de páginas e de modelos diferentes. Dez páginas com a mesma estrutura custam menos do que cinco páginas todas diferentes.
+- Línguas. Cada língua acrescenta revisão de texto, páginas e testes.
+- Conteúdos. Se os textos e as fotografias já existem, o trabalho é menor do que se tivermos de os escrever ou produzir.
+- Funcionalidades. Loja online, reservas, área de clientes ou ligação a outros sistemas aumentam o valor.
+- Migração. Mudar um website antigo exige levantar o conteúdo e redirecionar os endereços para não perder visitas do Google.
+
+### O que está incluído
+O design à medida, o desenvolvimento, a gestão de conteúdos para a sua equipa publicar sozinha e uma formação curta. O SEO técnico e a acessibilidade fazem parte do trabalho, não são extras.
+
+### Custos que continuam depois do lançamento
+O domínio e o alojamento pagam-se todos os anos. A manutenção, com atualizações de segurança e pequenas alterações, é opcional e fica descrita na proposta.
+
+### Como pedir uma proposta útil
+
+- Quantas páginas imagina e em que línguas.
+- Dois ou três websites de que gosta, e porquê.
+- Se já tem textos, fotografias e logótipo.
+- A data em que precisa do website. Com isto enviamos uma proposta fechada, com o custo e o calendário por etapas.
+Pedir proposta para um website Ver o serviço de websites Respondemos no prazo de 1 dia útil.
+
+## Quanto custa desenvolver uma app?
+
+URL: https://latewindstudio.com/quanto-custa-uma-app
+
+Guias de preços Quanto custa desenvolver uma app?
+Na Late Wind, uma primeira versão de uma app para iPhone e Android, o chamado MVP, começa nos 3.900 €. Uma primeira versão faz só o essencial, para chegar depressa às pessoas e aprender com o uso real antes de investir mais.
+Primeira versão (MVP) para iPhone e Android Desde 3.900 € Preços de partida para design e desenvolvimento. A proposta final depende do âmbito.
+
+### O que faz variar o preço
+
+- Contas e início de sessão. Uma app sem contas é mais simples do que uma com perfis, permissões e recuperação de palavra-passe.
+- Pagamentos. Cobrar dentro da app acrescenta integração, testes e regras das lojas.
+- Ligação a outros sistemas, como o seu website, um ERP ou um calendário de reservas.
+- Painel de gestão para a sua equipa alterar conteúdos sem programar.
+- Notificações, mapas, câmara ou funcionamento sem internet.
+
+### Porque uma só base de código
+Usamos React Native, que permite publicar a mesma app em iPhone e Android. Isso reduz o custo inicial e torna as atualizações mais rápidas.
+
+### Custos que continuam depois
+A Apple e a Google cobram taxas próprias para publicar nas lojas, pagas diretamente a elas. Os servidores e a manutenção, com atualizações para novas versões do iOS e do Android, ficam descritos na proposta.
+
+### Como pedir uma proposta útil
+
+- Quem vai usar a app e para quê, numa frase.
+- As três coisas que a primeira versão tem de fazer.
+- Os sistemas a que tem de se ligar.
+- A data em que precisa dela nas lojas. Pedir proposta para uma app Ver o serviço de apps Respondemos no prazo de 1 dia útil.
+
+## Áreas de investidores claras e rigorosas.
+
+URL: https://latewindstudio.com/relacao-com-investidores
+
+Serviços · Relação com Investidores
+Áreas de investidores claras e rigorosas.
+Websites e áreas de Relação com Investidores para empresas cotadas e em preparação para bolsa: informação obrigatória, calendário financeiro e documentos fáceis de encontrar, em português e inglês.
+O que inclui
+
+### Tudo o que um investidor procura, no sítio certo.
+Organizamos a área de investidores à volta das perguntas reais de acionistas, analistas e jornalistas.
+
+- Comunicados e informação privilegiada, por data e por tema
+- Relatórios e contas, apresentações de resultados e arquivo
+- Calendário financeiro e assembleia geral
+- Governo societário, órgãos sociais e documentos estatutários
+- Cotação, contactos de IR e alertas
+- Publicação rápida pela equipa em dias de resultados Relação com Investidores
+PT EN Cotação · Euronext Lisbon
+8,42 € +1,2 %
+
+- Calendário Calendário financeiro 2027 1 dez 2026
+- Resultados Resultados do 3.º trimestre 12 nov 2026
+- Relatório Relatório e contas do 1.º semestre 30 set 2026
+- Assembleia Assembleia geral: deliberações 20 mai 2026 Demonstração com dados simulados.
+Para quem
+
+### Empresas que respondem a investidores e reguladores.
+Empresas cotadas na Euronext Lisbon e noutros mercados, empresas em preparação para entrada em bolsa e grupos que reportam a acionistas e financiadores. Desenhamos a área de investidores com a mesma identidade do website principal, para que pareça a mesma empresa.
+Ver websites institucionais Antes de começarmos
+
+### Perguntas frequentes.
+Integram a cotação e os comunicados? +
+Sim. Podemos ligar a cotação a um fornecedor de dados de mercado e organizamos os comunicados para publicação rápida. A demonstração acima usa dados simulados.
+A área de investidores pode ficar dentro do website atual? +
+Sim. Podemos criar a área dentro do website existente ou redesenhar o conjunto, mantendo a mesma navegação e identidade.
+Também desenham os relatórios e as apresentações? +
+Sim. Relatórios e contas, apresentações de resultados e documentos para a assembleia geral seguem o mesmo sistema visual da área de investidores.
+Trabalham também com empresas que não estão cotadas? +
+Sim. Grupos familiares, empresas que reportam a bancos ou investidores e empresas que se preparam para crescer usam a mesma estrutura de informação, à escala de cada uma.
+Outros serviços
+Websites institucionais Design, desenvolvimento e manutenção Planos e relatórios Planos, relatórios e apresentações Software à medida Plataformas, portais e integrações A preparar a área de investidores?
+
+### Prepare a sua área de investidores.
+Ajudamos a cumprir as obrigações de informação com uma área clara para analistas e acionistas.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Do website ao relatório anual.
+
+URL: https://latewindstudio.com/servicos
+
+Serviços
+Do website ao relatório anual.
+Juntamos estratégia, design e desenvolvimento para construir marcas, websites e software coerentes — no ecrã, no papel e no dia a dia da empresa.
+Websites, plataformas e software
+
+### Digital
+Websites institucionais Design, desenvolvimento, SEO e manutenção Relação com Investidores Áreas de investidores e informação obrigatória Software à medida Plataformas, portais e integrações Apps móveis iPhone e Android com React Native Lojas online Shopify, WooCommerce e à medida Marca, papel e documentos que a empresa assina
+
+### Impresso e documentos
+Identidade e catálogos Marca, cartões e catálogos Planos e relatórios Planos, relatórios e apresentações Para empresas cotadas
+
+### Uma área de investidores sempre em dia.
+Cotação, calendário financeiro, resultados e assembleias, em português e inglês, atualizados pela sua equipa sem depender de nós.
+Ver Relação com Investidores Relação com Investidores
+PT EN Cotação · Euronext Lisbon
+8,42 € +1,2 %
+
+- Calendário Calendário financeiro 2027 1 dez 2026
+- Resultados Resultados do 3.º trimestre 12 nov 2026
+- Relatório Relatório e contas do 1.º semestre 30 set 2026
+- Assembleia Assembleia geral: deliberações 20 mai 2026 Demonstração com dados simulados.
+Tem um projeto em preparação?
+
+### Qual destes precisa?
+Se não tiver a certeza, conte-nos o objetivo. Dizemos-lhe por onde começar.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Software à medida para o dia a dia da empresa.
+
+URL: https://latewindstudio.com/software-a-medida
+
+Serviços · Software à medida
+Software à medida para o dia a dia da empresa.
+Aplicações web, plataformas empresariais, portais de cliente e áreas reservadas, desenhados e desenvolvidos pela mesma equipa, ligados aos sistemas que a empresa já utiliza.
+O que desenvolvemos
+
+### Ferramentas feitas para a forma como a sua equipa trabalha.
+Quando uma folha de cálculo ou um software genérico deixa de chegar, construímos o que falta.
+
+- Aplicações web e plataformas empresariais
+- Portais de cliente, áreas reservadas e intranets
+- Integrações com ERP, CRM, faturação e outros sistemas
+- Painéis de gestão e automatização de processos
+- Design de interface (UI/UX) testado com quem vai usar
+- Alojamento, segurança, manutenção e evolução Como trabalhamos
+
+### Pequenas entregas, testadas e visíveis.
+Definimos primeiro o problema e os utilizadores. Depois desenhamos o fluxo, entregamos por etapas e testamos cada parte com a sua equipa. Trabalhamos com React, Next.js, Supabase e WordPress, conforme o projeto, e documentamos o que construímos.
+Ver o método completo Antes de começarmos
+
+### Perguntas frequentes.
+O software fica nosso? +
+O âmbito, a propriedade do código e as licenças ficam definidos por escrito na proposta, antes de começarmos.
+Podem continuar a manter o software depois do lançamento? +
+Sim. Tratamos do alojamento, das atualizações de segurança e de novas funcionalidades, com um acompanhamento definido em conjunto.
+Trabalham com sistemas que já temos? +
+Sim. Integramos com os sistemas existentes sempre que têm uma forma segura de ligação, para evitar trabalho duplicado.
+Quanto custa um software à medida? +
+Depende do âmbito. Começamos por uma conversa e um levantamento curto, e a proposta indica o custo e o calendário por etapas, para decidir com informação.
+Outros serviços
+Apps móveis iPhone e Android em React Native Websites institucionais Design, desenvolvimento e manutenção Lojas online Shopify, WooCommerce e à medida Um processo que pede software próprio?
+
+### Que processo quer simplificar?
+Descreva como a equipa trabalha hoje. Mostramos o que uma ferramenta própria pode mudar.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Projetos que pode abrir e experimentar.
+
+URL: https://latewindstudio.com/trabalho
+
+Trabalho
+Projetos que pode abrir e experimentar.
+Três websites, uma app e um catálogo, cada um com marca, conteúdo e tecnologia próprios.
+Website institucional · Investigação
+
+### Atlântico.
+O oceano, explicado com rigor. Um website editorial para públicos muito diferentes.
+Abrir website Ver o caso ›
+- Tipografia editorial
+- Dados em tempo real
+- Responsivo Loja online · Investidores
+
+### Matéria.
+Papel feito à mão, vendido online, com uma área de investidores com a mesma clareza.
+Abrir website Ver o caso ›
+- Loja online
+- Área de investidores
+- Textura e cor Software à medida
+
+### Margem.
+O painel de produção de uma editora, do contrato à gráfica.
+Abrir website Ver o caso ›
+- Aplicação web
+- Filtros e pesquisa
+- Fichas de título App móvel · iPhone e Android
+
+### Atlântico Campo.
+A app das equipas no mar: expedição do dia, leituras das boias e registo de observações.
+Abrir app Ver o serviço ›
+- Protótipo navegável
+- Gráficos de dados
+- Formulário de registo Catálogo · Impressão
+
+### Catálogo Matéria.
+O catálogo de inverno de uma oficina de papel, para folhear página a página.
+Folhear catálogo Ver o serviço ›
+- Paginação
+- Fotografia de produto
+- Pronto para a gráfica Projetos de demonstração: marcas fictícias, dados ilustrativos.
+Tem um projeto em preparação?
+
+### O próximo pode ser o seu.
+Mostramos-lhe como trabalharíamos o seu projeto numa primeira conversa, sem compromisso.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
+
+## Websites institucionais para empresas exigentes.
+
+URL: https://latewindstudio.com/websites-institucionais
+
+Serviços · Websites institucionais
+Websites institucionais para empresas exigentes.
+Desenhamos e desenvolvemos websites corporativos em português e inglês: rápidos, acessíveis e fáceis de atualizar pela sua equipa. Do primeiro esboço ao alojamento e à manutenção.
+O que inclui
+
+### Um website completo, não só um bonito ecrã.
+Tratamos da estrutura, do texto, do design e da tecnologia como um único trabalho.
+
+- Arquitetura de informação e plano de conteúdos
+- Design de interface (UI/UX) para computador e telemóvel
+- Versões em português e inglês com a mesma qualidade
+- Desenvolvimento rápido e seguro, com gestão de conteúdos
+- SEO técnico, acessibilidade WCAG 2.1 AA e dados estruturados
+- Alojamento, atualizações de segurança e manutenção Como trabalhamos
+
+### Decisões por escrito, protótipos antes do código.
+Começamos pelos públicos e pelo que cada um precisa de encontrar. Aprovamos a estrutura e um protótipo navegável antes de desenvolver, e testamos velocidade, acessibilidade e as duas línguas antes do lançamento.
+Ver o método completo Antes de começarmos
+
+### Perguntas frequentes.
+Que tecnologia usam? +
+Escolhemos conforme o projeto: sites estáticos de alto desempenho, WordPress quando a equipa precisa de editar com frequência, ou Next.js e React para plataformas com mais lógica. A escolha fica justificada por escrito.
+A nossa equipa consegue atualizar o website? +
+Sim. Entregamos o website com gestão de conteúdos e formação curta para quem vai publicar. Também podemos tratar das atualizações por si.
+Fazem a migração do website atual? +
+Sim. Levantamos o conteúdo existente, mantemos ou redirecionamos os endereços antigos e protegemos o que o website já conquistou nos motores de pesquisa.
+Quanto tempo demora um website? +
+Depende do número de páginas, das línguas e das funcionalidades. Depois de uma primeira conversa enviamos uma proposta com o custo e o calendário por etapas.
+Quanto custa um website? +
+Um website institucional até 8 páginas, numa língua, começa nos 1.450 €. Mais línguas, loja online ou integrações aumentam o valor. Antes de começar enviamos uma proposta fechada, com o custo e o calendário por etapas.
+Outros serviços
+Lojas online Shopify, WooCommerce e à medida Apps móveis iPhone e Android em React Native Identidade e catálogos Marca, cartões e catálogos Vai renovar o website?
+
+### Vamos desenhar o seu website.
+Diga-nos para quem é o site e o que precisa de fazer. Propomos estrutura, calendário e orçamento.
+Falar sobre um projeto Ver como trabalhamos Matosinhos, Portugal
